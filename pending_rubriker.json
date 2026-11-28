@@ -1,54 +1,6 @@
 [
   {
-    "id": "aa07b430f310",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-        "title": "2026 Fide World Chess Championship Game 4",
-        "date": "2026-11-26T15:20:21.359359",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-11-26T15:20:21.359359",
-    "hittad": "2026-11-27T15:21:49.053057"
-  },
-  {
-    "id": "bf8162519ef7",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3",
-        "title": "2026 Fide World Chess Championship Game 3",
-        "date": "2026-11-26T15:20:21.359393",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-11-26T15:20:21.359393",
-    "hittad": "2026-11-27T15:21:49.053076"
-  },
-  {
-    "id": "6025cfc7f2b0",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/bjerre-haug-martinez-3-0-thursday-11-26-2026",
-        "title": "Bjerre Haug Martinez 3 0 Thursday 11 26 2026",
-        "date": "2026-11-26T15:20:21.359425",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-11-26T15:20:21.359425",
-    "hittad": "2026-11-27T15:21:49.053085"
-  },
-  {
-    "id": "6eac5df2025e",
+    "id": "40cfc622ff79",
     "status": "pending",
     "rubriker": [
       {
@@ -58,16 +10,7 @@
         "date": "Fri, 27 Nov 2026 04:50:00 GMT",
         "tag": "ChessBase",
         "_rss_content": "A third consecutive draw was seen at the World Chess Championship in Geneva on Thursday, though game three was the longest and the most engaging encounter of the match so far. Gukesh Dommaraju demonstrated the depth of his preparation in a different line of the Berlin Defence, while Javokhir Sindarov dealt admirably with an uncomfortable position and severe time pressure. The match remains level going into Friday's rest day. | Photo: FIDE / Michal Walusza"
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Fri, 27 Nov 2026 04:50:00 GMT",
-    "hittad": "2026-11-27T15:21:49.053092"
-  },
-  {
-    "id": "2286dc13a16b",
-    "status": "pending",
-    "rubriker": [
+      },
       {
         "source": "ChessBase",
         "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-3",
@@ -75,11 +18,239 @@
         "date": "Fri, 27 Nov 2026 02:23:53 GMT",
         "tag": "ChessBase",
         "_rss_content": "The third game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Ruy Lopez. Not a Berlin Endgame this time. Daniel King shows the key moments of Game 3 in his video analysis."
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/internationellt/2026/11/galet-hog-niva-i-tredje-vm-partiet/?utm_source=rss&utm_medium=rss&utm_campaign=galet-hog-niva-i-tredje-vm-partiet",
+        "title": "Galet hög nivå i tredje VM-partiet",
+        "date": "Fri, 27 Nov 2026 00:04:37 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Det tredje VM-partiet i Genève blev en nagelbitare där båda VM-spelarna visade allra högsta kvalitet. Utmanaren Javokhir Sindarov hade 98,7 procent precision. Regerande världsmästaren D Gukesh var ännu skarpare: 99,1 [&#8230;] Inlägget Galet hög nivå i tredje VM-partiet dök först upp på Sveriges Schackförbund ."
+      },
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/twic-news-feed/gukesh-revives-an-old-line-of-the-berlin-in-a-60-move-draw",
+        "title": "Gukesh revives an old line of the Berlin in a 60 move draw - 3",
+        "date": "Thu Nov 26 23:40:00 2026",
+        "tag": "TWIC",
+        "_rss_content": "World Chess Championship Game 3. Javokhir Sindarov and Gukesh played another high quality game where both sides showed ambition in a level position. Gukesh had equalised with Black by reviving an old Berlin variation."
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/11/27/salesforce-fide-world-championship-2026-3-runde/",
+        "title": "Salesforce FIDE World Championship 2026 – 3. runde",
+        "date": "Fri, 27 Nov 2026 06:38:06 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Det tredje partiet i VM-matchen Salesforce FIDE World Championship mellom GM Gukesh Dommaraju (IND 2710) og GM Javokhir Sindarov (UZB 2782) ble det mest interessante så langt, selv om det igjen endte med remis. Dette var et langt parti som varte 60 trekk og nesten fem timer. Sindarov hadde hvit, og etter 1.e4 e5 2.Sf3 Les mer"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/gukesh-springs-a-berlin-surprise",
+        "title": "Gukesh Springs a Berlin Surprise",
+        "date": "Fri, 27 Nov 2026 10:46:42 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Gukesh surprises Sindarov with the Rio Berlin and gains a clock lead, but Sindarov holds a tense 60-move draw. Match level at 1½-1½ after three games."
+      }
+    ],
+    "kalla_display": "Bergensjakk + Chess News Network + ChessBase + Schack.se + TWIC",
+    "datum": "Fri, 27 Nov 2026 04:50:00 GMT",
+    "hittad": "2026-11-28T14:22:40.271599"
+  },
+  {
+    "id": "305c190737ad",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
+        "title": "2026 Fide World Chess Championship Game 4",
+        "date": "2026-11-27T14:21:15.740484",
+        "tag": "Chess.com"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-4-10161.html",
+        "title": "Championnat du monde 2026Quatrième partie du Championnat du Monde d'Échecs",
+        "date": "2026-11-27T14:21:45.866179",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Chess.com + Europe Echecs",
+    "datum": "2026-11-27T14:21:15.740484",
+    "hittad": "2026-11-28T14:22:40.271617"
+  },
+  {
+    "id": "85ff19d2e2d2",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/london-chess-classic-2026-3",
+        "title": "London Chess Classic: Aronian defeats Adams, becomes sole leader",
+        "date": "Sat, 28 Nov 2026 12:30:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Levon Aronian took the sole lead in the Masters section of the London Chess Classic after beating Michael Adams in round three. Gawain Maroroa Jones, Nodirbek Abdusattorov and Andy Woodward stand half a point behind the leader, while 17-year-old Ihor Samunenkov scored his first win of the tournament. In the Challengers, Carissa Yip remains the sole leader after escaping with a draw from a difficult position against Daniel Fernandez. | Photo: London Chess Classic"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/aronian-takes-the-lead-in-london",
+        "title": "Aronian Takes The Lead In London",
+        "date": "Fri, 27 Nov 2026 20:44:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Aronian leads the London Classic on 2.5/3 after beating Royal and Adams, while Yip stays ahead in the Challengers."
+      }
+    ],
+    "kalla_display": "Chess News Network + ChessBase",
+    "datum": "Sat, 28 Nov 2026 12:30:00 GMT",
+    "hittad": "2026-11-28T14:22:40.271626"
+  },
+  {
+    "id": "7d7af5bd904f",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/freestyle-friday-november-27-2026",
+        "title": "Freestyle Friday November 27 2026",
+        "date": "2026-11-27T14:21:15.740517",
+        "tag": "Chess.com"
+      }
+    ],
+    "kalla_display": "Chess.com",
+    "datum": "2026-11-27T14:21:15.740517",
+    "hittad": "2026-11-28T14:22:40.271633"
+  },
+  {
+    "id": "94b29f7f789a",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-firouzja-artemiev",
+        "title": "2026 Speed Chess Championship R16 Firouzja Artemiev",
+        "date": "2026-11-27T14:21:15.740535",
+        "tag": "Chess.com"
+      }
+    ],
+    "kalla_display": "Chess.com",
+    "datum": "2026-11-27T14:21:15.740535",
+    "hittad": "2026-11-28T14:22:40.271640"
+  },
+  {
+    "id": "bf8162519ef7",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3",
+        "title": "2026 Fide World Chess Championship Game 3",
+        "date": "2026-11-27T14:21:15.740554",
+        "tag": "Chess.com"
+      }
+    ],
+    "kalla_display": "Chess.com",
+    "datum": "2026-11-27T14:21:15.740554",
+    "hittad": "2026-11-28T14:22:40.271647"
+  },
+  {
+    "id": "6025cfc7f2b0",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/bjerre-haug-martinez-3-0-thursday-11-26-2026",
+        "title": "Bjerre Haug Martinez 3 0 Thursday 11 26 2026",
+        "date": "2026-11-27T14:21:15.740587",
+        "tag": "Chess.com"
+      }
+    ],
+    "kalla_display": "Chess.com",
+    "datum": "2026-11-27T14:21:15.740587",
+    "hittad": "2026-11-28T14:22:40.271653"
+  },
+  {
+    "id": "eeee72dc9402",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/switzerland-rich-chess-tournament-history",
+        "title": "Switzerland's rich chess tournament history",
+        "date": "Sat, 28 Nov 2026 02:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The 2026 World Chess Championship is taking place in Switzerland, a country with a rich chess tradition. A chess festival has been attracting amateurs and professionals for many decades, while the Alpine nation has also hosted a World Chess Championship and a Chess Olympiad. Moreover, a Candidates Tournament held there remains one of the great tournaments in chess history to this day. | Photos: Dagobert Kohlmeyer / Dutch National Archives (cover photo: 1953 Candidates Tournament in Zurich) / Maia Chiburdanidze's private archive / Biel Chess Festival"
       }
     ],
     "kalla_display": "ChessBase",
-    "datum": "Fri, 27 Nov 2026 02:23:53 GMT",
-    "hittad": "2026-11-27T15:21:49.053108"
+    "datum": "Sat, 28 Nov 2026 02:00:00 GMT",
+    "hittad": "2026-11-28T14:22:40.271664"
+  },
+  {
+    "id": "1bb81716f910",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-commentary-technology",
+        "title": "World-сlass commentary meets cutting-edge technology at Salesforce FIDE World Championship Match",
+        "date": "Fri, 27 Nov 2026 23:40:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The official FIDE broadcast of the 2026 World Championship in Geneva combines commentary from Peter Svidler, Peter Leko and Maurice Ashley with live reporting from Charlize van Zyl and several new analytical tools. Developed with major input from Vidit Gujrathi, the production introduces AI-powered features including a move predictor, winning-chance estimates, time-use graphics and evaluation tracking, alongside interviews, guest appearances and coverage from the playing venue. | Photos: Y.E. Nisenbaum and Michal Walusza"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Fri, 27 Nov 2026 23:40:00 GMT",
+    "hittad": "2026-11-28T14:22:40.271671"
+  },
+  {
+    "id": "3c55c146e7b0",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "FIDE",
+        "url": "https://www.fide.com/category/fide-events/2026-4th-fide-council/",
+        "title": "2026 4th FIDE Council",
+        "date": "2026-11-27T14:21:24.825900",
+        "tag": "FIDE"
+      }
+    ],
+    "kalla_display": "FIDE",
+    "datum": "2026-11-27T14:21:24.825900",
+    "hittad": "2026-11-28T14:22:40.271677"
+  },
+  {
+    "id": "fec861ef35e1",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/junior-och-ungdom/2026/11/trio-i-topp-i-juniorallsvenskan/?utm_source=rss&utm_medium=rss&utm_campaign=trio-i-topp-i-juniorallsvenskan",
+        "title": "Trio i topp i Juniorallsvenskan",
+        "date": "Sat, 28 Nov 2026 06:47:03 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Klubbar från Stockholm, Lund och Göteborg är i ledningen efter den första dagen i division 1 i Juniorallsvenskan som avgörs i Hägerstensåsen i helgen. Lagen i toppen är Kristallens SK, [&#8230;] Inlägget Trio i topp i Juniorallsvenskan dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Sat, 28 Nov 2026 06:47:03 +0000",
+    "hittad": "2026-11-28T14:22:40.271683"
+  },
+  {
+    "id": "b80cea86d960",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/internationellt/2026/11/tepe-sigeman-ar-delad-tvaa-i-foretags-em/?utm_source=rss&utm_medium=rss&utm_campaign=tepe-sigeman-ar-delad-tvaa-i-foretags-em",
+        "title": "TePe Sigeman är delad tvåa i företags-EM",
+        "date": "Sat, 28 Nov 2026 06:27:20 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Med tre vinster och en oavgjord ligger TePe Sigeman-laget helt uppe i toppen i företags-EM som spelas klart på lördagen i franska Asnières-sur-Seine. Spelarna Erwin L’Ami, Stellan Brynell, Joel Eklund [&#8230;] Inlägget TePe Sigeman är delad tvåa i företags-EM dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Sat, 28 Nov 2026 06:27:20 +0000",
+    "hittad": "2026-11-28T14:22:40.271688"
   },
   {
     "id": "4cb25c9b3f1b",
@@ -96,7 +267,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 27 Nov 2026 11:26:59 +0000",
-    "hittad": "2026-11-27T15:21:49.053115"
+    "hittad": "2026-11-28T14:22:40.271694"
   },
   {
     "id": "e24c6c7d7598",
@@ -113,7 +284,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 27 Nov 2026 09:41:47 +0000",
-    "hittad": "2026-11-27T15:21:49.053122"
+    "hittad": "2026-11-28T14:22:40.271700"
   },
   {
     "id": "a54b1c00d310",
@@ -130,7 +301,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 27 Nov 2026 09:40:11 +0000",
-    "hittad": "2026-11-27T15:21:49.053132"
+    "hittad": "2026-11-28T14:22:40.271705"
   },
   {
     "id": "f185a4c12f2d",
@@ -147,7 +318,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 27 Nov 2026 09:40:08 +0000",
-    "hittad": "2026-11-27T15:21:49.053139"
+    "hittad": "2026-11-28T14:22:40.271711"
   },
   {
     "id": "9dc7ce168a8d",
@@ -164,7 +335,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 27 Nov 2026 09:39:35 +0000",
-    "hittad": "2026-11-27T15:21:49.053145"
+    "hittad": "2026-11-28T14:22:40.271718"
   },
   {
     "id": "825ecd2a8a3c",
@@ -181,40 +352,23 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 27 Nov 2026 00:06:21 +0000",
-    "hittad": "2026-11-27T15:21:49.053151"
+    "hittad": "2026-11-28T14:22:40.271726"
   },
   {
-    "id": "f64ca188ac5d",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/internationellt/2026/11/galet-hog-niva-i-tredje-vm-partiet/?utm_source=rss&utm_medium=rss&utm_campaign=galet-hog-niva-i-tredje-vm-partiet",
-        "title": "Galet hög nivå i tredje VM-partiet",
-        "date": "Fri, 27 Nov 2026 00:04:37 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "Det tredje VM-partiet i Genève blev en nagelbitare där båda VM-spelarna visade allra högsta kvalitet. Utmanaren Javokhir Sindarov hade 98,7 procent precision. Regerande världsmästaren D Gukesh var ännu skarpare: 99,1 [&#8230;] Inlägget Galet hög nivå i tredje VM-partiet dök först upp på Sveriges Schackförbund ."
-      }
-    ],
-    "kalla_display": "Schack.se",
-    "datum": "Fri, 27 Nov 2026 00:04:37 +0000",
-    "hittad": "2026-11-27T15:21:49.053158"
-  },
-  {
-    "id": "ca6c88c2653a",
+    "id": "d04b7a14c9ca",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/gyansthan-interschool-chess-championship-2026-starts-tomorrow-in-mumbai",
-        "title": "SpotlightTop storyRasika Ratnaparkhi·2 hours agoGyansthan Interschool Chess Championship 2026 starts tomorrow in Mumbai",
-        "date": "2026-11-26T15:20:43.377383",
+        "url": "https://www.chessbase.in/news/rosh-jain-wins-1st-castlemasters-rapid-rating-2026",
+        "title": "SpotlightTop storyDevansh Singh·10 minutes agoRosh Jain wins 1st CastleMasters Rapid Rating 2026",
+        "date": "2026-11-27T14:21:35.678406",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-11-26T15:20:43.377383",
-    "hittad": "2026-11-27T15:21:49.053164"
+    "datum": "2026-11-27T14:21:35.678406",
+    "hittad": "2026-11-28T14:22:40.271732"
   },
   {
     "id": "465f0f412ec1",
@@ -224,13 +378,13 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-11-26T15:20:43.377727",
+        "date": "2026-11-27T14:21:35.678728",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-11-26T15:20:43.377727",
-    "hittad": "2026-11-27T15:21:49.053170"
+    "datum": "2026-11-27T14:21:35.678728",
+    "hittad": "2026-11-28T14:22:40.271738"
   },
   {
     "id": "34e5187ce244",
@@ -239,14 +393,14 @@
       {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-declarations-10160.html",
-        "title": "Championnat du monde 2026Les confidences de Gukesh et Sindarov après trois parties",
-        "date": "2026-11-26T15:20:55.397720",
+        "title": "Lire l'articleChampionnat du monde 2026Les confidences de Gukesh et Sindarov après trois parties3",
+        "date": "2026-11-27T14:21:45.866220",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-11-26T15:20:55.397720",
-    "hittad": "2026-11-27T15:21:49.053177"
+    "datum": "2026-11-27T14:21:45.866220",
+    "hittad": "2026-11-28T14:22:40.271744"
   },
   {
     "id": "f163756c32a9",
@@ -256,13 +410,13 @@
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/profitez-des-promotions-du-black-friday-du-27-au-30-novembre-10116.html",
         "title": "Lire l'articleProfitez des promotions du Black Friday du 27 au 30 novembre !1",
-        "date": "2026-11-26T15:20:55.397762",
+        "date": "2026-11-27T14:21:45.866244",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-11-26T15:20:55.397762",
-    "hittad": "2026-11-27T15:21:49.053182"
+    "datum": "2026-11-27T14:21:45.866244",
+    "hittad": "2026-11-28T14:22:40.271749"
   },
   {
     "id": "b36d46fcb9f0",
@@ -272,47 +426,47 @@
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-3-10158.html",
         "title": "Lire l'articleChampionnat du monde 2026Très beau combat dans la 3ème partie, conclu par une nulle12",
-        "date": "2026-11-26T15:20:55.397786",
+        "date": "2026-11-27T14:21:45.866266",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-11-26T15:20:55.397786",
-    "hittad": "2026-11-27T15:21:49.053188"
+    "datum": "2026-11-27T14:21:45.866266",
+    "hittad": "2026-11-28T14:22:40.271755"
   },
   {
-    "id": "f206c3b1225c",
+    "id": "d2f8362f97ef",
     "status": "pending",
     "rubriker": [
       {
-        "source": "TWIC",
-        "url": "https://theweekinchess.com/twic-news-feed/gukesh-revives-an-old-line-of-the-berlin-in-a-60-move-draw",
-        "title": "Gukesh revives an old line of the Berlin in a 60 move draw - 3",
-        "date": "Thu Nov 26 23:40:00 2026",
-        "tag": "TWIC",
-        "_rss_content": "World Chess Championship Game 3. Javokhir Sindarov and Gukesh played another high quality game where both sides showed ambition in a level position. Gukesh had equalised with Black by reviving an old Berlin variation."
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/11/27/kort-nyt-uge-48-9/?utm_source=rss&utm_medium=rss&utm_campaign=kort-nyt-uge-48-9",
+        "title": "Kort Nyt uge 48",
+        "date": "Fri, 27 Nov 2026 15:23:41 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "Nu nærmer julen sig og Morten F. Jensen fra Præstø &#8211; den dovne skaknørd &#8211; har udarbejdet to skakjulekalendere. En for begyndere og en for den øvede klubspiller. De to julekalendere indeholder tilsammen 48 forskellige spørgsmål med lærerige forklaringer og gode huskeregler. Se med her: https://p-skakklub.dk/julekalender/ Total Chess. GM Firouzja vandt i kontroversiel test af [&#8230;]"
       }
     ],
-    "kalla_display": "TWIC",
-    "datum": "Thu Nov 26 23:40:00 2026",
-    "hittad": "2026-11-27T15:21:49.053194"
+    "kalla_display": "Dansk Skak Union",
+    "datum": "Fri, 27 Nov 2026 15:23:41 +0000",
+    "hittad": "2026-11-28T14:22:40.271761"
   },
   {
-    "id": "ace2717ed8a0",
+    "id": "764b2ccf1124",
     "status": "pending",
     "rubriker": [
       {
         "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/11/27/salesforce-fide-world-championship-2026-3-runde/",
-        "title": "Salesforce FIDE World Championship 2026 – 3. runde",
-        "date": "Fri, 27 Nov 2026 06:38:06 +0000",
+        "url": "https://bergensjakk.no/2026/11/28/velkommen-til-lansering-av-historien-om-sjakkselskapet/",
+        "title": "Velkommen til lansering av ‘Historien om Sjakkselskapet’",
+        "date": "Sat, 28 Nov 2026 05:48:27 +0000",
         "tag": "Bergensjakk",
-        "_rss_content": "Det tredje partiet i VM-matchen Salesforce FIDE World Championship mellom GM Gukesh Dommaraju (IND 2710) og GM Javokhir Sindarov (UZB 2782) ble det mest interessante så langt, selv om det igjen endte med remis. Dette var et langt parti som varte 60 trekk og nesten fem timer. Sindarov hadde hvit, og etter 1.e4 e5 2.Sf3 Les mer"
+        "_rss_content": "Velkommen til lansering av &#8216;Historien om Sjakkselskapet&#8217; Oslo Schakselskaps lokaler i Bogstadveien 30, 7.etasjeTorsdag 10. desember 2026 kl. 18.00 Historien om Oslo Schakselskap, som ble stiftet i 1884 (og inntil 1926 het Christiania Schakselskab), er på mange måter den viktigste klubbhistorien i norsk sjakk. Nå kommer den for første gang i bokform, og handler også Les mer"
       }
     ],
     "kalla_display": "Bergensjakk",
-    "datum": "Fri, 27 Nov 2026 06:38:06 +0000",
-    "hittad": "2026-11-27T15:21:49.053200"
+    "datum": "Sat, 28 Nov 2026 05:48:27 +0000",
+    "hittad": "2026-11-28T14:22:40.271767"
   },
   {
     "id": "5285bdc87e93",
@@ -329,24 +483,24 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Fri, 27 Nov 2026 06:37:54 +0000",
-    "hittad": "2026-11-27T15:21:49.053206"
+    "hittad": "2026-11-28T14:22:40.271772"
   },
   {
-    "id": "5cf02161d233",
+    "id": "3e12d59b4bba",
     "status": "pending",
     "rubriker": [
       {
         "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/gukesh-springs-a-berlin-surprise",
-        "title": "Gukesh Springs a Berlin Surprise",
-        "date": "Fri, 27 Nov 2026 10:46:42 GMT",
+        "url": "https://chessnewsnetwork.com/article/how-important-is-the-rest-day",
+        "title": "How Important Is The Rest Day?",
+        "date": "Sat, 28 Nov 2026 13:51:50 GMT",
         "tag": "Chess News Network",
-        "_rss_content": "Gukesh surprises Sindarov with the Rio Berlin and gains a clock lead, but Sindarov holds a tense 60-move draw. Match level at 1½-1½ after three games."
+        "_rss_content": "Level at 1.5-1.5 after three draws, Gukesh and Sindarov get a rest day. A look at how first rest days shaped past world title matches."
       }
     ],
     "kalla_display": "Chess News Network",
-    "datum": "Fri, 27 Nov 2026 10:46:42 GMT",
-    "hittad": "2026-11-27T15:21:49.053212"
+    "datum": "Sat, 28 Nov 2026 13:51:50 GMT",
+    "hittad": "2026-11-28T14:22:40.271801"
   },
   {
     "id": "c5a7c0b49561",
@@ -363,7 +517,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Thu, 26 Nov 2026 12:01:00 GMT",
-    "hittad": "2026-11-27T15:21:49.053217"
+    "hittad": "2026-11-28T14:22:40.271807"
   },
   {
     "id": "6ddbe4c0fb1b",
@@ -380,6 +534,6 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Thu, 26 Nov 2026 19:30:00 GMT",
-    "hittad": "2026-11-27T15:21:49.053224"
+    "hittad": "2026-11-28T14:22:40.271813"
   }
 ]
