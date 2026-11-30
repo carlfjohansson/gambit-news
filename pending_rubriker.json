@@ -1,8 +1,15 @@
 [
   {
-    "id": "7de7e2bd665e",
+    "id": "c7521696ca12",
     "status": "pending",
     "rubriker": [
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
+        "title": "2026 Fide World Chess Championship Game 4",
+        "date": "2026-11-29T17:09:51.640603",
+        "tag": "Chess.com"
+      },
       {
         "source": "ChessBase",
         "url": "https://en.chessbase.com/post/world-championship-2026-4",
@@ -20,25 +27,17 @@
         "_rss_content": "The fourth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Petroff. Daniel King shows the key moments of Game 4 in his video analysis."
       },
       {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/internationellt/2026/11/boom-gukesh-briljerade-med-en-haftig-ide/?utm_source=rss&utm_medium=rss&utm_campaign=boom-gukesh-briljerade-med-en-haftig-ide",
-        "title": "Boom! Gukesh briljerade med en häftig idé",
-        "date": "Sun, 29 Nov 2026 10:07:42 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "– Ett sånt drag hittar du aldrig utan förberedelser. Det sade regerande världsmästaren D Gukesh som säkert var stolt över att få ha visat upp en fantastisk idé redan i [&#8230;] Inlägget Boom! Gukesh briljerade med en häftig idé dök först upp på Sveriges Schackförbund ."
-      },
-      {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/gukesh-and-sindarovs-press-conference-after-game-4",
-        "title": "SpotlightTop storyRasika Ratnaparkhi·8 hours agoGukesh and Sindarov's press conference after Game 4",
-        "date": "2026-11-28T14:25:09.197729",
+        "url": "https://www.chessbase.in/news/world-championship-2026-diaries-game-4-by-gm-sundararajan-kidambi",
+        "title": "SpotlightTop storySundararajan Kidambi·2 minutes agoWorld Championship 2026 diaries Game 4: Embracing Equilibrium",
+        "date": "2026-11-29T17:10:16.189630",
         "tag": "ChessBase India"
       },
       {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-4-10161.html",
         "title": "Lire l'articleChampionnat du monde 2026Nulle dans la quatrième partie du Championnat du Monde d'Échecs",
-        "date": "2026-11-28T14:25:22.394671",
+        "date": "2026-11-29T17:10:26.908231",
         "tag": "Europe Echecs"
       },
       {
@@ -58,37 +57,185 @@
         "_rss_content": "Gukesh's Qb1 surprise didn't crack Sindarov's Petroff. Game 4 ended in a 34-move draw, and the Geneva world title match stays level at 2-2."
       }
     ],
-    "kalla_display": "Chess News Network + ChessBase + ChessBase India + Europe Echecs + Schack.se + TWIC",
-    "datum": "Sun, 29 Nov 2026 06:50:00 GMT",
-    "hittad": "2026-11-29T14:26:13.135882",
-    "liknar": {
-      "titel": "Gukesh överraskar i Berlin – tredje VM-partiet slutar remi",
-      "url": "https://gambit.se/gukesh-overraskar-i-berlin-tredje-vm-partiet-slutar-remi/",
-      "datum": "2026-11-29"
-    }
+    "kalla_display": "Chess News Network + Chess.com + ChessBase + ChessBase India + Europe Echecs + TWIC",
+    "datum": "2026-11-29T17:09:51.640603",
+    "hittad": "2026-11-30T17:11:19.432568"
   },
   {
-    "id": "7eb14629669b",
+    "id": "8fb9f7f5dc45",
     "status": "pending",
     "rubriker": [
       {
         "source": "Chess.com",
         "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
         "title": "2026 Fide World Chess Championship Game 5",
-        "date": "2026-11-28T14:24:46.557518",
+        "date": "2026-11-29T17:09:51.640577",
         "tag": "Chess.com"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5",
+        "title": "Daniel King goes over the first decisive game of the match in Geneva",
+        "date": "Mon, 30 Nov 2026 02:35:56 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw the challenger taking the lead. Daniel King shows the key moments of Game 5 in his video analysis."
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-5",
+        "title": "World Championship Game 5: Sindarov breaks the deadlock",
+        "date": "Sun, 29 Nov 2026 23:20:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Javokhir Sindarov broke the deadlock at the World Chess Championship in Geneva, scoring a 47-move victory over Gukesh Dommaraju in Sunday's fifth game. The defending champion made the first major mistake of the match by offering a queen trade that led to a losing rook endgame. Interestingly, in the four previous World Championship matches that started with four draws and a decisive fifth game, it was also the challenger who drew first blood. | Photo: FIDE / Michal Walusza"
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/internationellt/2026/11/fordel-sindarov-vann-enkelt-efter-miss-fran-gukesh/?utm_source=rss&utm_medium=rss&utm_campaign=fordel-sindarov-vann-enkelt-efter-miss-fran-gukesh",
+        "title": "Fördel Sindarov – vann enkelt efter miss från Gukesh",
+        "date": "Sun, 29 Nov 2026 21:38:41 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Javokhir Sindarov leder VM-matchen i Genéve med 3–2. På söndagen besegrade han regerande världsmästaren D Gukesh som erbjöd ett dambyte i helt fel läge. Med tio minuter kvar på klockan [&#8230;] Inlägget Fördel Sindarov – vann enkelt efter miss från Gukesh dök först upp på Sveriges Schackförbund ."
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/internationellt/2026/11/boom-gukesh-briljerade-med-en-haftig-ide/?utm_source=rss&utm_medium=rss&utm_campaign=boom-gukesh-briljerade-med-en-haftig-ide",
+        "title": "Boom! Gukesh briljerade med en häftig idé",
+        "date": "Sun, 29 Nov 2026 10:07:42 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "– Ett sånt drag hittar du aldrig utan förberedelser. Det sade regerande världsmästaren D Gukesh som säkert var stolt över att få ha visat upp en fantastisk idé redan i [&#8230;] Inlägget Boom! Gukesh briljerade med en häftig idé dök först upp på Sveriges Schackförbund ."
       },
       {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-ronde-5-10164.html",
-        "title": "Championnat du monde 2026Cinquième partie : messieurs, continuez à nous régaler !",
-        "date": "2026-11-28T14:25:22.394637",
+        "title": "Lire l'articleChampionnat du monde 2026Gukesh craque le premier8",
+        "date": "2026-11-29T17:10:26.908218",
         "tag": "Europe Echecs"
+      },
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/twic-news-feed/gukeshs-carelessness-in-time-trouble-costs-him-game-5",
+        "title": "Gukesh's carelessness in time trouble costs him game 5 - 5",
+        "date": "Sun Nov 29 21:53:00 2026",
+        "tag": "TWIC",
+        "_rss_content": "Javokhir Sindarov won game five of his World Chess Championship match against Gukesh to take a 3-2 lead. Sindarov switched from the 1.e4 of the first two games to 1.Nf3 and he gained an advantage. 15.Rfd1 (15.h4) was inaccurate and led to equality but Sindarov still had latent Kingside threats. Gukesh mistakenly offered a Queen exchange on move 31 that simply lost and he resigned on move 47 without any chance to recover."
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/sindarov-takes-lead-in-world-championship-match",
+        "title": "Sindarov Takes Lead in World Championship Match",
+        "date": "Sun, 29 Nov 2026 20:31:03 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Challenger GM Javokhir Sindarov has taken the lead in the Salesforce FIDE World Championship 2026"
       }
     ],
-    "kalla_display": "Chess.com + Europe Echecs",
-    "datum": "2026-11-28T14:24:46.557518",
-    "hittad": "2026-11-29T14:26:13.135896"
+    "kalla_display": "Chess News Network + Chess.com + ChessBase + Europe Echecs + Schack.se + TWIC",
+    "datum": "2026-11-29T17:09:51.640577",
+    "hittad": "2026-11-30T17:11:19.432589"
+  },
+  {
+    "id": "b1212bf3e27e",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/vaz-savitha-shri-win-world-junior-championship-2026",
+        "title": "Vaz Savitha Shri Win World Junior Championship 2026",
+        "date": "2026-11-29T17:09:51.640531",
+        "tag": "Chess.com"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnats-du-monde-juniors-2026-bilan-10163.html",
+        "title": "Lire l'articleChampionnats du monde juniors 2026Mondial junior d’échecs : à 15 ans, Ethan Vaz bat le record de Joël Lautier !",
+        "date": "2026-11-29T17:10:26.908203",
+        "tag": "Europe Echecs"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/ethan-vaz-sets-record-as-youngest-world-junior-champion",
+        "title": "Ethan Vaz Sets Record as Youngest World Junior Champion",
+        "date": "Mon, 30 Nov 2026 10:32:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "India sweeps titles at World Junior Championship"
+      },
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/world-junior-championship-2026-reportaje",
+        "title": "Ethan Vaz y Savitha Shri coronados campeones mundiales sub-20 en Caracas",
+        "date": "Sun, 29 Nov 2026 20:45:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "La India cosechó grandes resultados en el Campeonato Mundial Juvenil disputado en Caracas: Ethan Vaz se adjudicó el título absoluto con 9/11 puntos y Savitha Shri (foto, en el centro) se coronó campeona en la sección femenina con 9½/11. Khagan Ahmad y Vuppala Prraneeth completaron el podio absoluto, mientras que Chen Yining y V. C. Nivedita ocuparon el segundo y el tercer puesto, respectivamente, en el torneo femenino. El campeonato reunió a 103 jugadores de 32 países en la capital venezolana. | Fotos: Federación Venezolana de Ajedrez"
+      }
+    ],
+    "kalla_display": "Chess News Network + Chess.com + ChessBase España + Europe Echecs",
+    "datum": "2026-11-29T17:09:51.640531",
+    "hittad": "2026-11-30T17:11:19.432598"
+  },
+  {
+    "id": "95db5dc16073",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/sverige/2026/11/platon-galperin-vann-uppsala-mote/?utm_source=rss&utm_medium=rss&utm_campaign=platon-galperin-vann-uppsala-mote",
+        "title": "Platon Galperin vann Uppsala Möte",
+        "date": "Sun, 29 Nov 2026 21:04:57 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Med vinst mot stormästarkollegan Thomas Ernst bärgade Platon Galperin segern i Uppsala möte på söndagen. Galperin landade på 6,5 poäng på de 7 ronderna och var till slut en hel [&#8230;] Inlägget Platon Galperin vann Uppsala Möte dök först upp på Sveriges Schackförbund ."
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/sverige/2026/11/platon-galperin-leder-i-uppsala/?utm_source=rss&utm_medium=rss&utm_campaign=platon-galperin-leder-i-uppsala",
+        "title": "Platon Galperin leder i Uppsala",
+        "date": "Sun, 29 Nov 2026 09:25:06 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Stormästaren Platon Galperin som är topp 5 på Sveriges Schackförbunds ratinglista är den klart högst rankade spelaren i Uppsala Möte. Hittills har han också hållit för favorittrycket, och bara tappat [&#8230;] Inlägget Platon Galperin leder i Uppsala dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Sun, 29 Nov 2026 21:04:57 +0000",
+    "hittad": "2026-11-30T17:11:19.432605"
+  },
+  {
+    "id": "0700e9a6d406",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/11/29/hilleroed-og-skanderborg-vinder-lige-akkurat/?utm_source=rss&utm_medium=rss&utm_campaign=hilleroed-og-skanderborg-vinder-lige-akkurat",
+        "title": "Hillerød og Skanderborg vinder lige akkurat",
+        "date": "Sun, 29 Nov 2026 16:37:07 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "De første par runder af Skakligaen har været præget af mange afbud. Også i 3. runde måtte flere hold kalder reserver ind. Skanderborgs GM Mads Andersen og IM Filip Boe Olsen spillede fredag og lørdag EM i firmaskak i Paris og kunne ikke komme hjem til Danmark til rundestart søndag kl. 12.00. Skanderborg stillede i [&#8230;]"
+      },
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/11/28/skakligaens-3-runde-spilles-soendag/?utm_source=rss&utm_medium=rss&utm_campaign=skakligaens-3-runde-spilles-soendag",
+        "title": "Skakligaens 3. runde spilles søndag",
+        "date": "Sat, 28 Nov 2026 14:55:11 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "Søndag er der fuldt program i alle divisioner. Kampene starter kl. 12.00 og i skrivende stund er vi ikke bekendt med live-sendinger. Programmet i Skakligaen:Skanderborg &#8211; Nordre, Folkehuset, Ankersgade 21, 8000 Aarhus C.BMS &#8211; Brønshøj,Tapeten, Magleparken 5, 2750 BallerupNordkalotten &#8211; Køge, Frivilligcenter, Græsted Stationsvej 8 B, 3230 GræstedAarhus/Skolerne &#8211; Fredericia, Folkehuset, Ankersgade 21, 8000 Aarhus [&#8230;]"
+      }
+    ],
+    "kalla_display": "Dansk Skak Union",
+    "datum": "Sun, 29 Nov 2026 16:37:07 +0000",
+    "hittad": "2026-11-30T17:11:19.432611"
+  },
+  {
+    "id": "3be586820563",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
+        "title": "2026 Fide World Chess Championship Game 6",
+        "date": "2026-11-29T17:09:51.640562",
+        "tag": "Chess.com"
+      }
+    ],
+    "kalla_display": "Chess.com",
+    "datum": "2026-11-29T17:09:51.640562",
+    "hittad": "2026-11-30T17:11:19.432616"
   },
   {
     "id": "8203fd7006e4",
@@ -98,34 +245,30 @@
         "source": "Chess.com",
         "url": "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-28-2026",
         "title": "Hikaru Nakamura Wins Bullet Brawl Nov 28 2026",
-        "date": "2026-11-28T14:24:46.557566",
+        "date": "2026-11-29T17:09:51.640591",
         "tag": "Chess.com"
       }
     ],
     "kalla_display": "Chess.com",
-    "datum": "2026-11-28T14:24:46.557566",
-    "hittad": "2026-11-29T14:26:13.135902"
+    "datum": "2026-11-29T17:09:51.640591",
+    "hittad": "2026-11-30T17:11:19.432620"
   },
   {
-    "id": "aa07b430f310",
+    "id": "b1cee60ddcf4",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-        "title": "2026 Fide World Chess Championship Game 4",
-        "date": "2026-11-28T14:24:46.557586",
-        "tag": "Chess.com"
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/chessbase-27-the-opening-catalog-2",
+        "title": "ChessBase 27: The Opening Catalog",
+        "date": "Mon, 30 Nov 2026 11:54:35 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive – unless they come with your software. ChessBase 27 has very competent openings expert built in, one who can build a repertoire with you, explain things and even check your progress. And it can also be quite entertaining! It is the fastest way to improve your game, and your tournament results."
       }
     ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-11-28T14:24:46.557586",
-    "hittad": "2026-11-29T14:26:13.135906",
-    "liknar": {
-      "titel": "Gukesh överraskar i Berlin – tredje VM-partiet slutar remi",
-      "url": "https://gambit.se/gukesh-overraskar-i-berlin-tredje-vm-partiet-slutar-remi/",
-      "datum": "2026-11-29"
-    }
+    "kalla_display": "ChessBase",
+    "datum": "Mon, 30 Nov 2026 11:54:35 GMT",
+    "hittad": "2026-11-30T17:11:19.432628"
   },
   {
     "id": "b8527a6fa0a7",
@@ -142,24 +285,58 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Sun, 29 Nov 2026 07:00:00 GMT",
-    "hittad": "2026-11-29T14:26:13.135912"
+    "hittad": "2026-11-30T17:11:19.432649"
   },
   {
-    "id": "9180f2a49ef5",
+    "id": "16fec8ebcf3b",
     "status": "pending",
     "rubriker": [
       {
         "source": "Schack.se",
-        "url": "https://schack.se/nyhet/sverige/2026/11/platon-galperin-leder-i-uppsala/?utm_source=rss&utm_medium=rss&utm_campaign=platon-galperin-leder-i-uppsala",
-        "title": "Platon Galperin leder i Uppsala",
-        "date": "Sun, 29 Nov 2026 09:25:06 +0000",
+        "url": "https://schack.se/nyhet/veteran/2026/11/per-soderberg-vann-gostas-minne/?utm_source=rss&utm_medium=rss&utm_campaign=per-soderberg-vann-gostas-minne",
+        "title": "Per Söderberg vann Göstas minne",
+        "date": "Sun, 29 Nov 2026 20:42:21 +0000",
         "tag": "Svenska Schackförbundet",
-        "_rss_content": "Stormästaren Platon Galperin som är topp 5 på Sveriges Schackförbunds ratinglista är den klart högst rankade spelaren i Uppsala Möte. Hittills har han också hållit för favorittrycket, och bara tappat [&#8230;] Inlägget Platon Galperin leder i Uppsala dök först upp på Sveriges Schackförbund ."
+        "_rss_content": "Med avslutningen tre vinster och en remi lyckades ingen hänga med i Per Söderbergs slutspurt i Göstas minnesturnering på söndagen. Av de 24 veteranspelarna som kom till start blev Per [&#8230;] Inlägget Per Söderberg vann Göstas minne dök först upp på Sveriges Schackförbund ."
       }
     ],
     "kalla_display": "Schack.se",
-    "datum": "Sun, 29 Nov 2026 09:25:06 +0000",
-    "hittad": "2026-11-29T14:26:13.135916"
+    "datum": "Sun, 29 Nov 2026 20:42:21 +0000",
+    "hittad": "2026-11-30T17:11:19.432654"
+  },
+  {
+    "id": "6ce5ff9c96f1",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/sverige/2026/11/bilder-sa-var-chessparty-under-dreamhack/?utm_source=rss&utm_medium=rss&utm_campaign=bilder-sa-var-chessparty-under-dreamhack",
+        "title": "Bilder: Så var ChessParty under Dreamhack",
+        "date": "Sun, 29 Nov 2026 19:40:55 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Schackfesten ChessParty var en del av Dreamhack i Stockholmsmässan under den gångna helgen. Många schackintresserade och även mer erfarna klubbspelare var på plats – och möttes av profiler som Nils [&#8230;] Inlägget Bilder: Så var ChessParty under Dreamhack dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Sun, 29 Nov 2026 19:40:55 +0000",
+    "hittad": "2026-11-30T17:11:19.432658"
+  },
+  {
+    "id": "793f150e298c",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/junior-och-ungdom/2026/11/kristallens-sk-atertog-juniortiteln/?utm_source=rss&utm_medium=rss&utm_campaign=kristallens-sk-atertog-juniortiteln",
+        "title": "Kristallens SK återtog juniortiteln",
+        "date": "Sun, 29 Nov 2026 19:39:43 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Kristallens SK är återigen vinnare i Juniorallsvenskan. Stockholmsklubben som vann både 2023 och 2024 fick se SS Manhem vinna titeln 2025. Men i år kom Kristallen tillbaka och återerövrade guldet [&#8230;] Inlägget Kristallens SK återtog juniortiteln dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Sun, 29 Nov 2026 19:39:43 +0000",
+    "hittad": "2026-11-30T17:11:19.432663"
   },
   {
     "id": "b8ce5cbe634b",
@@ -176,7 +353,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Sun, 29 Nov 2026 09:12:36 +0000",
-    "hittad": "2026-11-29T14:26:13.135921"
+    "hittad": "2026-11-30T17:11:19.432667"
   },
   {
     "id": "53203194731b",
@@ -193,7 +370,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Sun, 29 Nov 2026 01:35:27 +0000",
-    "hittad": "2026-11-29T14:26:13.135928"
+    "hittad": "2026-11-30T17:11:19.432671"
   },
   {
     "id": "de3ca7b32102",
@@ -210,7 +387,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Sun, 29 Nov 2026 01:08:38 +0000",
-    "hittad": "2026-11-29T14:26:13.135933"
+    "hittad": "2026-11-30T17:11:19.432675"
   },
   {
     "id": "465f0f412ec1",
@@ -220,13 +397,94 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-11-28T14:25:09.197963",
+        "date": "2026-11-29T17:10:16.189882",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-11-28T14:25:09.197963",
-    "hittad": "2026-11-29T14:26:13.135938"
+    "datum": "2026-11-29T17:10:16.189882",
+    "hittad": "2026-11-30T17:11:19.432679"
+  },
+  {
+    "id": "7e0377c3a014",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chessdom",
+        "url": "https://www.chessdom.com/the-european-chess-union-faces-independence-challenge/",
+        "title": "The European Chess Union faces independence challenge",
+        "date": "Mon, 30 Nov 2026 09:34:31 +0000",
+        "tag": "Chessdom",
+        "_rss_content": "The European Chess Union is currently experiencing a significant political crisis. In November 2026, Malcolm Pein initiated efforts to convene an extraordinary ECU General Assembly, supported by Austrian Chess Federation president Michael Stöttinger. The initiative aims to challenge the current leadership and potentially bring about a change in the organization&#8217;s direction. The controversy has become [&#8230;]"
+      }
+    ],
+    "kalla_display": "Chessdom",
+    "datum": "Mon, 30 Nov 2026 09:34:31 +0000",
+    "hittad": "2026-11-30T17:11:19.432684"
+  },
+  {
+    "id": "d6f09a7a2e54",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-ronde-6-10165.html",
+        "title": "Championnat du monde 2026Ronde 6 : Gukesh doit réagir !",
+        "date": "2026-11-29T17:10:26.908125",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-11-29T17:10:26.908125",
+    "hittad": "2026-11-30T17:11:19.432688"
+  },
+  {
+    "id": "25df4acee07c",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/london-chess-classic-2026-bilan-ronde-5-10167.html",
+        "title": "Lire l'articleLondon Chess Classic 2026Levon Aronian reprend seul la tête à Londres",
+        "date": "2026-11-29T17:10:26.908159",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-11-29T17:10:26.908159",
+    "hittad": "2026-11-30T17:11:19.432693"
+  },
+  {
+    "id": "306d6baf7dbe",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/le-black-friday-est-prolonge-lundi-30-novembre-10116.html",
+        "title": "Lire l'articleLe Black Friday est prolongé lundi 30 novembre !1",
+        "date": "2026-11-29T17:10:26.908175",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-11-29T17:10:26.908175",
+    "hittad": "2026-11-30T17:11:19.432697"
+  },
+  {
+    "id": "2e18a3354b93",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/bodhana-sivanandan-est-elle-la-nouvelle-judit-polgar-10150.html",
+        "title": "Lire l'articleBodhana Sivanandan est-elle la nouvelle Judit Polgar ?",
+        "date": "2026-11-29T17:10:26.908189",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-11-29T17:10:26.908189",
+    "hittad": "2026-11-30T17:11:19.432701"
   },
   {
     "id": "b207e0439875",
@@ -236,30 +494,81 @@
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-jeunes-2026-classement-final-10162.html",
         "title": "Lire l'articleChampionnat du monde Jeunes 2026Marc Llari passe tout près d'un nouveau sacre",
-        "date": "2026-11-28T14:25:22.394686",
+        "date": "2026-11-29T17:10:26.908244",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-11-28T14:25:22.394686",
-    "hittad": "2026-11-29T14:26:13.135943"
+    "datum": "2026-11-29T17:10:26.908244",
+    "hittad": "2026-11-30T17:11:19.432705"
   },
   {
-    "id": "d0f367e4d3b0",
+    "id": "2e41e5559ed3",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Dansk Skak Union",
-        "url": "https://nyheder.skak.dk/2026/11/28/skakligaens-3-runde-spilles-soendag/?utm_source=rss&utm_medium=rss&utm_campaign=skakligaens-3-runde-spilles-soendag",
-        "title": "Skakligaens 3. runde spilles søndag",
-        "date": "Sat, 28 Nov 2026 14:55:11 +0000",
-        "tag": "Dansk Skak Union",
-        "_rss_content": "Søndag er der fuldt program i alle divisioner. Kampene starter kl. 12.00 og i skrivende stund er vi ikke bekendt med live-sendinger. Programmet i Skakligaen:Skanderborg &#8211; Nordre, Folkehuset, Ankersgade 21, 8000 Aarhus C.BMS &#8211; Brønshøj,Tapeten, Magleparken 5, 2750 BallerupNordkalotten &#8211; Køge, Frivilligcenter, Græsted Stationsvej 8 B, 3230 GræstedAarhus/Skolerne &#8211; Fredericia, Folkehuset, Ankersgade 21, 8000 Aarhus [&#8230;]"
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/11/30/kretsmesterskap-for-lag-2026-innlandet/",
+        "title": "Kretsmesterskap for lag 2026 – Innlandet",
+        "date": "Mon, 30 Nov 2026 16:58:30 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Søndag 29. november 2026 ble det spilt kretsmesterskap for lag i Innlandet. Vi har mottatt følgende rapport fra Sigurd Kittilsen, leder i Innlandet Sjakkkrets og Elverum Sjakklubb: Hamar Sjakkselskap kretsmestere for lag i Innlandet! Elverum, 29. november 2026 Forhåndsfavorittene fra Hamar vant alle sine kamper og tok en klar seier foran Gjøvik på andreplass og Les mer"
       }
     ],
-    "kalla_display": "Dansk Skak Union",
-    "datum": "Sat, 28 Nov 2026 14:55:11 +0000",
-    "hittad": "2026-11-29T14:26:13.135947"
+    "kalla_display": "Bergensjakk",
+    "datum": "Mon, 30 Nov 2026 16:58:30 +0000",
+    "hittad": "2026-11-30T17:11:19.432709"
+  },
+  {
+    "id": "3157c5fc3d6e",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/11/30/bergen-grand-prix-2026/",
+        "title": "Bergen Grand Prix 2026",
+        "date": "Mon, 30 Nov 2026 06:02:35 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Bergens Schakklub arrangerte Bergen Grand Prix 27-29. november 2026. Etter tre år på Ny-Krohnborg senter var man nå tilbake på Nordnes Bydelhus. Turneringen inngår i Norges Grand Prix 2026-27, og hadde to runder hurtigsjakk og fire runder langsjakk. Det var 61 deltakere, noe færre enn i 2025. I A-gruppen gikk Sigur H. Myny til topps, Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Mon, 30 Nov 2026 06:02:35 +0000",
+    "hittad": "2026-11-30T17:11:19.432713"
+  },
+  {
+    "id": "f85ce118860f",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/11/30/apent-kretsmesterskap-i-hurtigsjakk-for-oslo-2026-ngp/",
+        "title": "Åpent kretsmesterskap i hurtigsjakk for Oslo 2026 NGP",
+        "date": "Mon, 30 Nov 2026 06:02:22 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Sjakklubben Stjernen arrangerte Åpent kretsmesterskap i hurtigsjakk for Oslo NGP søndag 29. november 2026. Turneringen hadde 7 runder og inngår i Norges Grand Prix 2026-27. Det var 68 deltakere i Stjernens lokaler på Grünerløkka i Oslo. Favoritten GM Elham Amar gikk til topps i A-gruppen. Som i lørdagens kretsmesterskap i lynsjakk vant stormesteren alle sine Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Mon, 30 Nov 2026 06:02:22 +0000",
+    "hittad": "2026-11-30T17:11:19.432717"
+  },
+  {
+    "id": "fce7f9df3c5e",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/11/30/ostfoldmesterskapet-i-hurtigsjakk-2026/",
+        "title": "Østfoldmesterskapet i hurtigsjakk 2026",
+        "date": "Mon, 30 Nov 2026 06:02:07 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Østfoldmesterskapet i hurtigsjakk ble spilt søndag 29. november 2026 hos Vansjø Båtforening i Moss. Arrangøren Moss Schakklub kunne notere seg for 41 deltakere. Lars Johan Brodtkorb fra Horten gikk til topps med 6&#189; poeng på 7 runder. Siden vinneren ikke representerer en klubb i Østfold gikk kretsmestertittelen til spilleren på andreplass, Timian Martinius Månsson Solaas Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Mon, 30 Nov 2026 06:02:07 +0000",
+    "hittad": "2026-11-30T17:11:19.432722"
   },
   {
     "id": "428cf27843c5",
@@ -276,6 +585,40 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Sun, 29 Nov 2026 06:00:56 +0000",
-    "hittad": "2026-11-29T14:26:13.135952"
+    "hittad": "2026-11-30T17:11:19.432726"
+  },
+  {
+    "id": "640682bdb77c",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "English Chess Federation",
+        "url": "https://www.englishchess.org.uk/invitation-to-join-the-ecf-junior-academy/",
+        "title": "Invitation to join the ECF Junior Academy",
+        "date": "Mon, 30 Nov 2026 16:49:38 +0000",
+        "tag": "English Chess Federation",
+        "_rss_content": "The new English Chess Federation (ECF) Junior Academy, beginning in January 2027, is the successor of the preceding ECF Academy (2015-22), and aims to build on the successfully tried and..."
+      }
+    ],
+    "kalla_display": "English Chess Federation",
+    "datum": "Mon, 30 Nov 2026 16:49:38 +0000",
+    "hittad": "2026-11-30T17:11:19.432730"
+  },
+  {
+    "id": "40c4682809c0",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/opening-stories-the-nimzo-indian-and-the-pin-that-changed-1-d4",
+        "title": "Opening Stories: The Nimzo-Indian and the Pin That Changed 1.d4",
+        "date": "Mon, 30 Nov 2026 14:53:59 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "A bishop pins a knight and White starts avoiding the position. How Nimzowitsch's defence became every world champion's weapon against 1.d4."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Mon, 30 Nov 2026 14:53:59 GMT",
+    "hittad": "2026-11-30T17:11:19.432734"
   }
 ]
