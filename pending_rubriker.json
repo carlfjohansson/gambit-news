@@ -1,35 +1,19 @@
 [
   {
-    "id": "5487a6d50c1b",
+    "id": "813a3cafd182",
     "status": "pending",
     "rubriker": [
       {
         "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-december-1-2026",
-        "title": "Nakamura Wins Titled Tuesday December 1 2026",
-        "date": "2026-12-01T00:02:08.250975",
+        "url": "https://www.chess.com/news/view/chesscom-bots-december-2026-endgame-heroes",
+        "title": "Chesscom Bots December 2026 Endgame Heroes",
+        "date": "2026-12-02T05:18:03.227209",
         "tag": "Chess.com"
       }
     ],
     "kalla_display": "Chess.com",
-    "datum": "2026-12-01T00:02:08.250975",
-    "hittad": "2026-12-02T00:04:21.269733"
-  },
-  {
-    "id": "a66852b178d2",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/december-2026-fide-rating-list",
-        "title": "December 2026 Fide Rating List",
-        "date": "2026-12-01T00:02:08.251006",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-01T00:02:08.251006",
-    "hittad": "2026-12-02T00:04:21.269746"
+    "datum": "2026-12-02T05:18:03.227209",
+    "hittad": "2026-12-03T05:19:24.506466"
   },
   {
     "id": "d5dc3f63e2e7",
@@ -39,13 +23,45 @@
         "source": "Chess.com",
         "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
         "title": "2026 Fide World Chess Championship Game 7",
-        "date": "2026-12-01T00:02:08.251021",
+        "date": "2026-12-02T05:18:03.227250",
         "tag": "Chess.com"
       }
     ],
     "kalla_display": "Chess.com",
-    "datum": "2026-12-01T00:02:08.251021",
-    "hittad": "2026-12-02T00:04:21.269750"
+    "datum": "2026-12-02T05:18:03.227250",
+    "hittad": "2026-12-03T05:19:24.506485"
+  },
+  {
+    "id": "5487a6d50c1b",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-december-1-2026",
+        "title": "Nakamura Wins Titled Tuesday December 1 2026",
+        "date": "2026-12-02T05:18:03.227275",
+        "tag": "Chess.com"
+      }
+    ],
+    "kalla_display": "Chess.com",
+    "datum": "2026-12-02T05:18:03.227275",
+    "hittad": "2026-12-03T05:19:24.506493"
+  },
+  {
+    "id": "a66852b178d2",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/december-2026-fide-rating-list",
+        "title": "December 2026 Fide Rating List",
+        "date": "2026-12-02T05:18:03.227296",
+        "tag": "Chess.com"
+      }
+    ],
+    "kalla_display": "Chess.com",
+    "datum": "2026-12-02T05:18:03.227296",
+    "hittad": "2026-12-03T05:19:24.506500"
   },
   {
     "id": "3be586820563",
@@ -55,13 +71,13 @@
         "source": "Chess.com",
         "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
         "title": "2026 Fide World Chess Championship Game 6",
-        "date": "2026-12-01T00:02:08.251035",
+        "date": "2026-12-02T05:18:03.227318",
         "tag": "Chess.com"
       }
     ],
     "kalla_display": "Chess.com",
-    "datum": "2026-12-01T00:02:08.251035",
-    "hittad": "2026-12-02T00:04:21.269754"
+    "datum": "2026-12-02T05:18:03.227318",
+    "hittad": "2026-12-03T05:19:24.506506"
   },
   {
     "id": "69fefab5e547",
@@ -71,30 +87,115 @@
         "source": "Chess.com",
         "url": "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5",
         "title": "2026 London Chess Classic Rounds 2 5",
-        "date": "2026-12-01T00:02:08.251047",
+        "date": "2026-12-02T05:18:03.227339",
         "tag": "Chess.com"
       }
     ],
     "kalla_display": "Chess.com",
-    "datum": "2026-12-01T00:02:08.251047",
-    "hittad": "2026-12-02T00:04:21.269758"
+    "datum": "2026-12-02T05:18:03.227339",
+    "hittad": "2026-12-03T05:19:24.506513"
   },
   {
-    "id": "e2339efa9b90",
+    "id": "060c3bd52134",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/london-chess-classic-abdusattorov-aronian-ivanchuk-and-the-next-generation",
-        "title": "London Chess Classic - Round 6 live",
-        "date": "Tue, 01 Dec 2026 16:50:00 GMT",
+        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7",
+        "title": "Daniel King analyses Game 7",
+        "date": "Thu, 03 Dec 2026 02:18:51 GMT",
         "tag": "ChessBase",
-        "_rss_content": "While Gukesh and Sindarov are battling for the world championship title in Geneva, the 16th London Chess Classic, featuring a Masters and a Challengers section, is taking place from 25 November to 4 December. Defending champion Nodirbek Abdusattorov faces a field that includes Levon Aronian, Vasyl Ivanchuk and Nihal Sarin. The Challengers features a mix of experienced grandmasters and rising stars. Rounds kick off at 4 pm London time (5 pm CET) | Pictured: Gawain Maroroa Jones | Photo: London Chess Classic"
+        "_rss_content": "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 6 in his video analysis."
       }
     ],
     "kalla_display": "ChessBase",
-    "datum": "Tue, 01 Dec 2026 16:50:00 GMT",
-    "hittad": "2026-12-02T00:04:21.269762"
+    "datum": "Thu, 03 Dec 2026 02:18:51 GMT",
+    "hittad": "2026-12-03T05:19:24.506518"
+  },
+  {
+    "id": "45cdffd40373",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-7",
+        "title": "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead",
+        "date": "Wed, 02 Dec 2026 23:50:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame, an encouraging sign following two consecutive defeats. At the halfway mark of the match, however, Sindarov remains in a commanding position, having yet to make a major mistake. | Photo: FIDE / Michal Walusza"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Wed, 02 Dec 2026 23:50:00 GMT",
+    "hittad": "2026-12-03T05:19:24.506526"
+  },
+  {
+    "id": "d10bf21ef0ff",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/chessbase-27-openings-explained",
+        "title": "ChessBase ’27: Openings Explained",
+        "date": "Wed, 02 Dec 2026 20:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The latest version of our database program, ChessBase ’27, gives you a clear edge. It provides AI-powered opening training, for any position and any idea. Set an Elo bracket and ask the AI specific questions about positions, your upcoming opponents, your own repertoire. Take advange of the new version and always stay at least one move ahead of your opponents."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Wed, 02 Dec 2026 20:00:00 GMT",
+    "hittad": "2026-12-03T05:19:24.506531"
+  },
+  {
+    "id": "277a57b749ba",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/remembering-vlastimil-hort",
+        "title": "Remembering Vlastimil Hort",
+        "date": "Wed, 02 Dec 2026 12:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlpán won the rapid tournament, but some of the most memorable prizes came from Hort's personal collection of vintage watches, donated by his widow Brigitte. | Photo: The Vlastimil Hort Suite in the Hotel Don Giovanni | Photo: Nils Rohde"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Wed, 02 Dec 2026 12:00:00 GMT",
+    "hittad": "2026-12-03T05:19:24.506534"
+  },
+  {
+    "id": "facc4f13cc34",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess",
+        "title": "Rachel Reeves champions girls’ chess",
+        "date": "Wed, 02 Dec 2026 09:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Former Chancellor Rachel Reeves will help inspire the next generation of female chess players as she takes on a new role as Ambassador for Girls’ Chess. Guess who it was announced would receive the first funding allocation of £25,000 for the next year, with a total of £100,000 for training and travel costs through 2028. Her supporters include Nobel Prize winner Sir Demis Hassabis."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Wed, 02 Dec 2026 09:00:00 GMT",
+    "hittad": "2026-12-03T05:19:24.506538"
+  },
+  {
+    "id": "4f1c4ea4b5ce",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/brief-history-sicilian-dragon",
+        "title": "The Sicilian Dragon: A brief history",
+        "date": "Tue, 01 Dec 2026 23:50:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a brief history of this tricky opening. | Photo: Y. E. Nisenbaum / FIDE"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Tue, 01 Dec 2026 23:50:00 GMT",
+    "hittad": "2026-12-03T05:19:24.506541"
   },
   {
     "id": "a4c9b36cfc8a",
@@ -111,7 +212,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Tue, 01 Dec 2026 01:23:35 GMT",
-    "hittad": "2026-12-02T00:04:21.269765"
+    "hittad": "2026-12-03T05:19:24.506545"
   },
   {
     "id": "a8cea740978d",
@@ -128,7 +229,63 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Mon, 30 Nov 2026 22:40:00 GMT",
-    "hittad": "2026-12-02T00:04:21.269772"
+    "hittad": "2026-12-03T05:19:24.506548",
+    "liknar": {
+      "titel": "Sindarov tar ledningen efter Gukeshs tidsnödsmiss i VM-matchen",
+      "url": "https://gambit.se/sindarov-tar-ledningen-efter-gukeshs-tidsnodsmiss-i-vm-matchen/",
+      "datum": "2026-12-01"
+    }
+  },
+  {
+    "id": "f472d556104c",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/okategoriserade/2026/12/gotlandsk-klubb-firade-femarsjubileum/?utm_source=rss&utm_medium=rss&utm_campaign=gotlandsk-klubb-firade-femarsjubileum",
+        "title": "Gotländsk klubb firade femårsjubileum",
+        "date": "Wed, 02 Dec 2026 10:41:59 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Hemse Allmänna Schackklubb har firat sitt femårsjubileum med tårtkalas, simultan, blixt- och problemlösningstävling rapporterar Lasse Linusson, kassör i Hemse ASK och ordförande i Gotlands schackförbund. Fem. Det var temat för [&#8230;] Inlägget Gotländsk klubb firade femårsjubileum dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Wed, 02 Dec 2026 10:41:59 +0000",
+    "hittad": "2026-12-03T05:19:24.506552"
+  },
+  {
+    "id": "1061b7f294ed",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/distrikt-och-klubb/2026/12/marcus-uneson-gotlandsk-mastare/?utm_source=rss&utm_medium=rss&utm_campaign=marcus-uneson-gotlandsk-mastare",
+        "title": "Marcus Uneson gotländsk mästare",
+        "date": "Wed, 02 Dec 2026 09:53:28 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Marcus Uneson, Visby SK, försvarade sin titel som Gotlandsmästare i klassiskt schack när DM avgjordes i slutet av november, meddelar vår Gotlands-rapportör Lasse Linusson. Åtta spelare kom till start i [&#8230;] Inlägget Marcus Uneson gotländsk mästare dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Wed, 02 Dec 2026 09:53:28 +0000",
+    "hittad": "2026-12-03T05:19:24.506555"
+  },
+  {
+    "id": "f97a5f9b92a5",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/internationellt/2026/12/video-se-varldens-reaktioner-nar-sindarov-offrar-kvalitet/?utm_source=rss&utm_medium=rss&utm_campaign=video-se-varldens-reaktioner-nar-sindarov-offrar-kvalitet",
+        "title": "Video: Se världens reaktioner när Sindarov offrar kvalitet",
+        "date": "Wed, 02 Dec 2026 09:23:55 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Vi rapporterade i måndags om det spektakulära sjätte partiet i VM-matchen som utmanaren Javokhir Sindarov leder med 4–2 mot D Gukesh inför nästa omgång som spelas denna onsdag klockan 15.00. [&#8230;] Inlägget Video: Se världens reaktioner när Sindarov offrar kvalitet dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Wed, 02 Dec 2026 09:23:55 +0000",
+    "hittad": "2026-12-03T05:19:24.506558"
   },
   {
     "id": "8adac648aa34",
@@ -145,7 +302,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Tue, 01 Dec 2026 04:29:03 +0000",
-    "hittad": "2026-12-02T00:04:21.269777"
+    "hittad": "2026-12-03T05:19:24.506562"
   },
   {
     "id": "0b27b1f33c57",
@@ -162,7 +319,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Mon, 30 Nov 2026 19:53:50 +0000",
-    "hittad": "2026-12-02T00:04:21.269780"
+    "hittad": "2026-12-03T05:19:24.506565"
   },
   {
     "id": "d3c3fde5548c",
@@ -179,23 +336,23 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Mon, 30 Nov 2026 12:35:50 +0000",
-    "hittad": "2026-12-02T00:04:21.269783"
+    "hittad": "2026-12-03T05:19:24.506568"
   },
   {
-    "id": "5caeaf982570",
+    "id": "fb299677d9fa",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/gukesh-and-sindarovs-press-conference-after-game-6",
-        "title": "SpotlightTop storyRasika Ratnaparkhi·16 hours agoGukesh and Sindarov's press conference after Game 6",
-        "date": "2026-12-01T00:02:29.235645",
+        "url": "https://www.chessbase.in/news/gukesh-and-sindarov-press-conference-after-game-7",
+        "title": "SpotlightTop storyRasika Ratnaparkhi·this minuteGukesh and Sindarov press conference after Game 7",
+        "date": "2026-12-02T05:18:23.790302",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-01T00:02:29.235645",
-    "hittad": "2026-12-02T00:04:21.269787"
+    "datum": "2026-12-02T05:18:23.790302",
+    "hittad": "2026-12-03T05:19:24.506571"
   },
   {
     "id": "465f0f412ec1",
@@ -205,13 +362,45 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-12-01T00:02:29.235836",
+        "date": "2026-12-02T05:18:23.790611",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-01T00:02:29.235836",
-    "hittad": "2026-12-02T00:04:21.269790"
+    "datum": "2026-12-02T05:18:23.790611",
+    "hittad": "2026-12-03T05:19:24.506575"
+  },
+  {
+    "id": "5068339d5050",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-7-10166.html",
+        "title": "Championnat du monde 2026Gukesh stoppe l'hémorragie grâce à une Française maîtrisée",
+        "date": "2026-12-02T05:18:34.351946",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-02T05:18:34.351946",
+    "hittad": "2026-12-03T05:19:24.506578"
+  },
+  {
+    "id": "75de476dcc36",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/carlsen-n-a-plus-que-12-petits-points-d-avance-au-classement-mondial-10168.html",
+        "title": "Lire l'articleCarlsen n’a plus que 12 petits points d’avance au classement mondial !2",
+        "date": "2026-12-02T05:18:34.351990",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-02T05:18:34.351990",
+    "hittad": "2026-12-03T05:19:24.506582"
   },
   {
     "id": "d6f09a7a2e54",
@@ -220,14 +409,19 @@
       {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-ronde-6-10165.html",
-        "title": "Lire l'articleChampionnat du monde 2026Sindarov double la mise et assomme Gukesh !19",
-        "date": "2026-12-01T00:02:39.465532",
+        "title": "Lire l'articleChampionnat du monde 2026Sindarov double la mise et assomme Gukesh !21",
+        "date": "2026-12-02T05:18:34.352031",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-12-01T00:02:39.465532",
-    "hittad": "2026-12-02T00:04:21.269794"
+    "datum": "2026-12-02T05:18:34.352031",
+    "hittad": "2026-12-03T05:19:24.506586",
+    "liknar": {
+      "titel": "Sindarov tar ledningen efter Gukeshs tidsnödsmiss i VM-matchen",
+      "url": "https://gambit.se/sindarov-tar-ledningen-efter-gukeshs-tidsnodsmiss-i-vm-matchen/",
+      "datum": "2026-12-01"
+    }
   },
   {
     "id": "b13e08ab9f3e",
@@ -237,13 +431,30 @@
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/un-calendrier-de-l-avent-pour-les-passionnes-d-echecs-10152.html",
         "title": "Lire l'articleUn calendrier de l’Avent pour les passionnés d’échecs !",
-        "date": "2026-12-01T00:02:39.465560",
+        "date": "2026-12-02T05:18:34.352049",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-12-01T00:02:39.465560",
-    "hittad": "2026-12-02T00:04:21.269797"
+    "datum": "2026-12-02T05:18:34.352049",
+    "hittad": "2026-12-03T05:19:24.506589"
+  },
+  {
+    "id": "8f5e7670538b",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/twic-news-feed/gukesh-steadies-the-ship-with-a-draw-in-game-7",
+        "title": "Gukesh steadies the ship with a draw in game 7 - 7",
+        "date": "Thu Dec  3 00:25:00 2026",
+        "tag": "TWIC",
+        "_rss_content": "The seventh game of the World Chess Championship in Geneva was drawn in 48 moves. After losing two games in a row Gukesh still came for a fight. He chose the French Defence hoping for a sharp struggle. Sindarov tried to calm things down with the Exchange Variation but they still ended up playing an intricate game which required great accuracy. Sindarov keeps his two point lead, 4.5-2.5."
+      }
+    ],
+    "kalla_display": "TWIC",
+    "datum": "Thu Dec  3 00:25:00 2026",
+    "hittad": "2026-12-03T05:19:24.506592"
   },
   {
     "id": "159fb5fd122e",
@@ -260,7 +471,29 @@
     ],
     "kalla_display": "TWIC",
     "datum": "Mon Nov 30 21:18:00 2026",
-    "hittad": "2026-12-02T00:04:21.269800"
+    "hittad": "2026-12-03T05:19:24.506596",
+    "liknar": {
+      "titel": "Sindarov tar ledningen efter Gukeshs tidsnödsmiss i VM-matchen",
+      "url": "https://gambit.se/sindarov-tar-ledningen-efter-gukeshs-tidsnodsmiss-i-vm-matchen/",
+      "datum": "2026-12-01"
+    }
+  },
+  {
+    "id": "ec8eaca5ea1b",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/02/tilmeldingen-til-skaklejren-paa-tjele-efterskole-2027-er-aaben/?utm_source=rss&utm_medium=rss&utm_campaign=tilmeldingen-til-skaklejren-paa-tjele-efterskole-2027-er-aaben",
+        "title": "Tilmeldingen til Skaklejren på Tjele Efterskole 2027 er åben!",
+        "date": "Wed, 02 Dec 2026 09:00:00 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "Arrangørteamet bag Skaklejren på Tjele Efterskole har åbnet for tilmeldingen til 2027 &#8211; skak.dk bringer her invitationen: En hel uge med skak, nye venskaber og masser af sjove aktiviteter! Fra den 25. til 31. juli 2027 inviterer foreningen God Kamp igen børn og unge fra hele landet til skaksommerlejr på Tjele Efterskole. Tilmeldingen er nu [&#8230;]"
+      }
+    ],
+    "kalla_display": "Dansk Skak Union",
+    "datum": "Wed, 02 Dec 2026 09:00:00 +0000",
+    "hittad": "2026-12-03T05:19:24.506599"
   },
   {
     "id": "f4db63a486c7",
@@ -277,7 +510,109 @@
     ],
     "kalla_display": "Dansk Skak Union",
     "datum": "Tue, 01 Dec 2026 15:54:34 +0000",
-    "hittad": "2026-12-02T00:04:21.269804"
+    "hittad": "2026-12-03T05:19:24.506602"
+  },
+  {
+    "id": "9b9ea0ae0e04",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/02/nortekk-superlyn-desember-2026/",
+        "title": "Nortekk Superlyn desember 2026",
+        "date": "Wed, 02 Dec 2026 05:54:03 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Oslo Schakselskap arrangerte årets siste Nortekk Superlyn tirsdag 1. desember 2026. Spillestad var klubbens lokaler i Bogstadveien 30. IM Håvard Haug vant tilsvarende turneringer i oktober og november, men måtte denne gang gi tapt for GM Elham Amar. Stormesteren vant innbyrdes oppgjør mot Haug i fjerde runde, og gikk til topps med maksimale 9 poeng. Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Wed, 02 Dec 2026 05:54:03 +0000",
+    "hittad": "2026-12-03T05:19:24.506606"
+  },
+  {
+    "id": "58f242e798ef",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/02/bergen-desemberhurtigsjakk-1-2026/",
+        "title": "Bergen Desemberhurtigsjakk 1-2026",
+        "date": "Wed, 02 Dec 2026 05:53:53 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Bergens Schakklub arrangerer tre ratede hurtigsjakkturneringer i desember. Den første av disse var Bergen Desemberhurtigsjakk 1, spilt tirsdag 1. desember 2026. Favoritten IM Kjetil Stokke gikk til topps etter å ha vunnet alle sine 6 partier. Unge Theodor Mend Rune Hellebø ble nummer to med sine 5 poeng, mens Henrik Anglevik og Navadeep Raja på Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Wed, 02 Dec 2026 05:53:53 +0000",
+    "hittad": "2026-12-03T05:19:24.506609"
+  },
+  {
+    "id": "e24f50d87603",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/01/salesforce-fide-world-championship-2026-4-6-runde/",
+        "title": "Salesforce FIDE World Championship 2026 – 4-6. runde",
+        "date": "Tue, 01 Dec 2026 05:56:58 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "I VM-matchen Salesforce FIDE World Championship mellom GM Gukesh Dommaraju (IND 2710) og GM Javokhir Sindarov (UZB 2782) har sistnevnte tatt et langt steg mot VM-tittelen. Etter remis i fjerde matchparti vant den 20-årige usbekeren både femte og sjette parti. Seieren i femte parti kom etter en stygg feil fra Gukesh, men det sjette partiet var Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Tue, 01 Dec 2026 05:56:58 +0000",
+    "hittad": "2026-12-03T05:19:24.506612"
+  },
+  {
+    "id": "f7e49a1d3fdc",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/01/kroatisk-lagmesterskap-2026/",
+        "title": "Kroatisk lagmesterskap 2026",
+        "date": "Tue, 01 Dec 2026 05:56:46 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Norgestreer GM Johan-Sebastian Christiansen (2633) spilte Kroatisk lagmesterskap fra 20. til 29. november 2026. Nordmannen var på tredjebord for ŠK. Mornar fra Split, og tok 7&#189; poeng på sine 9 partier. Dette ga en solid ratingprestasjon på 2686, og 6 ratingpoeng i pluss. Førsteplassen gikk til GŠK. Solin-Cemex fra Solin med 17 av 18 mulige Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Tue, 01 Dec 2026 05:56:46 +0000",
+    "hittad": "2026-12-03T05:19:24.506615"
+  },
+  {
+    "id": "c3ef69624c86",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/11/30/fridrik-olafsson-memorial-2026/",
+        "title": "Fridrik Olafsson Memorial 2026",
+        "date": "Mon, 30 Nov 2026 20:00:59 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Den islandske stormesterturneringen Fridrik Olafsson Memorial ble spilt i Reykjavik fra 24. til 29. november 2026. Det var to norske deltakere som begge kjempet helt i toppen. Førsteplass gikk til GM Ivan Schitco (MDA 2496) med 7 poeng på 9 runder, mens norske IM Tor Fredrik Kaasen (2497) og GM Aksel Bu Kvaløy (2507) tok Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Mon, 30 Nov 2026 20:00:59 +0000",
+    "hittad": "2026-12-03T05:19:24.506618"
+  },
+  {
+    "id": "b84f3b5ecaf2",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/carlsen-takes-on-london",
+        "title": "Carlsen Takes On London",
+        "date": "Wed, 02 Dec 2026 16:22:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Carlsen plays an open Super Rapid in London on 5 and 6 December, so anyone could face the world number one."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Wed, 02 Dec 2026 16:22:00 GMT",
+    "hittad": "2026-12-03T05:19:24.506622"
   },
   {
     "id": "0860d18a36cc",
@@ -294,7 +629,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Tue, 01 Dec 2026 13:35:00 GMT",
-    "hittad": "2026-12-02T00:04:21.269807"
+    "hittad": "2026-12-03T05:19:24.506625"
   },
   {
     "id": "f19a9c56b38e",
@@ -311,7 +646,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Tue, 01 Dec 2026 11:37:44 GMT",
-    "hittad": "2026-12-02T00:04:21.269810"
+    "hittad": "2026-12-03T05:19:24.506628"
   },
   {
     "id": "a6f7ab017b89",
@@ -328,7 +663,12 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Tue, 01 Dec 2026 09:19:00 GMT",
-    "hittad": "2026-12-02T00:04:21.269813"
+    "hittad": "2026-12-03T05:19:24.506632",
+    "liknar": {
+      "titel": "Sindarov tar ledningen efter Gukeshs tidsnödsmiss i VM-matchen",
+      "url": "https://gambit.se/sindarov-tar-ledningen-efter-gukeshs-tidsnodsmiss-i-vm-matchen/",
+      "datum": "2026-12-01"
+    }
   },
   {
     "id": "1a7003bc32ca",
@@ -345,7 +685,7 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Mon, 30 Nov 2026 23:50:00 GMT",
-    "hittad": "2026-12-02T00:04:21.269816"
+    "hittad": "2026-12-03T05:19:24.506635"
   },
   {
     "id": "66fcbfa301ac",
@@ -362,6 +702,6 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Mon, 30 Nov 2026 17:00:00 GMT",
-    "hittad": "2026-12-02T00:04:21.269819"
+    "hittad": "2026-12-03T05:19:24.506638"
   }
 ]
