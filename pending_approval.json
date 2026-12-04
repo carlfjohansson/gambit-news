@@ -1,251 +1,210 @@
 [
   {
-    "source": "Schack.se",
-    "original_url": "https://schack.se/nyhet/junior-och-ungdom/2026/11/spannande-juniortavling-i-dreamhack/?utm_source=rss&utm_medium=rss&utm_campaign=spannande-juniortavling-i-dreamhack",
-    "original_title": "Spännande juniortävling i Dreamhack",
-    "swedish_title": "Fem delar ledningen i ChessParty på Dreamhack",
-    "swedish_content": "ChessParty junior tournament avgörs på Stockholmsmässan i samband med Dreamhack och har lockat ett startfält på omkring 100 spelare. Inför söndagens avslutning delar fem spelare med rating över eller strax under 2000 ledningen på maximala 4 poäng. Turneringen har även attraherat unga spelare utan klubbtillhörighet, däribland Linnea Johansson Öhman som gör sin första officiella tävling på lång tid.",
-    "date": "Sun, 29 Nov 2026 09:12:36 +0000",
-    "tag": "Svenska Schackförbundet",
-    "processed_at": "2026-12-01T05:30:34.809738",
-    "bild_filnamn": "bildbanken-AdCCQ40-tt.jpg",
-    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
-    "bild_alternativ": [
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AdCCQ40-tt.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/ALFEPv9u_z.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/ALFEWEUlDG.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/A0HBfMhAQv.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      }
-    ]
-  },
-  {
-    "source": "Chess.com",
-    "original_url": "https://www.chess.com/news/view/vaz-savitha-shri-win-world-junior-championship-2026",
-    "original_title": "Vaz Savitha Shri Win World Junior Championship 2026",
-    "swedish_title": "Ethan Vaz yngste VM-juniormästaren genom tiderna",
-    "swedish_content": "Den 15-årige indiske stormästaren Ethan Vaz vann Världsmästerskapet för juniorer 2026 i Caracas, Venezuela, och slog därmed Joël Lautiers 38 år gamla rekord som yngsta vinnare av turneringen. Fransmannen Lautier var 15 år och fem månader när han vann i Adelaide 1988 – Vaz var 15 år och två månader.\n\nVaz avgjorde med 9 poäng av 11 möjliga, ett halvt poäng före IM Khagan Ahmad (Azerbajdzjan) och GM Vuppala Prraneeth (Indien), som delade andraplatsen. Ahmad tog silvret tack vare bättre koefficient, medan Prraneeth fick bronset.\n\nVaz inledde turneringen med sex raka vinster, däribland två segrar samma dag mot stormästarna Erdem Khubukshanov och Prraneeth Vuppala, och ledde ensam efter nio ronder. I den näst sista ronden förlorade han dock sin enda parti i turneringen, mot paraguayanen Juan Sebastián Melián, vilket gjorde att Ahmad kom ikapp till 8/10. I sista ronden vann Vaz med svart mot ecuadorianen Christopher Leonel Garzón Zapatanga och säkrade titeln, medan Melián spelade remi mot Ahmad.\n\nI flicktävlingen dominerade den 19-åriga indiska IM Savitha Shri B, som gick obesegrad genom turneringen med 9,5/11 poäng – ett helt poäng före silvermedaljören FM Chen Yining (Kina). Bronset gick till en annan indiska, WFM V. C. Nivedita, vilket gav Indien fyra av sex medaljer totalt.\n\nDärmed säkrade Indien ett dubbelt guld i både den öppna klassen och flicktävlingen – landets andra sådana sweep sedan 2008. Turneringen, som spelades 18–27 november på Eurobuilding Hotel & Suites, samlade 103 spelare från 32 länder, varav 41 representerade värdlandet Venezuela – det minsta sammanlagda startfältet sedan 2003.",
-    "date": "2026-11-29T17:09:51.640531",
-    "tag": "Chess.com",
-    "processed_at": "2026-12-01T05:30:58.666502",
-    "alla_kallor": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/vaz-savitha-shri-win-world-junior-championship-2026"
-      },
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnats-du-monde-juniors-2026-bilan-10163.html"
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/ethan-vaz-sets-record-as-youngest-world-junior-champion"
-      },
-      {
-        "source": "ChessBase España",
-        "url": "https://es.chessbase.com/post/world-junior-championship-2026-reportaje"
-      }
-    ],
-    "alla_urler": [
-      "https://www.chess.com/news/view/vaz-savitha-shri-win-world-junior-championship-2026",
-      "https://www.europe-echecs.com/art/championnats-du-monde-juniors-2026-bilan-10163.html",
-      "https://chessnewsnetwork.com/article/ethan-vaz-sets-record-as-youngest-world-junior-champion",
-      "https://es.chessbase.com/post/world-junior-championship-2026-reportaje"
-    ],
-    "bild_filnamn": "bildbanken-An4IjvZpMI.jpg",
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/brief-history-sicilian-dragon",
+    "original_title": "The Sicilian Dragon: A brief history",
+    "swedish_title": "Sindarov vann med Sicilianska draken mot Gukesh",
+    "swedish_content": "Javokhir Sindarov använde Sicilianska draken för att vinna parti sex i VM-matchen mot Gukesh Dommaraju, vilket gav honom hans andra hela poäng i matchen. Draken är en av schackhistoriens mest omtalade öppningar och sägs ha fått sitt namn omkring 1901 av ryssen Fyodor Dus-Chotimirsky, som var amatörastronom och tyckte att svarts bondeuppställning påminde om stjärnbilden Draco. I varianten fianchetteras svarts mörkrutiga löpare på g7 framför den egna kungen, till skillnad från många andra sicilianska uppställningar där löparen får en mer undanskymd roll.",
+    "date": "Tue, 01 Dec 2026 23:50:00 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-04T04:58:06.990926",
+    "bild_filnamn": "bildbanken-Af8EnQ5YbY.jpg",
     "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
     "bild_alternativ": [
       {
         "kalla": "commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/ETC_Goteborg2005.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "kredit": "Foto: The original uploader was  Brittle heaven  at  English Wikipedia . (Wikimedia Commons, Attribution)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Lautier%2C_Joel.JPG/960px-Lautier%2C_Joel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Rodrigo Fernández (Wikimedia Commons, CC BY-SA 3.0)"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/An4IjvZpMI.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AmRF4TsTdl.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AmTFA2JN8F.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AmUC3X4wLg.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      }
-    ]
-  },
-  {
-    "source": "Chessdom",
-    "original_url": "https://www.chessdom.com/the-european-chess-union-faces-independence-challenge/",
-    "original_title": "The European Chess Union faces independence challenge",
-    "swedish_title": "Maktkamp inom europeiska schackunionen ECU",
-    "swedish_content": "ECU befinner sig i en allvarlig politisk kris sedan Malcolm Pein i november 2026 inlett arbetet för att kalla till en extraordinär generalförsamling inom unionen, med stöd av Österrikes schackförbundsordförande Michael Stöttinger. Initiativet syftar till att utmana nuvarande president Zurab Azmaiparashvili och unionens ledning.\n\nKontroversen handlar bland annat om ett föreslaget finansiellt åtagande på 4 miljoner euro över fyra år, uppgivet kopplat till Freedom Finance Europe och villkorat av att ECU får en ny ledning. Azmaiparashvili har ifrågasatt förslagets transparens och om det kan innebära utomstående inflytande över organisationen, medan initiativtagarna å sin sida pekar på bristande styrning.\n\nAzmaiparashvili valdes till ECU-president den 18 juli 2026 med 35 röster, mot sju för Bachar Kouatly och elva för Łukasz Turlej. Kampanjen mot honom inleddes bara två månader senare, strax efter FIDE:s presidentval, där Pein ställde upp som running mate till Jan Henric Buettner – ett lag som slogs ut redan i första omgången. Inför andra omgången ingick Pein en överenskommelse med kandidaten Timur Turlov om att rekommendera sina väljare att rösta på denne, ett avtal Pein offentliggjorde delar av på X den 26 september.\n\nVad som händer härnäst beror på hur många nationella förbund som ställer sig bakom kravet på en extraordinär generalförsamling.",
-    "date": "Mon, 30 Nov 2026 09:34:31 +0000",
-    "tag": "Chessdom",
-    "processed_at": "2026-12-01T05:31:18.299378",
-    "bild_alternativ": []
-  },
-  {
-    "source": "Europe Echecs",
-    "original_url": "https://www.europe-echecs.com/art/london-chess-classic-2026-bilan-ronde-5-10167.html",
-    "original_title": "Lire l'articleLondon Chess Classic 2026Levon Aronian reprend seul la tête à Londres",
-    "swedish_title": "Aronian ensam i ledningen i London Chess Classic",
-    "swedish_content": "Levon Aronian leder Masters-turneringen i London Chess Classic med tre segrar på fem ronder och 4 poäng av 5 möjliga. Titelförsvararen Nodirbek Abdusattorov och den 17-årige ukrainaren Ihor Samunenkov följer ett halvt poäng bakom. Efter vilodagen på måndag möter Abdusattorov Aronian med vita pjäser i vad som kan bli en avgörande parti, som sänds direkt på Europe Échecs.",
-    "date": "2026-11-29T17:10:26.908159",
-    "tag": "Europe Echecs",
-    "processed_at": "2026-12-01T05:31:27.155750",
-    "bild_alternativ": [
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Grenke_Chess_Classic_2015_Baden-Baden.JPG/960px-Grenke_Chess_Classic_2015_Baden-Baden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: GFHund (Wikimedia Commons, CC BY 3.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Levon_Aronian_2013%282%29.jpg/960px-Levon_Aronian_2013%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: This photo was taken by  Przemysław Jahr  Autorem zdjęcia jest  Przemysław Jahr   Wykorzystując zdjęcie proszę podać jako autora:  Przemysław Jahr / Wikimedia Commons (Wikimedia Commons, CC BY-SA 3.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/London_Chess_Classic_2016_Day2-13_%2831191033580%29.jpg/960px-London_Chess_Classic_2016_Day2-13_%2831191033580%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Wolfgang Jekel (Wikimedia Commons, CC BY 2.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Stamp_of_Armenia_-_2013_-_Colnect_809234_-_Armenia_wins_chess_olympiad_2012.jpeg/960px-Stamp_of_Armenia_-_2013_-_Colnect_809234_-_Armenia_wins_chess_olympiad_2012.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Post of Armenia (Wikimedia Commons, Public domain)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/File-Uzbekistan_Chess_Team_at_the_44th_Chess_Olympiad_%283%29.jpg/960px-File-Uzbekistan_Chess_Team_at_the_44th_Chess_Olympiad_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Yoshlar ishlari agentligi (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Nodirbek_Abdusattorov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Nodirbek_Abdusattorov_chess_player.jpg/960px-Nodirbek_Abdusattorov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javokhir_Sindarov_chess_player.jpg/960px-Javokhir_Sindarov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "kredit": "Foto: Husniddin Ato (Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Women_and_men%27s_Chess_Olympiad_teams_of_Uzbekistan_%2845th_chess_olympiad%29.jpg/960px-Women_and_men%27s_Chess_Olympiad_teams_of_Uzbekistan_%2845th_chess_olympiad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: MiroJP (Wikimedia Commons, CC BY-SA 4.0)"
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EnQ5YbY.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EosVlC6.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EwJp4qG.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8ExenfeD.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/IhorSamunenkov23.jpg/960px-IhorSamunenkov23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Stefan64 (Wikimedia Commons, CC BY-SA 3.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/D_Gukesh_at_2025_Tata_Steel_CT.jpg/960px-D_Gukesh_at_2025_Tata_Steel_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/IhorSamunenkov23a.jpg/960px-IhorSamunenkov23a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Stefan64 (Wikimedia Commons, CC BY-SA 3.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gukesh_in_2025.jpg/960px-Gukesh_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ihor_Samunenkov_2026_Olympiad.jpg/960px-Ihor_Samunenkov_2026_Olympiad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Yunfan Zhao  / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gukesh_in_2025_%28cropped%29.jpg/960px-Gukesh_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Team_Ukraine_2026_Olympiad.jpg/960px-Team_Ukraine_2026_Olympiad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Yunfan Zhao / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/TataSteelChess2023-22.jpg/960px-TataSteelChess2023-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Vysotsky (Wikimedia Commons, CC BY-SA 4.0)"
       }
     ]
   },
   {
-    "source": "Chess.com",
-    "original_url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
-    "original_title": "2026 Fide World Chess Championship Game 5",
-    "swedish_title": "Sindarov tar ledningen efter Gukeshs tidsnödsmiss i VM-matchen",
-    "swedish_content": "Javokhir Sindarov leder nu VM-matchen i Genève med 3–2 efter att ha vunnit det femte partiet mot regerande världsmästaren D Gukesh på söndagen. Det var den första segern i matchen efter fyra raka remier, och den kom efter en kostsam felbedömning av indiern i ett slutspel som annars såg jämnt ut.\n\nDagen innan, i det fjärde partiet, var det istället Gukesh som briljerade. I den urgamla öppningen Ryskt parti (1.e4 e5 2.Sf3 Sf6) överraskade världsmästaren med det förberedda 9.Db1!, en idé som fick applåder av schackvärlden. Hade Sindarov reflexmässigt rockerat kort hade Gukesh svarat med det snygga taktiska slaget 10.Sxd5!!, där 10…Dxd5 möts av 11.c4 med problem för svarts springare på e4. Sindarov såg dock faran i tid, avstod rockaden och spelade istället 9…Sxc3!, vilket redde ut ställningen. Partiet slutade remi, och efter fyra partier stod det 2–2 mellan utmanaren och världsmästaren.\n\nI det femte partiet bytte Sindarov strategi och öppnade med 1.Sf3 istället för 1.e4, som han använt utan större framgång i partierna ett och tre. Draget 15.Tfd1 var inte det mest exakta och ledde till en i princip jämn ställning, men uzbeken behöll ett litet plus tack vare en framskjuten bonde på h6. Med bara tio minuter kvar till tidskontrollen på drag 40 tillbringade Gukesh nästan två och en halv minut på det ödesdigra 31…Dd2?, ett drag som till synes förenklade ställningen men i själva verket förlorade partiet. Stormästaren Peter Svidler påpekade efteråt att sådana drag, enligt sovjetisk schackskola, kan vara förrädiskt dåliga om de inte renodlat ger jämvikt – vilket visade sig stämma här. Sindarov utnyttjade situationen effektivt och behövde bara dryga minuten för att spela de avgörande dragen 33–36, där hans torn trängde in på sista raden. Gukesh gav upp på drag 47 utan någon reell chans att komma tillbaka.\n\nHistoriskt har det femte partiet ofta blivit en vändpunkt i VM-matcher. Fyra gånger tidigare i schackhistorien har de första fyra partierna slutat remi innan det första avgörandet kommit i just parti fem – 1910 (Lasker–Schlechter), 1921 (Lasker–Capablanca), 1951 (Botvinnik–Bronstein) och 2013 (Anand–Carlsen). I samtliga fall var det utmanaren som tog den första segern, precis som nu. Två av dessa utmanare, José Raúl Capablanca och Magnus Carlsen, gick vidare och erövrade världstiteln, medan Carl Schlechter och David Bronstein fick nöja sig med delat resultat i sina matcher.\n\nGukesh har dock varit i en liknande situation tidigare. I sin VM-match mot Ding Liren 2024 förlorade han det första partiet men studsade tillbaka och vann till slut hela matchen. Nu väntar sjätte partiet på måndagen, med start klockan 15.00 svensk tid. Gukesh har vita pjäserna och behöver svara för att inte hamna ytterligare efter i jakten på de 7,5 poäng som krävs för titeln.",
-    "date": "2026-11-28T14:24:46.557518",
-    "tag": "Chess.com",
-    "processed_at": "2026-12-01T05:32:22.978675",
+    "source": "Schack.se",
+    "original_url": "https://schack.se/nyhet/okategoriserade/2026/12/gotlandsk-klubb-firade-femarsjubileum/?utm_source=rss&utm_medium=rss&utm_campaign=gotlandsk-klubb-firade-femarsjubileum",
+    "original_title": "Gotländsk klubb firade femårsjubileum",
+    "swedish_title": "Hemse ASK firade femårsjubileum med simultan och blixt",
+    "swedish_content": "Hemse Allmänna Schackklubb firade sitt femårsjubileum på Hemsegården med tårtkalas, simultanschack, blixtturnering och problemlösning. 29 skolelever och 16 vuxna deltog i firandet, där ordförande Sture Arrhed höll jubileumstal och klubbens junior Unne Sutare inledde kvällen på piano med ”Anthem” ur musikalen ”Chess”. Författaren Mikael Wiander berättade om en drabbning med Judit Polgar och spelade sedan simultan mot kö av deltagare, med företräde för juniorer. Albin Berglund från Visby schackklubb vann sitt simultanparti och tog dessutom hem blixtturneringen med full pott över 7 ronder, medan hemmajunioren Algot Ahlström löste schackproblemen bäst. Klubben har i dag 68 registrerade medlemmar, flertalet skolelever, och jubileet fick arrangemangsstöd av Region Gotland.",
+    "date": "Wed, 02 Dec 2026 10:41:59 +0000",
+    "tag": "Svenska Schackförbundet",
+    "processed_at": "2026-12-04T04:58:19.616102",
+    "bild_filnamn": "bildbanken-9BRG3F1iYh.jpg",
+    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
+    "bild_alternativ": [
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/9BRG3F1iYh.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/8vQB7LUJri.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Chess_Park%2C_Santa_Monica_Beach_%288357676702%29.jpg/960px-Chess_Park%2C_Santa_Monica_Beach_%288357676702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: InSapphoWeTrust  from Los Angeles, California, USA (Wikimedia Commons, CC BY-SA 2.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/GCF_logo.png/960px-GCF_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Richárd Nagy (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Top_chess_GM.png/960px-Top_chess_GM.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: El Comandante (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Top_chess_GM_%28desaturated%29.png/960px-Top_chess_GM_%28desaturated%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: El Comandante (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/AuFJ1onMJF.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/B2FDpY1kEE.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/AlHDb2jxKx.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/AdIDAdGcYy.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      }
+    ]
+  },
+  {
+    "source": "Chess News Network",
+    "original_url": "https://chessnewsnetwork.com/article/fide-demands-answer-from-wr-chess",
+    "original_title": "FIDE Demands Answer from WR Chess",
+    "swedish_title": "FIDE kräver svar från WR Chess om toppmöte",
+    "swedish_content": "WR Chess, genom Wadim Rosenstein, bjöd den 29 november in alla nationella federationer till ett International Chess Federations Summit i Bangkok 25–28 december 2026, med resor och boende betalda för officiella delegater. Mötet ska enligt inbjudan behandla god styrning, finansiell transparens och schackets framtid, och avslutas med en frivillig Bangkok-deklaration.\n\nFIDE svarade redan dagen efter, den 30 november, i ett brev undertecknat av Adil Kozhikhov, chef för presidentens kansli. Brevet uttrycker \"allvarlig oro\" kring delegaternas oberoende och valhemligheten, med hänvisning till artikel 17.15 i FIDE:s stadgar om sluten röstning, och pekar på att mötet flyttades från Dubai till Bangkok inom loppet av några timmar. FIDE ställer fem konkreta frågor till WR Chess – bland annat om mötesagendan rör frågor från FIDE:s generalförsamling, vilka villkor som gäller för det finansiella stödet, och hur valhemligheten ska skyddas vid den digitala omröstningen – och begär skriftligt svar senast den 4 december. FIDE meddelar även att man avser att begära ett rådgivande yttrande från sin etik- och disciplinnämnd.\n\nWR Chess publicerade brevet i sin helhet på tisdagen och frågade offentligt om samma krav ställs på alla aktörer i schackvärlden. Brevet från FIDE påstår inte att några regler har brutits.",
+    "date": "Tue, 01 Dec 2026 11:37:44 GMT",
+    "tag": "Chess News Network",
+    "processed_at": "2026-12-04T04:58:36.339082",
+    "bild_alternativ": []
+  },
+  {
+    "source": "Europe Echecs",
+    "original_url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-ronde-6-10165.html",
+    "original_title": "Championnat du monde 2026Ronde 6 : Gukesh doit réagir !",
+    "swedish_title": "RUBRIK: Sindarov tar kommandot efter två raka segrar mot Gukesh",
+    "swedish_content": "Javokhir Sindarov har tagit ett rejält grepp om VM-matchen i Genève mot regerande världsmästaren D Gukesh. Efter att de fyra första partierna slutat remi bröts dödläget i femte partiet, då utmanaren tog sin första seger i matchen. Två dagar senare, i det sjätte partiet, levererade Sindarov ännu en vinst – och den här gången med en briljans som fick hela schackvärlden att häpna. Matchställningen är nu 4–2 till Sindarov, med åtta partier kvar att spela.\n\nI sjätte partiet överraskade Sindarov sin motståndare redan i öppningen. Istället för den solida Petroff-öppning han använt tidigare i matchen valde han som svart sicilianskt, med 2...g6 och en Hyperaccelerated Dragon-uppställning. Beslutet visade sig vara mycket välgrundat. Gukesh kände inte igen 10...f6 och tvingades tänka i cirka 25 minuter på sitt svar, och ytterligare 22 minuter på nästa drag. Redan vid drag tolv hade världsmästaren förbrukat 51 minuter av sin klocka, mot bara tre för Sindarov.\n\nHöjdpunkten kom i drag 13, efter att Gukesh spelat 12.Qg3 och 13.Be3. Sindarov svarade med det spektakulära 13...Txf3!!, ett rent kvalitetsoffer – torn för springare – för att öppna den långa diagonalen för sin mörkfältslöpare och samtidigt avlägsna en springare som kontrollerade viktiga centrala rutor. Gukesh tog materialet och försvarade sig till en början korrekt. Vid drag 18 fanns en möjlighet till remi genom ställningsupprepning, men Sindarov tackade nej och fortsatte att pressa medan motståndarens klocka sjönk allt lägre. Vändpunkten kom med 21.Qe2, som bedöms som en felaktighet, och det avgörande misstaget 23.Qg4, som drog damen bort från kungens försvar. Sindarov slog till direkt med 23...Sa4, och två drag senare gav Gukesh upp – efter bara 25 drag.\n\nEfter partiet förklarade Sindarov sitt öppningsval: \"Normally, after a win, everyone expects again a Petroff, a more solid game. He probably spent more time [preparing] the Petroff.\" Han tillade att han trivs särskilt bra i den typen av skarpa ställningar. Gukesh var ärlig om vad som gick fel och sade att han inte kunde minnas sin förberedelse och agerat lite för förhastat, men att han skulle försöka resa sig igen.\n\nPartiet väckte stor uppmärksamhet bland experter och kommentatorer. Magnus Carlsen, som själv fyllde 36 år samma dag och medverkade i sändningen tillsammans med Judit Polgar och Arturs Neiksans, kallade kvalitetsoffret för \"modernt schack\" och beskrev idén som mycket svår att greppa i stunden. Flera bedömare liknade Sindarovs aggressiva spelstil vid Garri Kasparov i sin krafts dagar. Även svenska schackprofilerna Pia och Anna Cramling publicerade en video där de analyserade det briljanta draget, och klipp med schackvärldens reaktioner på 13...Txf3 spreds snabbt på nätet.\n\nSjätte partiet i en VM-match har genom historien ofta spelat en avgörande roll. 1972 i Reykjavik vann Bobby Fischer ett sjätte parti mot Boris Spassky som fick till och med motståndaren att applådera, och matchen vändes därefter till Fischers fördel. Magnus Carlsen vann sjätte partiet både som utmanare mot Viswanathan Anand 2013 och som försvarande mästare 2014, i båda fallen på väg till matchseger. År 2018 kom Fabiano Caruana närmast att besegra Carlsen i ett maraton-sjätte parti i London, men missade en forcerad matt och partiet slutade remi.",
+    "date": "2026-11-29T17:10:26.908125",
+    "tag": "Europe Echecs",
+    "processed_at": "2026-12-04T04:59:56.259362",
     "alla_kallor": [
       {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5"
-      },
-      {
         "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-ronde-5-10164.html"
-      },
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5"
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-ronde-6-10165.html"
       },
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5"
+        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6"
       },
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-5"
+        "url": "https://en.chessbase.com/post/world-championship-2026-6"
       },
       {
         "source": "Schack.se",
-        "url": "https://schack.se/nyhet/internationellt/2026/11/fordel-sindarov-vann-enkelt-efter-miss-fran-gukesh/?utm_source=rss&utm_medium=rss&utm_campaign=fordel-sindarov-vann-enkelt-efter-miss-fran-gukesh"
+        "url": "https://schack.se/nyhet/internationellt/2026/12/video-se-varldens-reaktioner-nar-sindarov-offrar-kvalitet/?utm_source=rss&utm_medium=rss&utm_campaign=video-se-varldens-reaktioner-nar-sindarov-offrar-kvalitet"
       },
       {
         "source": "Schack.se",
-        "url": "https://schack.se/nyhet/internationellt/2026/11/boom-gukesh-briljerade-med-en-haftig-ide/?utm_source=rss&utm_medium=rss&utm_campaign=boom-gukesh-briljerade-med-en-haftig-ide"
-      },
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-ronde-5-10164.html"
+        "url": "https://schack.se/nyhet/ettantopp/2026/11/rejal-huvudbry-for-gukesh/?utm_source=rss&utm_medium=rss&utm_campaign=rejal-huvudbry-for-gukesh"
       },
       {
         "source": "TWIC",
-        "url": "https://theweekinchess.com/twic-news-feed/gukeshs-carelessness-in-time-trouble-costs-him-game-5"
+        "url": "https://theweekinchess.com/twic-news-feed/sindarov-senses-his-chance-and-moves-in-for-the-kill"
+      },
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/01/sindarov-klart-i-spidsen-ved-vm/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-klart-i-spidsen-ved-vm"
       },
       {
         "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/sindarov-takes-lead-in-world-championship-match"
+        "url": "https://chessnewsnetwork.com/article/the-legend-of-game-6"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/sindarov-decimated-gukesh-to-take-command"
       }
     ],
     "alla_urler": [
-      "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
-      "https://www.europe-echecs.com/art/championnat-du-monde-2026-ronde-5-10164.html",
-      "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
-      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5",
-      "https://en.chessbase.com/post/world-championship-2026-5",
-      "https://schack.se/nyhet/internationellt/2026/11/fordel-sindarov-vann-enkelt-efter-miss-fran-gukesh/?utm_source=rss&utm_medium=rss&utm_campaign=fordel-sindarov-vann-enkelt-efter-miss-fran-gukesh",
-      "https://schack.se/nyhet/internationellt/2026/11/boom-gukesh-briljerade-med-en-haftig-ide/?utm_source=rss&utm_medium=rss&utm_campaign=boom-gukesh-briljerade-med-en-haftig-ide",
-      "https://www.europe-echecs.com/art/championnat-du-monde-2026-ronde-5-10164.html",
-      "https://theweekinchess.com/twic-news-feed/gukeshs-carelessness-in-time-trouble-costs-him-game-5",
-      "https://chessnewsnetwork.com/article/sindarov-takes-lead-in-world-championship-match"
+      "https://www.europe-echecs.com/art/championnat-du-monde-2026-ronde-6-10165.html",
+      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
+      "https://en.chessbase.com/post/world-championship-2026-6",
+      "https://schack.se/nyhet/internationellt/2026/12/video-se-varldens-reaktioner-nar-sindarov-offrar-kvalitet/?utm_source=rss&utm_medium=rss&utm_campaign=video-se-varldens-reaktioner-nar-sindarov-offrar-kvalitet",
+      "https://schack.se/nyhet/ettantopp/2026/11/rejal-huvudbry-for-gukesh/?utm_source=rss&utm_medium=rss&utm_campaign=rejal-huvudbry-for-gukesh",
+      "https://theweekinchess.com/twic-news-feed/sindarov-senses-his-chance-and-moves-in-for-the-kill",
+      "https://nyheder.skak.dk/2026/12/01/sindarov-klart-i-spidsen-ved-vm/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-klart-i-spidsen-ved-vm",
+      "https://chessnewsnetwork.com/article/the-legend-of-game-6",
+      "https://chessnewsnetwork.com/article/sindarov-decimated-gukesh-to-take-command"
     ],
     "bild_filnamn": "bildbanken-Af8EnQ5YbY.jpg",
     "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
@@ -313,107 +272,37 @@
     ]
   },
   {
-    "source": "Chess.com",
-    "original_url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-    "original_title": "2026 Fide World Chess Championship Game 4",
-    "swedish_title": "Gukesh överraskar igen – remi i fjärde VM-partiet",
-    "swedish_content": "Världsmästaren Gukesh Dommaraju bjöd på ännu en förberedd överraskning i det fjärde partiet av VM-matchen mot utmanaren Javokhir Sindarov, men uzbeken höll undan och säkrade sin fjärde remi i rad. Ställningen i Salesforce FIDE World Championship 2026 i Genève är därmed jämn, 2–2, med tio partier kvar att spela.\n\nFör första gången i matchen öppnade Gukesh med 1.e4 i stället för sitt tidigare London-system, och Sindarov svarade med Ryskt parti – ett klassiskt val som flera utmanare använt i tidigare VM-matcher. Redan på femte draget bjöd Gukesh på en nyhet med 5.Lxe2, ett drag som knappt förekommit i databaser på toppnivå. Sindarov tänkte i nästan 20 minuter innan han svarade med 5…Sc6 och försökte sedan locka ut Gukesh ur hans förberedelser med 6…a6.\n\nDen stora snackisen kom ändå på drag nio, när Gukesh spelade det ovanliga damdraget 9.Db1 – ett drag som tvingade fram en springarbytesväxling och som fick många experter, bland dem Wesley So, att höja på ögonbrynen. Idén hade en konkret taktisk poäng: om svart omedelbart rockerat kort hade Gukesh kunnat spela det slående 10.Sxd5, där 10…Dxd5 möts av 11.c4 med problem för svarts springare på e4. Sindarov märkte faran i tid och svarade i stället korrekt med 9…Sxc3, vilket löste problemen.\n\nEfter partiet var Gukesh påtagligt nöjd med sin idé. \"Det här med 9.Db1, man spelar förstås inte ett sånt drag utan förberedelser. Det var helt enkelt för vackert. Jag hoppades att jag skulle få spela det, och jag blev bara så glad när jag fick chansen på brädet\", sa världsmästaren på presskonferensen. Sindarov å sin sida menade att hans ovanliga sjätte drag, 6…a6, var ett försök att undvika huvudvarianterna, men att han ändå hamnade i den rara ställningen. \"Det tar inte lång tid att förstå idén bakom 9.Db1, men jag väntade mig något speciellt redan efter hans ovanliga 5.Le2\", sa utmanaren, som också konstaterade att \"schack generellt är ett jämnt spel – om båda sidor spelar bra blir det alltid remi\".\n\nEfter damerna hållit koll på bondeslag kring h3-fältet styrde partiet mot ett damslutspel. Gukesh höll fortfarande hopp om fördel efter 18.Db4, men svarts följande drag undvek alla problem. Den sista intressanta punkten kom i drag 24, då Gukesh hade flera alternativ – 24.Lg4, 24.De5 och det spelade 24.Lxd5+ ledde alla till jämn ställning vid bästa spel. Partiet slutade till sist i remi genom ställningsupprepning på drag 34, och det var Gukesh själv som kallade på domaren för att göra anspråket.\n\nFjärde partiet spelades dagen efter matchens första vilodag, vilket enligt statistik från tidigare VM-matcher mellan 2013 och 2024 brukar vara en dag utan avgörande – det enda undantaget var 2014. Mönstret höll även denna gång, trots ett innehållsrikt parti där båda lagen tydligt hade använt vilodagen till nya förberedelser.\n\nPartiet har redan hunnit analyseras ingående av flera experter. GM Daniel King gick igenom nyckelmomenten i en videoanalys, medan GM Sundararajan Kidambi i en längre essä lyfte fram partiets balans och jämvikt som ett genomgående tema i schackets historia, och konstaterade att ingen av spelarna ännu aktivt försökt rubba jämvikten på brädet.\n\nFemte partiet, där Sindarov har vita pjäserna, spelas på söndagen klockan 15.00 svensk tid.",
-    "date": "2026-11-26T15:20:21.359359",
-    "tag": "Chess.com",
-    "processed_at": "2026-12-01T05:33:39.898846",
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7",
+    "original_title": "Daniel King analyses Game 7",
+    "swedish_title": "Gukesh hämtar andan med remi i Geneva – Sindarov leder fortfarande",
+    "swedish_content": "Den sjunde partiet i VM-matchen i schack mellan regerande världsmästaren Gukesh Dommaraju och utmanaren Javokhir Sindarov slutade remi efter 48 drag i Geneve. Matchen är nu halvvägs, och Sindarov behåller sin tvåpoängsledning med ställningen 4,5–2,5.\n\nEfter att ha förlorat de två föregående partierna kom Gukesh tillbaka med kämparglöd och valde Franska försvaret i hopp om en skarp strid. Sindarov svarade med Exchange-varianten i ett försök att lugna ner spelet, men partiet utvecklade sig ändå till en komplicerad kamp som krävde stor precision av bägge spelarna. Flera nyckelögonblick pekades ut i efterhand: draget 18.f4 ansågs inte vara det bästa av Sindarov, som själv menade att 18.Ne2 hade varit starkare. Gukeshs 21...Qc6 tog lång tid att hitta men höll partiet komplicerat, medan Sindarovs 24.g4 spelades snabbt – 24.Rd1 kunde ha varit ett bättre alternativ. Efter 27.dxc5 Rd5 ställdes Sindarov inför ett avgörande val, och både 28.e6! och 36.Rg2 lyfts fram som starka drag. Vid drag 40 hade Sindarov hittat en remislutspel, och några drag senare upprepades ställningen.\n\nVid presskonferensen efter partiet berättade Sindarov att han inte var helt förberedd på öppningsvalet. \"Innan partiet tänkte jag att om han spelar Franskt så går jag för bondeutbytet och en solid ställning. Vi hade några små idéer där. Men ja, han spelade bra, tycker jag\", sa Sindarov. Gukesh beskrev öppningsvalet som en medveten strategi: \"Det är en trevlig överraskning, och jag befinner mig i en situation där jag bara försöker kämpa i varje parti. Jag kände att det var en bra öppning, och jag tycker den fungerade ganska bra i dag.\"\n\nGukesh själv menade efteråt att han kände sig skarp vid brädet och var på väg att skapa problem för motståndaren under partiets gång. Med fyra vita partier kvar av de sju återstående ronderna har försvararen fortfarande goda möjligheter att vända matchen till sin fördel. Sindarov kan samtidigt hämta tröst i schackhistorien – de mest minnesvärda återhämtningarna i VM-sammanhang har skett i betydligt längre matcher. Bobby Fischers berömda comeback mot Boris Spasskij i Reykjavik 1972 inleddes efter att amerikanen förlorat det första partiet och givit walkover i det andra, och vid halvtid i den planerade 24-partersmatchen ledde Fischer med 7–5. Ett annat exempel är Max Euwes seger över Alexander Aljechin 1935, då holländaren låg tre poäng efter men ändå till slut tog världsmästartiteln.\n\nI en videoanalys går schackmästaren Daniel King igenom de viktigaste vändpunkterna i det sjunde partiet, som en uppföljning till hans tidigare genomgångar av matchens femte och sjätte parti, där Sindarov tog ledningen respektive befäste den med en andra raka vinst.\n\nTorsdagens åttonde parti spelas med Gukesh vid de vita pjäserna, och det återstår att se vilket öppningsval försvararen landar på i jakten på att kapa utmanarens ledning.",
+    "date": "Thu, 03 Dec 2026 02:18:51 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-04T05:00:44.900943",
     "alla_kallor": [
       {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4"
-      },
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4"
-      },
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-4-10161.html"
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7"
       },
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-4"
-      },
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2"
-      },
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/internationellt/2026/11/boom-gukesh-briljerade-med-en-haftig-ide/?utm_source=rss&utm_medium=rss&utm_campaign=boom-gukesh-briljerade-med-en-haftig-ide"
+        "url": "https://en.chessbase.com/post/world-championship-2026-7"
       },
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/gukesh-and-sindarovs-press-conference-after-game-4"
-      },
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-4-10161.html"
+        "url": "https://www.chessbase.in/news/gukesh-and-sindarov-press-conference-after-game-7"
       },
       {
         "source": "TWIC",
-        "url": "https://theweekinchess.com/twic-news-feed/sindarov-holds-gukesh-with-the-petroff-defence-in-game-4"
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/sindarov-survives-another-surprise"
-      },
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4"
-      },
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4"
-      },
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-4"
-      },
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2"
-      },
-      {
-        "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/world-championship-2026-diaries-game-4-by-gm-sundararajan-kidambi"
-      },
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-4-10161.html"
-      },
-      {
-        "source": "TWIC",
-        "url": "https://theweekinchess.com/twic-news-feed/sindarov-holds-gukesh-with-the-petroff-defence-in-game-4"
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/sindarov-survives-another-surprise"
+        "url": "https://theweekinchess.com/twic-news-feed/gukesh-steadies-the-ship-with-a-draw-in-game-7"
       }
     ],
     "alla_urler": [
-      "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-      "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-      "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-4-10161.html",
-      "https://en.chessbase.com/post/world-championship-2026-4",
-      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
-      "https://schack.se/nyhet/internationellt/2026/11/boom-gukesh-briljerade-med-en-haftig-ide/?utm_source=rss&utm_medium=rss&utm_campaign=boom-gukesh-briljerade-med-en-haftig-ide",
-      "https://www.chessbase.in/news/gukesh-and-sindarovs-press-conference-after-game-4",
-      "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-4-10161.html",
-      "https://theweekinchess.com/twic-news-feed/sindarov-holds-gukesh-with-the-petroff-defence-in-game-4",
-      "https://chessnewsnetwork.com/article/sindarov-survives-another-surprise",
-      "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-      "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-      "https://en.chessbase.com/post/world-championship-2026-4",
-      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
-      "https://www.chessbase.in/news/world-championship-2026-diaries-game-4-by-gm-sundararajan-kidambi",
-      "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-4-10161.html",
-      "https://theweekinchess.com/twic-news-feed/sindarov-holds-gukesh-with-the-petroff-defence-in-game-4",
-      "https://chessnewsnetwork.com/article/sindarov-survives-another-surprise"
+      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7",
+      "https://en.chessbase.com/post/world-championship-2026-7",
+      "https://www.chessbase.in/news/gukesh-and-sindarov-press-conference-after-game-7",
+      "https://theweekinchess.com/twic-news-feed/gukesh-steadies-the-ship-with-a-draw-in-game-7"
     ],
     "bild_filnamn": "bildbanken-Af8EnQ5YbY.jpg",
     "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
