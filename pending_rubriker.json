@@ -1,29 +1,69 @@
 [
   {
-    "id": "85fbb00cdc75",
+    "id": "b9ee91e44c2f",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-8",
-        "title": "World Championship Game 8: Gukesh tries 1.c4, Sindarov holds with ease",
-        "date": "Fri, 04 Dec 2026 05:20:00 GMT",
+        "url": "https://en.chessbase.com/post/world-championship-2026-9",
+        "title": "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances",
+        "date": "Sat, 05 Dec 2026 12:30:00 GMT",
         "tag": "ChessBase",
-        "_rss_content": "Javokhir Sindarov comfortably held a 41-move draw with the black pieces in game eight of the World Chess Championship in Geneva. Gukesh Dommaraju tried a setup with 2.b3 in the English Opening and castled queenside in an attempt to create tension, but the challenger never found himself in trouble. Sindarov retains his two-point lead with six games remaining, leaving the defending champion with an increasingly difficult task. | Photo: FIDE / Y.E. Nisenbaum"
+        "_rss_content": "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black, while Javokhir Sindarov missed opportunities to score a third victory in a sharp, double-edged position. The challenger retains his two-point lead going into Saturday's rest day, with five games remaining in the match. | Photo: FIDE / Michal Walusza"
       },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
+        "title": "Daniel King analyses the very exciting game 9 from the match in Geneva",
+        "date": "Fri, 04 Dec 2026 22:04:46 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The ninth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence and developed into a sharp, double-edged battle. Daniel King shows the key moments of Game 9 in his video analysis."
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/sindarov-missade-chansen-att-avgora/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-missade-chansen-att-avgora",
+        "title": "Sindarov missade chansen att avgöra",
+        "date": "Sat, 05 Dec 2026 09:14:00 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Det nionde partiet i VM-matchen blev mycket spännande. Sindarov ledde matchen med 5-3 inför partiet. Och Gukesh hade verkligen pressen på sig. Matchen har kommit mer än halvvägs &#8211; och [&#8230;] Inlägget Sindarov missade chansen att avgöra dök först upp på Sveriges Schackförbund ."
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-9-10171.html",
+        "title": "Lire l'articleChampionnat du monde 2026Partie 9 : Sindarov et Gukesh partagent le point à l'issue d'un combat sans merci19",
+        "date": "2026-12-04T14:32:54.242633",
+        "tag": "Europe Echecs"
+      },
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9",
+        "title": "Gukesh survives to fight another day after a wild game 9 - 9",
+        "date": "Fri Dec  4 21:51:00 2026",
+        "tag": "TWIC",
+        "_rss_content": "Gukesh came prepared for a fight in game 9 but instead he almost lost in a very exciting game. Gukesh chose the Modern today in search of a sharp game, a decision that didn't surprise Sindarov given his opponent's need for a win. Gukesh was doing well for a time but went astray starting with 20...Kd7? They exchanged errors 25.Bd2?! Nh5?! and Sindarov was heading for a win when he played 32.e5? that led the game back to equality and a draw on move 41."
+      }
+    ],
+    "kalla_display": "ChessBase + Europe Echecs + Schack.se + TWIC",
+    "datum": "Sat, 05 Dec 2026 12:30:00 GMT",
+    "hittad": "2026-12-05T14:33:51.066787"
+  },
+  {
+    "id": "40465b10923f",
+    "status": "pending",
+    "rubriker": [
       {
         "source": "ChessBase",
         "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
         "title": "Daniel King analyses the draw in game 8 of the match in Geneva",
-        "date": "Thu, 03 Dec 2026 19:51:08 GMT",
+        "date": "Fri, 04 Dec 2026 08:23:34 GMT",
         "tag": "ChessBase",
         "_rss_content": "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis."
       },
       {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-8-10170.html",
-        "title": "Championnat du monde 2026Partie 8 : Sindarov neutralise l'Anglaise de Gukesh",
-        "date": "2026-12-03T06:08:14.177697",
+        "title": "Lire l'articleChampionnat du monde 2026Partie 8 : Sindarov neutralise l'Anglaise de Gukesh5",
+        "date": "2026-12-04T14:32:54.242658",
         "tag": "Europe Echecs"
       },
       {
@@ -33,11 +73,24 @@
         "date": "Thu Dec  3 23:20:00 2026",
         "tag": "TWIC",
         "_rss_content": "Gukesh needs to win two games without reply to get back in the World Chess Championship match in Geneva. His choice of 1.c4 c5 2.b3 was aimed at getting a fresh unbalanced position. Sindarov thought for a few minutes and played 2..b6 and later 5...Bxf3 equalising and also getting a straightforward position to play. 14.0-0-0 tried to keep things lively but it turned out Sindarov had the only chances (15...Qa8! and 20...Bd2! could have been chosen). The game instead just drifted to a draw on move 41."
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/gukesh-tries-1-c4-sindarov-still-leading",
+        "title": "Gukesh Tries 1.c4, Sindarov Still Leading",
+        "date": "Fri, 04 Dec 2026 10:03:23 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Gukesh tries 1.c4, but Sindarov equalises by move 12 and holds a 41-move draw in Game 8. He leads 5-3 with six games to go."
       }
     ],
-    "kalla_display": "ChessBase + Europe Echecs + TWIC",
-    "datum": "Fri, 04 Dec 2026 05:20:00 GMT",
-    "hittad": "2026-12-04T06:09:02.516793"
+    "kalla_display": "Chess News Network + ChessBase + Europe Echecs + TWIC",
+    "datum": "Fri, 04 Dec 2026 08:23:34 GMT",
+    "hittad": "2026-12-05T14:33:51.066807",
+    "liknar": {
+      "titel": "Gukesh hämtar andan med remi i Geneva – Sindarov leder fortfarande",
+      "url": "https://gambit.se/?p=4219",
+      "datum": "2026-12-04"
+    }
   },
   {
     "id": "13878818a65f",
@@ -62,23 +115,148 @@
     ],
     "kalla_display": "Chess News Network + Schack.se",
     "datum": "Thu, 03 Dec 2026 08:09:14 +0000",
-    "hittad": "2026-12-04T06:09:02.516807"
+    "hittad": "2026-12-05T14:33:51.066817"
   },
   {
-    "id": "fd9cd4b389d2",
+    "id": "ad5f7b8854af",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/sindarov-kryper-narmare-malet/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-kryper-narmare-malet",
+        "title": "Sindarov kryper närmare målet",
+        "date": "Fri, 04 Dec 2026 06:12:17 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Efter att Javokhir Sindarov från Uzbekistan tagit ledningen, via två segrar i femte och sjätte partiet i VM-matchen i Geneve, har parterna nu spelat två remier. På torsdagen blev det [&#8230;] Inlägget Sindarov kryper närmare målet dök först upp på Sveriges Schackförbund ."
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/05/salesforce-fide-world-championship-2026-7-9-runde/",
+        "title": "Salesforce FIDE World Championship 2026 – 7-9. runde",
+        "date": "Sat, 05 Dec 2026 06:02:23 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "GM Gukesh Dommaraju (IND 2710) og GM Javokhir Sindarov (UZB 2782) spilte tre remiser fra runde 7 til 9 i VM-matchen Salesforce FIDE World Championship. Dermed leder Sindarov 5&#189;-3&#189; med fem partier igjen å spille. Sindarov, som fyller 21 år tirsdag neste uke, trenger 2 poeng til for å overta VM-tittelen fra Gukesh. Syvende matchparti Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk + Schack.se",
+    "datum": "Fri, 04 Dec 2026 06:12:17 +0000",
+    "hittad": "2026-12-05T14:33:51.066825"
+  },
+  {
+    "id": "e4ce1ac1bd43",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/turlov-wanted-the-fide-spotlight-now-he-has-a-fraud-case",
+        "title": "Turlov Wanted the FIDE Spotlight – Now He Has a Fraud Case",
+        "date": "Sat, 05 Dec 2026 11:55:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Accused of fraud, with his share price down and calls to resign rising, Timur Turlov's FIDE presidency may already be its costliest – and about to end. How does it impact the chess world?"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/sec-accuses-fide-president-timur-turlov-of-fraud",
+        "title": "SEC Accuses FIDE President Timur Turlov of Fraud",
+        "date": "Fri, 04 Dec 2026 13:58:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "The SEC has charged Freedom Holding and CEO Timur Turlov, now FIDE's president, with fraud over alleged false claims of US IPO access."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Sat, 05 Dec 2026 11:55:00 GMT",
+    "hittad": "2026-12-05T14:33:51.066833"
+  },
+  {
+    "id": "9604eae84ff3",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/did-carissa-yip-really-get-her-last-norm",
+        "title": "Did Carissa Yip Really Get Her Last Norm?",
+        "date": "Sat, 05 Dec 2026 09:59:55 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Is Carissa Yip's third GM norm her last? A viral post questions whether her norms meet FIDE's Swiss rule, but arbiters read the rule differently."
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/carissa-yip-scores-her-third-and-final-gm-norm",
+        "title": "Carissa Yip Scores Her Third and Final GM Norm",
+        "date": "Fri, 04 Dec 2026 06:53:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Carissa Yip clinches her third and final GM norm in London with a round to spare, but is still about 17 rating points short of the 2500 the title needs."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Sat, 05 Dec 2026 09:59:55 GMT",
+    "hittad": "2026-12-05T14:33:51.066840"
+  },
+  {
+    "id": "771d5887060e",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "FIDE",
+        "url": "https://www.fide.com/2020/04/14/",
+        "title": "Tuesday, 14 Apr 2020",
+        "date": "2026-12-04T14:32:33.167417",
+        "tag": "FIDE"
+      }
+    ],
+    "kalla_display": "FIDE",
+    "datum": "2026-12-04T14:32:33.167417",
+    "hittad": "2026-12-05T14:33:51.066846"
+  },
+  {
+    "id": "324934518304",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettan2/2026/12/berg-laachiri-stockholmsmastare-for-veteraner/?utm_source=rss&utm_medium=rss&utm_campaign=berg-laachiri-stockholmsmastare-for-veteraner",
+        "title": "Berg Laachiri Stockholmsmästare för veteraner",
+        "date": "Fri, 04 Dec 2026 14:28:42 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Schackbloggaren WFM Susanna Berg Laachiri, SK Kristallen, segrade i Stockholmsmästerskapet för veteraner 60+ som har arrangerats under hösten. Som kuriosa var hon en av bara två kvinnor i startfältet. Susanna [&#8230;] Inlägget Berg Laachiri Stockholmsmästare för veteraner dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Fri, 04 Dec 2026 14:28:42 +0000",
+    "hittad": "2026-12-05T14:33:51.066856"
+  },
+  {
+    "id": "e2f5f2c0fa30",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettan/2026/12/211-anmalda-till-sista-gp-helgen-i-malmo/?utm_source=rss&utm_medium=rss&utm_campaign=211-anmalda-till-sista-gp-helgen-i-malmo",
+        "title": "211 anmälda till sista GP-helgen i Malmö",
+        "date": "Fri, 04 Dec 2026 14:01:44 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "137 spelare är anmälda i Malmö Open 2026, som spelas den 11-13 december. Och 74 i MSF Open, en turnering för spelare med under 1750 i elo-rating (eller lask-rating om [&#8230;] Inlägget 211 anmälda till sista GP-helgen i Malmö dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Fri, 04 Dec 2026 14:01:44 +0000",
+    "hittad": "2026-12-05T14:33:51.066864"
+  },
+  {
+    "id": "370136fe462e",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/interview-with-aarit-kapil-after-his-3rd-im-norm",
-        "title": "SpotlightTop storySagar Shah·1 hour agoI said \"Karpov vs Unzicker\". 11-year-old Aarit Kapil said \"Bishop d2!\"",
-        "date": "2026-12-03T06:08:03.526694",
+        "url": "https://www.chessbase.in/news/fide-rating-list-december-2026",
+        "title": "SpotlightTop storyRasika Ratnaparkhi·this minuteFIDE Rating List December 2026: Total Chess shakes up the Indian top order",
+        "date": "2026-12-04T14:32:43.051542",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-03T06:08:03.526694",
-    "hittad": "2026-12-04T06:09:02.516813"
+    "datum": "2026-12-04T14:32:43.051542",
+    "hittad": "2026-12-05T14:33:51.066871"
   },
   {
     "id": "465f0f412ec1",
@@ -88,13 +266,63 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-12-03T06:08:03.527047",
+        "date": "2026-12-04T14:32:43.051870",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-03T06:08:03.527047",
-    "hittad": "2026-12-04T06:09:02.516818"
+    "datum": "2026-12-04T14:32:43.051870",
+    "hittad": "2026-12-05T14:33:51.066878"
+  },
+  {
+    "id": "7de35681320d",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/-le-jeu-d-echecs-n-a-pas-encore-livre-tout-son-potentiel-interview-de-timur-turlov-president-de-la-fide-10159.html",
+        "title": "« Le jeu d’échecs n’a pas encore livré tout son potentiel » : interview de Timur Turlov, président de la FIDE",
+        "date": "2026-12-04T14:32:54.242587",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-04T14:32:54.242587",
+    "hittad": "2026-12-05T14:33:51.066884"
+  },
+  {
+    "id": "a728d713f550",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/04/kort-nyt-uge-49-9/?utm_source=rss&utm_medium=rss&utm_campaign=kort-nyt-uge-49-9",
+        "title": "Kort Nyt uge 49",
+        "date": "Fri, 04 Dec 2026 16:31:32 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "El Llobregat Open spilles fra den 3. til 8. december i Barcelona. Blandt de næsten 200 deltagere ses IM Viktor Haarmark Nielsen (2419) (fotoet øverst i artiklen), FM Mikkel Manosri Jacobsen (2282) og Noah Krug Wahlgreen (2253). Hjemmeside:https://elllobregatopenchess.com/Resultater: https://s3.chess-results.com/tnr1429492.aspx?lan=1&#38;flag=30&#38;turdet=YES&#38;SNode=S0&#38;tno=1429492&#38;zeilen=99999Live: https://elllobregatopenchess.com/chess/ Malmö Open 11. – 13. december. Traditionelt flere danskere med. Indbydelse: https://schack.se/wp-content/uploads/2026/07/malmoopen.pdf MANSPHERE &#8211; Danmarks [&#8230;]"
+      }
+    ],
+    "kalla_display": "Dansk Skak Union",
+    "datum": "Fri, 04 Dec 2026 16:31:32 +0000",
+    "hittad": "2026-12-05T14:33:51.066890"
+  },
+  {
+    "id": "a9c22bd7c8ed",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/05/london-chess-classic-super-rapid-2026-starter/",
+        "title": "London Chess Classic Super Rapid 2026 starter",
+        "date": "Sat, 05 Dec 2026 06:02:39 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "I dag starter LCC Super Rapid, en sterk hurtigsjakkturnering som inngår i sjakkfestivalen London Chess Classic. GM Magnus Carlsen (2792) er høyest ratet foran GM Levon Aronian (USA 2727), GM Sarin Nihal (IND 2712), GM Nodirbek Abdusattorov (UZB 2701), GM Maxime Vachier-Lagrave (FRA 2695) og GM Anish Giri (NED 2664). Det er 37 stormestre og Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Sat, 05 Dec 2026 06:02:39 +0000",
+    "hittad": "2026-12-05T14:33:51.066895"
   },
   {
     "id": "04768987e7e6",
@@ -111,7 +339,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Fri, 04 Dec 2026 05:34:53 +0000",
-    "hittad": "2026-12-04T06:09:02.516822"
+    "hittad": "2026-12-05T14:33:51.066901"
   },
   {
     "id": "6b4338dc8400",
@@ -128,7 +356,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Fri, 04 Dec 2026 05:34:42 +0000",
-    "hittad": "2026-12-04T06:09:02.516826"
+    "hittad": "2026-12-05T14:33:51.066907"
   },
   {
     "id": "ef41287d3804",
@@ -145,7 +373,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Thu, 03 Dec 2026 09:00:39 +0000",
-    "hittad": "2026-12-04T06:09:02.516830"
+    "hittad": "2026-12-05T14:33:51.066912"
   },
   {
     "id": "8fe3e5835001",
@@ -162,7 +390,24 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Thu, 03 Dec 2026 05:44:46 +0000",
-    "hittad": "2026-12-04T06:09:02.516838"
+    "hittad": "2026-12-05T14:33:51.066917"
+  },
+  {
+    "id": "d5f3afda8799",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "English Chess Federation",
+        "url": "https://www.englishchess.org.uk/applying-for-a-fide-id-change-of-url/",
+        "title": "Applying for a FIDE ID – change of URL",
+        "date": "Fri, 04 Dec 2026 13:57:12 +0000",
+        "tag": "English Chess Federation",
+        "_rss_content": "The form used to contact the office so that we can get a FIDE ID for ECF members has changed location. Please note that the URL is now &#8212; https://form.jotform.com/263373151409354..."
+      }
+    ],
+    "kalla_display": "English Chess Federation",
+    "datum": "Fri, 04 Dec 2026 13:57:12 +0000",
+    "hittad": "2026-12-05T14:33:51.066923"
   },
   {
     "id": "045a5840b1bf",
@@ -179,6 +424,6 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Thu, 03 Dec 2026 08:55:31 GMT",
-    "hittad": "2026-12-04T06:09:02.516843"
+    "hittad": "2026-12-05T14:33:51.066929"
   }
 ]
