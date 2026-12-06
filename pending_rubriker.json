@@ -1,6 +1,6 @@
 [
   {
-    "id": "b9ee91e44c2f",
+    "id": "e990c717c0a1",
     "status": "pending",
     "rubriker": [
       {
@@ -30,8 +30,8 @@
       {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-9-10171.html",
-        "title": "Lire l'articleChampionnat du monde 2026Partie 9 : Sindarov et Gukesh partagent le point à l'issue d'un combat sans merci19",
-        "date": "2026-12-04T14:32:54.242633",
+        "title": "Lire l'articleChampionnat du monde 2026Partie 9 : Sindarov et Gukesh partagent le point à l'issue d'un combat sans merci23",
+        "date": "2026-12-05T14:33:30.141565",
         "tag": "Europe Echecs"
       },
       {
@@ -41,222 +41,157 @@
         "date": "Fri Dec  4 21:51:00 2026",
         "tag": "TWIC",
         "_rss_content": "Gukesh came prepared for a fight in game 9 but instead he almost lost in a very exciting game. Gukesh chose the Modern today in search of a sharp game, a decision that didn't surprise Sindarov given his opponent's need for a win. Gukesh was doing well for a time but went astray starting with 20...Kd7? They exchanged errors 25.Bd2?! Nh5?! and Sindarov was heading for a win when he played 32.e5? that led the game back to equality and a draw on move 41."
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/gukesh-game-9-gamble",
+        "title": "Gukesh Game 9 Gamble",
+        "date": "Sat, 05 Dec 2026 17:19:20 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Game 9 ends in a 41-move draw. Sindarov missed winning chances in the time scramble and still leads Gukesh 5.5-3.5 with five games to go."
       }
     ],
-    "kalla_display": "ChessBase + Europe Echecs + Schack.se + TWIC",
+    "kalla_display": "Chess News Network + ChessBase + Europe Echecs + Schack.se + TWIC",
     "datum": "Sat, 05 Dec 2026 12:30:00 GMT",
-    "hittad": "2026-12-05T14:33:51.066787"
+    "hittad": "2026-12-06T14:34:22.677657",
+    "liknar": {
+      "titel": "RUBRIK: Sindarov håller undan i Genève – leder 5-3 efter åttonde partiet",
+      "url": "https://gambit.se/?p=4227",
+      "datum": "2026-12-05"
+    }
   },
   {
-    "id": "40465b10923f",
+    "id": "2cebeaecce49",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
-        "title": "Daniel King analyses the draw in game 8 of the match in Geneva",
-        "date": "Fri, 04 Dec 2026 08:23:34 GMT",
+        "url": "https://en.chessbase.com/post/london-chess-classic-2026-9",
+        "title": "Abdusattorov and Svane clinch titles at London Chess Classic",
+        "date": "Sun, 06 Dec 2026 03:35:00 GMT",
         "tag": "ChessBase",
-        "_rss_content": "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis."
+        "_rss_content": "Nodirbek Abdusattorov won the Masters tournament at the London Chess Classic with an undefeated score of 7 points from 9 games. While Abdusattorov secured the tournament victory by beating Luke McShane in the final round, the decisive encounter in the Challengers tournament saw Rasmus Svane and Carissa Yip battle it out for first place. Yip had already secured her third GM norm, but it was Svane who took the tournament title. | Photo: Lennart Ootes / London Chess Classic"
       },
       {
         "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-8-10170.html",
-        "title": "Lire l'articleChampionnat du monde 2026Partie 8 : Sindarov neutralise l'Anglaise de Gukesh5",
-        "date": "2026-12-04T14:32:54.242658",
+        "url": "https://www.europe-echecs.com/art/london-chess-classic-2026-bilan-10173.html",
+        "title": "Lire l'articleLondon Chess Classic 2026Nodirbek Abdusattorov fait coup double à Londres !1",
+        "date": "2026-12-05T14:33:30.141506",
         "tag": "Europe Echecs"
-      },
-      {
-        "source": "TWIC",
-        "url": "https://theweekinchess.com/twic-news-feed/comfortable-draw-for-sindarov-in-game-8",
-        "title": "Comfortable draw for Sindarov in Game 8 - 8",
-        "date": "Thu Dec  3 23:20:00 2026",
-        "tag": "TWIC",
-        "_rss_content": "Gukesh needs to win two games without reply to get back in the World Chess Championship match in Geneva. His choice of 1.c4 c5 2.b3 was aimed at getting a fresh unbalanced position. Sindarov thought for a few minutes and played 2..b6 and later 5...Bxf3 equalising and also getting a straightforward position to play. 14.0-0-0 tried to keep things lively but it turned out Sindarov had the only chances (15...Qa8! and 20...Bd2! could have been chosen). The game instead just drifted to a draw on move 41."
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/gukesh-tries-1-c4-sindarov-still-leading",
-        "title": "Gukesh Tries 1.c4, Sindarov Still Leading",
-        "date": "Fri, 04 Dec 2026 10:03:23 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Gukesh tries 1.c4, but Sindarov equalises by move 12 and holds a 41-move draw in Game 8. He leads 5-3 with six games to go."
       }
     ],
-    "kalla_display": "Chess News Network + ChessBase + Europe Echecs + TWIC",
-    "datum": "Fri, 04 Dec 2026 08:23:34 GMT",
-    "hittad": "2026-12-05T14:33:51.066807",
-    "liknar": {
-      "titel": "Gukesh hämtar andan med remi i Geneva – Sindarov leder fortfarande",
-      "url": "https://gambit.se/?p=4219",
-      "datum": "2026-12-04"
-    }
+    "kalla_display": "ChessBase + Europe Echecs",
+    "datum": "Sun, 06 Dec 2026 03:35:00 GMT",
+    "hittad": "2026-12-06T14:34:22.677669"
   },
   {
-    "id": "13878818a65f",
+    "id": "5dac8395ecd9",
     "status": "pending",
     "rubriker": [
       {
         "source": "Schack.se",
-        "url": "https://schack.se/nyhet/internationellt/schack-vm/2026/12/sindarov-holl-remi-behaller-greppet/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-holl-remi-behaller-greppet",
-        "title": "Sindarov höll remi – behåller greppet",
-        "date": "Thu, 03 Dec 2026 08:09:14 +0000",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/fide-presidentens-foretag-i-blasvader/?utm_source=rss&utm_medium=rss&utm_campaign=fide-presidentens-foretag-i-blasvader",
+        "title": "FIDE-presidentens företag i blåsväder",
+        "date": "Sun, 06 Dec 2026 10:04:54 +0000",
         "tag": "Svenska Schackförbundet",
-        "_rss_content": "Världsmästaren Gukesh Dommaraju överraskade utmanaren Javokhir Sindarov med att spela franskt parti i det sjunde matchpartiet på onsdagen. En öppning som han senast spelat 2023. Ett spännande parti slutade remi [&#8230;] Inlägget Sindarov höll remi &#8211; behåller greppet dök först upp på Sveriges Schackförbund ."
+        "_rss_content": "FIDE-presidenten Timur Turlov befinner sig just nu mitt i ett ärende, som fått mycket internationell publicitet. The US Securities and Exchange Commission (SEC) anklagar nu Nasdaq-noterade företaget Freedom Holding Corporation, [&#8230;] Inlägget FIDE-presidentens företag i blåsväder dök först upp på Sveriges Schackförbund ."
       },
       {
         "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/gukesh-fights-back-to-no-avail",
-        "title": "Gukesh Fights Back, To No Avail",
-        "date": "Thu, 03 Dec 2026 08:00:48 GMT",
+        "url": "https://chessnewsnetwork.com/article/german-chess-federation-demands-that-fide-president-turlov-resign-immediately",
+        "title": "German Chess Federation Demands That FIDE President Turlov Resign Immediately",
+        "date": "Sun, 06 Dec 2026 11:46:43 GMT",
         "tag": "Chess News Network",
-        "_rss_content": "Gukesh pressed with Black in Game 7, but Sindarov defended and held the draw. He leads the Geneva match 4.5-2.5 at the halfway mark."
+        "_rss_content": "Germany's chess federation demands that FIDE president Turlov resign immediately after the SEC fraud suit. The FIDE Council backs him, and no other federation has joined yet."
       }
     ],
     "kalla_display": "Chess News Network + Schack.se",
-    "datum": "Thu, 03 Dec 2026 08:09:14 +0000",
-    "hittad": "2026-12-05T14:33:51.066817"
+    "datum": "Sun, 06 Dec 2026 10:04:54 +0000",
+    "hittad": "2026-12-06T14:34:22.677676"
   },
   {
-    "id": "ad5f7b8854af",
+    "id": "e7374a25e83a",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
+        "title": "Ask ChessBase on the Mac",
+        "date": "Sun, 06 Dec 2026 08:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is given in words, not just variations – as demonstrated in an example from Game 8 of the World Championship between Gukesh and Sindarov."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Sun, 06 Dec 2026 08:00:00 GMT",
+    "hittad": "2026-12-06T14:34:22.677681"
+  },
+  {
+    "id": "d01497137d17",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch",
+        "title": "Arte & Lógica win inaugural Brazilian Corporate Chess Championship",
+        "date": "Sat, 05 Dec 2026 18:30:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The inaugural Brazilian Corporate Team Chess Championship brought together 23 teams in João Pessoa from 20 to 22 November. \"Arte & Lógica Educativa\" claimed the title with six wins in as many matches, fielding a combination of experienced players and young talents. The company's junior team also picked up two awards, while \"Xadrez Potiguar – Arte Aplicada Femenino\" secured the women's title. The organisers plan to expand the competition over the next four years. | Photos: Brazilian Chess Confederation (CBX)"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Sat, 05 Dec 2026 18:30:00 GMT",
+    "hittad": "2026-12-06T14:34:22.677689"
+  },
+  {
+    "id": "35fc46c9a590",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/chessbase-stand-world-championship-2026",
+        "title": "ChessBase on site: All about the new products at the World Championship stand in Geneva",
+        "date": "Sat, 05 Dec 2026 16:40:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "What have you always wanted to know about ChessBase? Come along to the World Championship stand and ask the experts. ChessBase not only provides coverage of the 2026 World Chess Championship between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov, with reports and grandmaster analysis of the games - it is also on site, answering questions about ChessBase products, running workshops and chatting with visitors. | Photos: Anastasia Corotcova, ChessBase (lead photo: Angelika Valkova introduces the ChessBase workshop) / Michal Walusza, FIDE"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Sat, 05 Dec 2026 16:40:00 GMT",
+    "hittad": "2026-12-06T14:34:22.677694"
+  },
+  {
+    "id": "a734c7115dc0",
     "status": "pending",
     "rubriker": [
       {
         "source": "Schack.se",
-        "url": "https://schack.se/nyhet/ettantopp/2026/12/sindarov-kryper-narmare-malet/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-kryper-narmare-malet",
-        "title": "Sindarov kryper närmare målet",
-        "date": "Fri, 04 Dec 2026 06:12:17 +0000",
+        "url": "https://schack.se/nyhet/sverige/2026/12/schackhistoriker-gastar-armemuseum/?utm_source=rss&utm_medium=rss&utm_campaign=schackhistoriker-gastar-armemuseum",
+        "title": "Schackhistoriker gästar Armémuseum",
+        "date": "Tue, 01 Dec 2026 04:29:03 +0000",
         "tag": "Svenska Schackförbundet",
-        "_rss_content": "Efter att Javokhir Sindarov från Uzbekistan tagit ledningen, via två segrar i femte och sjätte partiet i VM-matchen i Geneve, har parterna nu spelat två remier. På torsdagen blev det [&#8230;] Inlägget Sindarov kryper närmare målet dök först upp på Sveriges Schackförbund ."
-      },
-      {
-        "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/05/salesforce-fide-world-championship-2026-7-9-runde/",
-        "title": "Salesforce FIDE World Championship 2026 – 7-9. runde",
-        "date": "Sat, 05 Dec 2026 06:02:23 +0000",
-        "tag": "Bergensjakk",
-        "_rss_content": "GM Gukesh Dommaraju (IND 2710) og GM Javokhir Sindarov (UZB 2782) spilte tre remiser fra runde 7 til 9 i VM-matchen Salesforce FIDE World Championship. Dermed leder Sindarov 5&#189;-3&#189; med fem partier igjen å spille. Sindarov, som fyller 21 år tirsdag neste uke, trenger 2 poeng til for å overta VM-tittelen fra Gukesh. Syvende matchparti Les mer"
-      }
-    ],
-    "kalla_display": "Bergensjakk + Schack.se",
-    "datum": "Fri, 04 Dec 2026 06:12:17 +0000",
-    "hittad": "2026-12-05T14:33:51.066825"
-  },
-  {
-    "id": "e4ce1ac1bd43",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/turlov-wanted-the-fide-spotlight-now-he-has-a-fraud-case",
-        "title": "Turlov Wanted the FIDE Spotlight – Now He Has a Fraud Case",
-        "date": "Sat, 05 Dec 2026 11:55:00 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Accused of fraud, with his share price down and calls to resign rising, Timur Turlov's FIDE presidency may already be its costliest – and about to end. How does it impact the chess world?"
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/sec-accuses-fide-president-timur-turlov-of-fraud",
-        "title": "SEC Accuses FIDE President Timur Turlov of Fraud",
-        "date": "Fri, 04 Dec 2026 13:58:00 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "The SEC has charged Freedom Holding and CEO Timur Turlov, now FIDE's president, with fraud over alleged false claims of US IPO access."
-      }
-    ],
-    "kalla_display": "Chess News Network",
-    "datum": "Sat, 05 Dec 2026 11:55:00 GMT",
-    "hittad": "2026-12-05T14:33:51.066833"
-  },
-  {
-    "id": "9604eae84ff3",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/did-carissa-yip-really-get-her-last-norm",
-        "title": "Did Carissa Yip Really Get Her Last Norm?",
-        "date": "Sat, 05 Dec 2026 09:59:55 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Is Carissa Yip's third GM norm her last? A viral post questions whether her norms meet FIDE's Swiss rule, but arbiters read the rule differently."
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/carissa-yip-scores-her-third-and-final-gm-norm",
-        "title": "Carissa Yip Scores Her Third and Final GM Norm",
-        "date": "Fri, 04 Dec 2026 06:53:00 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Carissa Yip clinches her third and final GM norm in London with a round to spare, but is still about 17 rating points short of the 2500 the title needs."
-      }
-    ],
-    "kalla_display": "Chess News Network",
-    "datum": "Sat, 05 Dec 2026 09:59:55 GMT",
-    "hittad": "2026-12-05T14:33:51.066840"
-  },
-  {
-    "id": "771d5887060e",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "FIDE",
-        "url": "https://www.fide.com/2020/04/14/",
-        "title": "Tuesday, 14 Apr 2020",
-        "date": "2026-12-04T14:32:33.167417",
-        "tag": "FIDE"
-      }
-    ],
-    "kalla_display": "FIDE",
-    "datum": "2026-12-04T14:32:33.167417",
-    "hittad": "2026-12-05T14:33:51.066846"
-  },
-  {
-    "id": "324934518304",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/ettan2/2026/12/berg-laachiri-stockholmsmastare-for-veteraner/?utm_source=rss&utm_medium=rss&utm_campaign=berg-laachiri-stockholmsmastare-for-veteraner",
-        "title": "Berg Laachiri Stockholmsmästare för veteraner",
-        "date": "Fri, 04 Dec 2026 14:28:42 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "Schackbloggaren WFM Susanna Berg Laachiri, SK Kristallen, segrade i Stockholmsmästerskapet för veteraner 60+ som har arrangerats under hösten. Som kuriosa var hon en av bara två kvinnor i startfältet. Susanna [&#8230;] Inlägget Berg Laachiri Stockholmsmästare för veteraner dök först upp på Sveriges Schackförbund ."
+        "_rss_content": "Vad har schack gemensamt med krig egentligen? Det ska schackhistorikern Peter Holmgren belysa när han gästar boksläppet &#8221;Zugzwang&#8221;, den tredje boken i Schackklubben Draken-serien. Detta sker i samband med en [&#8230;] Inlägget Schackhistoriker gästar Armémuseum dök först upp på Sveriges Schackförbund ."
       }
     ],
     "kalla_display": "Schack.se",
-    "datum": "Fri, 04 Dec 2026 14:28:42 +0000",
-    "hittad": "2026-12-05T14:33:51.066856"
+    "datum": "Tue, 01 Dec 2026 04:29:03 +0000",
+    "hittad": "2026-12-06T14:34:22.677699"
   },
   {
-    "id": "e2f5f2c0fa30",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/ettan/2026/12/211-anmalda-till-sista-gp-helgen-i-malmo/?utm_source=rss&utm_medium=rss&utm_campaign=211-anmalda-till-sista-gp-helgen-i-malmo",
-        "title": "211 anmälda till sista GP-helgen i Malmö",
-        "date": "Fri, 04 Dec 2026 14:01:44 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "137 spelare är anmälda i Malmö Open 2026, som spelas den 11-13 december. Och 74 i MSF Open, en turnering för spelare med under 1750 i elo-rating (eller lask-rating om [&#8230;] Inlägget 211 anmälda till sista GP-helgen i Malmö dök först upp på Sveriges Schackförbund ."
-      }
-    ],
-    "kalla_display": "Schack.se",
-    "datum": "Fri, 04 Dec 2026 14:01:44 +0000",
-    "hittad": "2026-12-05T14:33:51.066864"
-  },
-  {
-    "id": "370136fe462e",
+    "id": "900018705587",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/fide-rating-list-december-2026",
-        "title": "SpotlightTop storyRasika Ratnaparkhi·this minuteFIDE Rating List December 2026: Total Chess shakes up the Indian top order",
-        "date": "2026-12-04T14:32:43.051542",
+        "url": "https://www.chessbase.in/news/soham-roy-shines-at-sunshine-all-india-open-rapid-rating-2026",
+        "title": "SpotlightTop storyDevansh Singh·9 minutes agoSoham Roy Shines at Sunshine All India Open Rapid Rating 2026",
+        "date": "2026-12-05T14:33:20.177236",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-04T14:32:43.051542",
-    "hittad": "2026-12-05T14:33:51.066871"
+    "datum": "2026-12-05T14:33:20.177236",
+    "hittad": "2026-12-06T14:34:22.677708"
   },
   {
     "id": "465f0f412ec1",
@@ -266,164 +201,101 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-12-04T14:32:43.051870",
+        "date": "2026-12-05T14:33:20.177470",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-04T14:32:43.051870",
-    "hittad": "2026-12-05T14:33:51.066878"
+    "datum": "2026-12-05T14:33:20.177470",
+    "hittad": "2026-12-06T14:34:22.677714"
   },
   {
-    "id": "7de35681320d",
+    "id": "647216a93e10",
     "status": "pending",
     "rubriker": [
       {
         "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/-le-jeu-d-echecs-n-a-pas-encore-livre-tout-son-potentiel-interview-de-timur-turlov-president-de-la-fide-10159.html",
-        "title": "« Le jeu d’échecs n’a pas encore livré tout son potentiel » : interview de Timur Turlov, président de la FIDE",
-        "date": "2026-12-04T14:32:54.242587",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-10-10175.html",
+        "title": "Championnat du monde 2026Partie 10 : Sindarov, la peur de conclure ?",
+        "date": "2026-12-05T14:33:30.141462",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-12-04T14:32:54.242587",
-    "hittad": "2026-12-05T14:33:51.066884"
+    "datum": "2026-12-05T14:33:30.141462",
+    "hittad": "2026-12-06T14:34:22.677718",
+    "liknar": {
+      "titel": "RUBRIK: Sindarov håller undan i Genève – leder 5-3 efter åttonde partiet",
+      "url": "https://gambit.se/?p=4227",
+      "datum": "2026-12-05"
+    }
   },
   {
-    "id": "a728d713f550",
+    "id": "bd3f68854852",
     "status": "pending",
     "rubriker": [
       {
         "source": "Dansk Skak Union",
-        "url": "https://nyheder.skak.dk/2026/12/04/kort-nyt-uge-49-9/?utm_source=rss&utm_medium=rss&utm_campaign=kort-nyt-uge-49-9",
-        "title": "Kort Nyt uge 49",
-        "date": "Fri, 04 Dec 2026 16:31:32 +0000",
+        "url": "https://nyheder.skak.dk/2026/12/05/em-i-lyn-hurtig-og-fischer-random/?utm_source=rss&utm_medium=rss&utm_campaign=em-i-lyn-hurtig-og-fischer-random",
+        "title": "EM i lyn, hurtig- og Fischer-random",
+        "date": "Sat, 05 Dec 2026 15:55:59 +0000",
         "tag": "Dansk Skak Union",
-        "_rss_content": "El Llobregat Open spilles fra den 3. til 8. december i Barcelona. Blandt de næsten 200 deltagere ses IM Viktor Haarmark Nielsen (2419) (fotoet øverst i artiklen), FM Mikkel Manosri Jacobsen (2282) og Noah Krug Wahlgreen (2253). Hjemmeside:https://elllobregatopenchess.com/Resultater: https://s3.chess-results.com/tnr1429492.aspx?lan=1&#38;flag=30&#38;turdet=YES&#38;SNode=S0&#38;tno=1429492&#38;zeilen=99999Live: https://elllobregatopenchess.com/chess/ Malmö Open 11. – 13. december. Traditionelt flere danskere med. Indbydelse: https://schack.se/wp-content/uploads/2026/07/malmoopen.pdf MANSPHERE &#8211; Danmarks [&#8230;]"
+        "_rss_content": "EM i lyn, hurtig- og Fischer-random skak spilles fra den 5. til 8. december i Portugal. GM Jonas Buhl Bjerre deltager i alle tre discipliner, mens Andreas Skovgaard, Asbjørn Slavensky og Luis Alzaga fra Skak for sjov spiller hurtig og lyn. Mogens N. Knudsen, der tidligere spillede i SK1968, er også med i hurtigskakken. Han [&#8230;]"
       }
     ],
     "kalla_display": "Dansk Skak Union",
-    "datum": "Fri, 04 Dec 2026 16:31:32 +0000",
-    "hittad": "2026-12-05T14:33:51.066890"
+    "datum": "Sat, 05 Dec 2026 15:55:59 +0000",
+    "hittad": "2026-12-06T14:34:22.677723"
   },
   {
-    "id": "a9c22bd7c8ed",
+    "id": "fb9e75d5d7eb",
     "status": "pending",
     "rubriker": [
       {
         "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/05/london-chess-classic-super-rapid-2026-starter/",
-        "title": "London Chess Classic Super Rapid 2026 starter",
-        "date": "Sat, 05 Dec 2026 06:02:39 +0000",
+        "url": "https://bergensjakk.no/2026/12/06/london-chess-classic-super-rapid-2026-dag-1/",
+        "title": "London Chess Classic Super Rapid 2026 – dag 1",
+        "date": "Sun, 06 Dec 2026 05:46:23 +0000",
         "tag": "Bergensjakk",
-        "_rss_content": "I dag starter LCC Super Rapid, en sterk hurtigsjakkturnering som inngår i sjakkfestivalen London Chess Classic. GM Magnus Carlsen (2792) er høyest ratet foran GM Levon Aronian (USA 2727), GM Sarin Nihal (IND 2712), GM Nodirbek Abdusattorov (UZB 2701), GM Maxime Vachier-Lagrave (FRA 2695) og GM Anish Giri (NED 2664). Det er 37 stormestre og Les mer"
+        "_rss_content": "GM Magnus Carlsen (2792) vant ikke uventet alle sine fem første partier i London Chess Classic Super Rapid. Det startet med relativt moderat motstand, før IM Maciej Czopor (POL 2370) og GM Ilya Smirin (ISR 2466) ble slått i hhv. runde 4 og 5. Hurtigsjakkverdensmester Carlsen hadde god kontroll, og sto aldri dårligst i noe Les mer"
       }
     ],
     "kalla_display": "Bergensjakk",
-    "datum": "Sat, 05 Dec 2026 06:02:39 +0000",
-    "hittad": "2026-12-05T14:33:51.066895"
+    "datum": "Sun, 06 Dec 2026 05:46:23 +0000",
+    "hittad": "2026-12-06T14:34:22.677727"
   },
   {
-    "id": "04768987e7e6",
+    "id": "aaa8e470973b",
     "status": "pending",
     "rubriker": [
       {
         "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/04/ny-fide-rating-desember-2026/",
-        "title": "Ny FIDE-rating – desember 2026",
-        "date": "Fri, 04 Dec 2026 05:34:53 +0000",
+        "url": "https://bergensjakk.no/2026/12/06/sparebanken-more-cup-2026-lyn-ngp/",
+        "title": "Sparebanken Møre Cup 2026 – Lyn NGP",
+        "date": "Sun, 06 Dec 2026 05:46:10 +0000",
         "tag": "Bergensjakk",
-        "_rss_content": "Ved månedsskiftet offentliggjorde FIDE nye internasjonale ratingtall for desember 2026. På&#160;verdensrankingen for langsjakk er det store utslag i toppen grunnet Total Chess Pilot, hvor syv av de ti øverste deltok. Carlsen hadde en svak turnering og mistet 19 ratingpoeng, men Abdusattorov gjorde det enda dårligere og gikk ned 21 poeng. Det var også skuffende resultater Les mer"
+        "_rss_content": "Aalesunds Schaklag arrangerte Sparebanken Møre Cup 2026 &#8211; Lyn NGP hos Fjellstua i Ålesund lørdag 5. desember 2026. Turneringen inngår i Norges Grand Prix 2026-27 og hadde 31 deltakere. Arne Unneland og Jakob Mork Furstrand fra arrangørklubben tok begge 8 poeng på 9 runder. Førsteplassen gikk til Unneland grunnet seier i innbyrdes oppgjør. Robin T. Les mer"
       }
     ],
     "kalla_display": "Bergensjakk",
-    "datum": "Fri, 04 Dec 2026 05:34:53 +0000",
-    "hittad": "2026-12-05T14:33:51.066901"
+    "datum": "Sun, 06 Dec 2026 05:46:10 +0000",
+    "hittad": "2026-12-06T14:34:22.677731"
   },
   {
-    "id": "6b4338dc8400",
+    "id": "d25ff4026078",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/04/baerumslynet-11-ngp-2026/",
-        "title": "Bærumslynet #11 NGP 2026",
-        "date": "Fri, 04 Dec 2026 05:34:42 +0000",
-        "tag": "Bergensjakk",
-        "_rss_content": "Bærum Schakselskap arrangerte torsdag 3. desember 2026 lynsjakkturneringen Bærumslynet #11 NGP. Turneringen hadde 10 runder og inngår i Norges Grand Prix 2026-27. Det var 24 deltakere i Bærum Idrettspark. Favoritten FM William Alexander Olsen ga bare fra seg to remiser og tok førsteplass med 9 poeng. Andrerangerte Daniel Arvola måtte gi fra seg ytterligere et Les mer"
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/ajedrez-inteligencia-negocio-de-promesas",
+        "title": "El ajedrez, la inteligencia y el negocio de las promesas",
+        "date": "Sat, 05 Dec 2026 12:25:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "¿Es la excelencia ajedrecística un indicador de inteligencia superior? A partir de unas recientes declaraciones de Daniil Dubov y de las reflexiones de Miguel de Unamuno, este artículo examina la relación entre el talento, las capacidades cognitivas y la práctica del ajedrez. También establece paralelismos con los debates actuales sobre la inteligencia artificial y cuestiona la tendencia a exagerar los beneficios educativos y terapéuticos del juego con fines comerciales. | Foto: Xabier Urresti Ortiz"
       }
     ],
-    "kalla_display": "Bergensjakk",
-    "datum": "Fri, 04 Dec 2026 05:34:42 +0000",
-    "hittad": "2026-12-05T14:33:51.066907"
-  },
-  {
-    "id": "ef41287d3804",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/03/funchal-chess-open-2026/",
-        "title": "Funchal Chess Open 2026",
-        "date": "Thu, 03 Dec 2026 09:00:39 +0000",
-        "tag": "Bergensjakk",
-        "_rss_content": "Portugisiske Funchal Chess Open ble spilt på Madeira fra 26. november til 2. desember 2026. Dette var en åpen 9-runders GM-turnering med 54 deltakere. Vinner ble GM S L Narayanan (IND 2561) med 7 poeng foran IM Vladyslav Larkin (UKR 2491), GM Egor Bogdanov (UKR 2508), GM Pierre Laurent-Paoli (FRA 2565) og GM Anton Demchenko Les mer"
-      }
-    ],
-    "kalla_display": "Bergensjakk",
-    "datum": "Thu, 03 Dec 2026 09:00:39 +0000",
-    "hittad": "2026-12-05T14:33:51.066912"
-  },
-  {
-    "id": "8fe3e5835001",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/03/sorashogda-super-blitz-desember-2026/",
-        "title": "Søråshøgda Super-Blitz Desember 2026",
-        "date": "Thu, 03 Dec 2026 05:44:46 +0000",
-        "tag": "Bergensjakk",
-        "_rss_content": "Søråshøgda Sjakklubb i Bergen arrangerte Søråshøgda Super-Blitz Desember onsdag 2. desember 2026. Det var 25 deltakere som spilte 9 runder lynsjakk. Favoritten Erland Foshaug gikk til topps i A-gruppen med 7&#189; poeng på 9 runder. 14-åringen ledet hele veien og hadde allerede sikret førsteplass da det eneste tapet kom i siste runde. Liam Stenstrand på Les mer"
-      }
-    ],
-    "kalla_display": "Bergensjakk",
-    "datum": "Thu, 03 Dec 2026 05:44:46 +0000",
-    "hittad": "2026-12-05T14:33:51.066917"
-  },
-  {
-    "id": "d5f3afda8799",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "English Chess Federation",
-        "url": "https://www.englishchess.org.uk/applying-for-a-fide-id-change-of-url/",
-        "title": "Applying for a FIDE ID – change of URL",
-        "date": "Fri, 04 Dec 2026 13:57:12 +0000",
-        "tag": "English Chess Federation",
-        "_rss_content": "The form used to contact the office so that we can get a FIDE ID for ECF members has changed location. Please note that the URL is now &#8212; https://form.jotform.com/263373151409354..."
-      }
-    ],
-    "kalla_display": "English Chess Federation",
-    "datum": "Fri, 04 Dec 2026 13:57:12 +0000",
-    "hittad": "2026-12-05T14:33:51.066923"
-  },
-  {
-    "id": "045a5840b1bf",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/dubov-defends-kramnik",
-        "title": "Dubov Defends Kramnik",
-        "date": "Thu, 03 Dec 2026 08:55:31 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Dubov says the pile-on against Kramnik has gone too far, but he won't back everything Kramnik says, as the appeal over FIDE's two-year ban goes on."
-      }
-    ],
-    "kalla_display": "Chess News Network",
-    "datum": "Thu, 03 Dec 2026 08:55:31 GMT",
-    "hittad": "2026-12-05T14:33:51.066929"
+    "kalla_display": "ChessBase España",
+    "datum": "Sat, 05 Dec 2026 12:25:00 GMT",
+    "hittad": "2026-12-06T14:34:22.677735"
   }
 ]
