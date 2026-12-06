@@ -1,90 +1,163 @@
 [
   {
     "source": "ChessBase",
-    "original_url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
-    "original_title": "Daniel King analyses the draw in game 8 of the match in Geneva",
-    "swedish_title": "RUBRIK: Sindarov håller undan i Genève – leder 5-3 efter åttonde partiet",
-    "swedish_content": "Javokhir Sindarov fortsätter att kontrollera VM-matchen mot Gukesh Dommaraju i Genève. På onsdagen, i det sjunde partiet efter vilodagen, överraskade världsmästaren utmanaren med att spela franskt parti. Sindarov valde den ovanliga utbytesvarianten med 3.exd5, och Gukesh svarade med 4...Nc6 och 5...Nge7 för att sikta på en obalanserad ställning – ett drag som uppenbarligen förvånade Sindarov. Anish Giri konstaterade på sociala medier att ingen av spelarna var särskilt väl förberedd för just den uppkomna positionen.\n\nGukesh byggde verklig press under partiet. Sindarov avböjde en damavbytning på drag 13 och båda kungarna rockerade långt. Efter Sindarovs planerade utbrytning 18.f4 och Gukeshs svar 18...f5 – ett drag uzbeken i efterhand erkände att han undervärderat – stoppade Gukesh c4-utbrytningen med 22...Qc4, vilket ledde till damavbyte, och slog till i centrum med 26...c5 och 27...Rd5. Sindarov själv sa efteråt att han vid det laget kände att ställningen höll på att glida honom ur händerna. Kring drag 35 hade utmanaren bara runt två minuter kvar på klockan medan Gukesh hade omkring tio, men Sindarov fortsatte hitta de enda dragen, bland annat de datoraktiga 29.Nc3 och 30.Ka2 som kommentatorerna först skrattade åt. Efter tidskontrollen spelade han 40.Rg4 och 41.Rdd4, offrade löparen för f-bonden och rensade damflygelns bönder. Partiet slutade remi efter 48 drag i en ställning där svart inte kan vinna ens med en extra springare, och Sindarov behåller ledningen med 4,5–2,5 i en match som nu nått halvvägs.\n\nDagen efter, på torsdagen, sökte Gukesh ett nytt grepp och öppnade för första gången i matchen med 1.c4. Efter 1...c5 2.b3 kopierade Sindarov nästan rakt av med 2...b6, 3.Bb2 Bb7, 4.Nf3 Nc6, innan han med 5...Bxf3 bytte löpare mot springare och gav Gukesh en lätt skadad bondestruktur. Sindarov sa efteråt att han var mycket nöjd med just det draget, och enligt Chess.coms beräkningar hade han redan utjämnat vid drag 12, efter bara cirka 70 minuters spel. Gukesh försökte hålla liv i partiet med 14.0-0-0, men det var Sindarov som hade de enda vinstchanserna – med 15...Qa8 eller senare 20...Bd2 hade han kunnat göra det betydligt svårare för vit. Istället valde han 15...Rfd8 och 20...e6, vilket tillät 21.Kc2, och partiet gled mot ett slutspel med löpare av olika färg där endast Sindarovs löpare kunde jaga vits bönder. Gukesh tappade till och med en bonde, även om utgången aldrig var i fara. Sindarov hade över en timme kvar på klockan när partiet slutade remi på drag 41, mot drygt 20 minuter för Gukesh, som sa att partiet inte utvecklat sig som han önskat men att han tänker fortsätta kämpa.\n\nStällningen är nu 5-3 till Sindarovs fördel med sex partier kvar att spela. Statistiken talar sitt tydliga språk: Gukesh har aldrig besegrat Sindarov i ett klassiskt parti, och uzbeken har i sina senaste 63 klassiska partier noteringen +21 -3 =39. För att tvinga fram särspel den 12 december behöver Gukesh nu fyra poäng av de återstående sex partierna. Fabiano Caruana var inte heller optimistisk inför fortsättningen när han kommenterade matchen i podcasten C-Squared efter parti sex: \"Personligen skulle jag tänka att om jag ligger två poäng över vem som helst i en klassisk match, så vinner jag matchen helt enkelt.",
-    "date": "Fri, 04 Dec 2026 08:23:34 GMT",
+    "original_url": "https://en.chessbase.com/post/london-chess-classic-2026-9",
+    "original_title": "Abdusattorov and Svane clinch titles at London Chess Classic",
+    "swedish_title": "Abdusattorov vinner London Chess Classic för andra året i rad",
+    "swedish_content": "Nodirbek Abdusattorov säkrade titeln i London Chess Classic 2026 genom att besegra Luke McShane med svart i sista ronden – dagens enda vinst i Masters-turneringen. Uzbekistanaren gick obesegrad genom samtliga nio ronder med fem vinster och fyra remier, vilket gav 7 poäng av 9 och en hel poängs marginal ner till tvåan.\n\nTvåa blev 17-årige Ihor Samunenkov, medan Levon Aronian, som ledde vid halva turneringen, slutade trea med 5½ poäng. Nihal Sarin var den enda utöver Abdusattorov som gick obesegrad, men hans enda vinst räckte bara till en fjärdeplats.\n\nI Challengers-turneringen tog Rasmus Svane titeln efter att ha besegrat Carissa Yip dagen efter att hon säkrat en stormästarnorm. Svanes seger innebär också en plats i Masters-fältet 2027. I openturneringen delade Marc'Andria Maurizzi, Jules Moussard, Brandon Jacobson och Svyatoslav Bazakutsa förstaplatsen.",
+    "date": "Sun, 06 Dec 2026 03:35:00 GMT",
     "tag": "ChessBase",
-    "processed_at": "2026-12-05T21:08:45.998530",
+    "processed_at": "2026-12-06T21:04:39.064028",
     "alla_kallor": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4"
+        "url": "https://en.chessbase.com/post/london-chess-classic-2026-9"
       },
       {
         "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-8-10170.html"
-      },
-      {
-        "source": "TWIC",
-        "url": "https://theweekinchess.com/twic-news-feed/comfortable-draw-for-sindarov-in-game-8"
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/gukesh-tries-1-c4-sindarov-still-leading"
-      },
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-8"
-      },
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4"
-      },
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-8-10170.html"
-      },
-      {
-        "source": "TWIC",
-        "url": "https://theweekinchess.com/twic-news-feed/comfortable-draw-for-sindarov-in-game-8"
-      },
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/internationellt/schack-vm/2026/12/sindarov-holl-remi-behaller-greppet/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-holl-remi-behaller-greppet"
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/gukesh-fights-back-to-no-avail"
+        "url": "https://www.europe-echecs.com/art/london-chess-classic-2026-bilan-10173.html"
       }
     ],
     "alla_urler": [
-      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
-      "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-8-10170.html",
-      "https://theweekinchess.com/twic-news-feed/comfortable-draw-for-sindarov-in-game-8",
-      "https://chessnewsnetwork.com/article/gukesh-tries-1-c4-sindarov-still-leading",
-      "https://en.chessbase.com/post/world-championship-2026-8",
-      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
-      "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-8-10170.html",
-      "https://theweekinchess.com/twic-news-feed/comfortable-draw-for-sindarov-in-game-8",
-      "https://schack.se/nyhet/internationellt/schack-vm/2026/12/sindarov-holl-remi-behaller-greppet/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-holl-remi-behaller-greppet",
-      "https://chessnewsnetwork.com/article/gukesh-fights-back-to-no-avail"
+      "https://en.chessbase.com/post/london-chess-classic-2026-9",
+      "https://www.europe-echecs.com/art/london-chess-classic-2026-bilan-10173.html"
     ],
-    "bild_filnamn": "bildbanken-Af8EnQ5YbY.jpg",
+    "bild_filnamn": "bildbanken-AKSLWfnSgd.jpg",
     "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
     "bild_alternativ": [
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/File-Uzbekistan_Chess_Team_at_the_44th_Chess_Olympiad_%283%29.jpg/960px-File-Uzbekistan_Chess_Team_at_the_44th_Chess_Olympiad_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Yoshlar ishlari agentligi (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Nodirbek_Abdusattorov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
         "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javokhir_Sindarov_chess_player.jpg/960px-Javokhir_Sindarov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Nodirbek_Abdusattorov_chess_player.jpg/960px-Nodirbek_Abdusattorov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "kredit": "Foto: Husniddin Ato (Wikimedia Commons, CC BY-SA 4.0)"
       },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Women_and_men%27s_Chess_Olympiad_teams_of_Uzbekistan_%2845th_chess_olympiad%29.jpg/960px-Women_and_men%27s_Chess_Olympiad_teams_of_Uzbekistan_%2845th_chess_olympiad%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: MiroJP (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/London_Chess_Classic_2010_03.JPG/960px-London_Chess_Classic_2010_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Paweł Grochowalski (Wikimedia Commons, CC BY-SA 3.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/London_Chess_Classic_2010_08.JPG/960px-London_Chess_Classic_2010_08.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Paweł Grochowalski (Wikimedia Commons, CC BY-SA 3.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/London_Chess_Classic_2010_McShane_01.JPG/960px-London_Chess_Classic_2010_McShane_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Paweł Grochowalski (Wikimedia Commons, CC BY-SA 3.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/London_Chess_Classic_2010_McShane_02.jpg/960px-London_Chess_Classic_2010_McShane_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Paweł Grochowalski (Wikimedia Commons, CC BY-SA 3.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/IhorSamunenkov23.jpg/960px-IhorSamunenkov23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Stefan64 (Wikimedia Commons, CC BY-SA 3.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/IhorSamunenkov23a.jpg/960px-IhorSamunenkov23a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Stefan64 (Wikimedia Commons, CC BY-SA 3.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Ihor_Samunenkov_2026_Olympiad.jpg/960px-Ihor_Samunenkov_2026_Olympiad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Yunfan Zhao  / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Team_Ukraine_2026_Olympiad.jpg/960px-Team_Ukraine_2026_Olympiad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Yunfan Zhao / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
+      }
+    ]
+  },
+  {
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/world-championship-2026-9",
+    "original_title": "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances",
+    "swedish_title": "Vilt nionde parti slutade remi i VM-matchen",
+    "swedish_content": "Det nionde partiet i VM-matchen mellan regerande världsmästaren Gukesh Dommaraju och utmanaren Javokhir Sindarov bjöd på den mest kaotiska och underhållande föreställningen i matchen hittills. Efter 41 drag enades spelarna om remi i ett dubbeleggat parti där båda begick flera misstag, men där Sindarov ändå var närmast att avgöra. Uzbekistanaren behåller därmed sin tvåpoängsledning, 5,5–3,5, och det är fortfarande hans två raka segrar i partierna fem och sex som utgör matchens enda avgöranden.\n\nMed ryggen mot väggen och i desperat behov av en vinst valde Gukesh det moderna försvaret mot 1.e4 – ett val som inte kom som någon chock för Sindarov, med tanke på motståndarens pressade läge. Draget var en nyhet i ett VM-sammanhang och ledde omedelbart till en obalanserad och tveeggad ställning av det slag som försvaret är känt för. Sindarov svarade aggressivt med att gripa utrymme på kungsflygeln genom 7.h4 och 8.g4, och rockerade sedan långt. Gukesh bemötte 7.h4 med det näst bästa draget ...h6 istället för det mer naturliga ...h5, vilket ändå stoppade vitens springarplan mot g5. Efter att ha kastat bönder mot den vita kungen med bland annat 13...b4 vände dock ställningen i Sindarovs favör sedan Gukesh spelat det svaga 20...Kd7. Efter 21.hxg6 fxg6?! 22.g5! stod engångerna till och med som helt vinnande för vit.\n\nSindarov lyckades dock inte hitta den rena vinsten. Efter ett misstag med 24.Nf1 hamnade han i tidsnöd, med bara omkring fyra minuter kvar till åtta drag. Där spelade han det energiska men svaga bondedraget 32.e5, som släppte tillbaka Gukesh i partiet. Enligt de flesta experter och datorer hade 32.Dc4 istället ställt svart inför olösliga problem. En omfattande avbytesfas följde, och sedan tidskontrollen vid drag 40 var passerad försvann alla förvecklingar och spelarna enades om remi.\n\nGukesh medgav efteråt att han gamblade i röran och att han hade tur som slapp förlora, medan Sindarov sa att han inte var stolt över partiet men var glad över att inte ha förlorat. Andra var mindre nådiga i sina omdömen – Vladimir Kramnik kallade det ett av de sämre partierna i en VM-match på flera år, trots att de flesta bedömare ansåg det vara matchens mest spännande hittills. Daniel King gick igenom partiets nyckelmoment i sin videoanalys på kanalen Power Play Chess, och flera stormästare, däribland Peter Svidler, Peter Leko, Hikaru Nakamura och Fabiano Caruana, har också publicerat egna genomgångar.\n\nLördagen blev vilodag i Genève – möjligen matchens sista, med tanke på Gukeshs uppenbara vilja att skapa komplikationer i de återstående partierna. Efter vilodagen väntar tre partier innan nästa paus, följt av en avslutning med två partier. Med fem partier kvar att spela är det inte otänkbart att matchen avgörs innan alla fjorton partier är spelade, om det går snett för den regerande mästaren.",
+    "date": "Sat, 05 Dec 2026 12:30:00 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-06T21:05:44.879476",
+    "alla_kallor": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-9"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8"
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/sindarov-missade-chansen-att-avgora/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-missade-chansen-att-avgora"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-9-10171.html"
+      },
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-9"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8"
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/sindarov-missade-chansen-att-avgora/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-missade-chansen-att-avgora"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-9-10171.html"
+      },
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/gukesh-game-9-gamble"
+      }
+    ],
+    "alla_urler": [
+      "https://en.chessbase.com/post/world-championship-2026-9",
+      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
+      "https://schack.se/nyhet/ettantopp/2026/12/sindarov-missade-chansen-att-avgora/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-missade-chansen-att-avgora",
+      "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-9-10171.html",
+      "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9",
+      "https://en.chessbase.com/post/world-championship-2026-9",
+      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
+      "https://schack.se/nyhet/ettantopp/2026/12/sindarov-missade-chansen-att-avgora/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-missade-chansen-att-avgora",
+      "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-9-10171.html",
+      "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9",
+      "https://chessnewsnetwork.com/article/gukesh-game-9-gamble"
+    ],
+    "bild_filnamn": "bildbanken-Af8EnQ5YbY.jpg",
+    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
+    "bild_alternativ": [
       {
         "kalla": "bildbanken",
         "url": "https://bildbanken.schack.se/Home/Af8EnQ5YbY.jpg",
@@ -124,6 +197,26 @@
         "kalla": "commons",
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/TataSteelChess2023-22.jpg/960px-TataSteelChess2023-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "kredit": "Foto: Vysotsky (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javokhir_Sindarov_chess_player.jpg/960px-Javokhir_Sindarov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Husniddin Ato (Wikimedia Commons, CC BY-SA 4.0)"
       }
     ]
   }
