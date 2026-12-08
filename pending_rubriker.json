@@ -1,6 +1,70 @@
 [
   {
-    "id": "7198d6d2a53a",
+    "id": "984f33a654ea",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-11",
+        "title": "World Championship Game 11: Gukesh breaks through with black",
+        "date": "Tue, 08 Dec 2026 09:20:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Gukesh Dommaraju scored his first victory at the World Chess Championship in Geneva, defeating Javokhir Sindarov with the black pieces in a 68-move encounter. The defending champion demonstrated the practical difficulties of defending an objectively drawn rook endgame, making the most of his opponent's eventual mistake. The result brings Gukesh within a point of the challenger, with three games remaining and the Indian set to have white in two of them. | Photo: FIDE / Michal Walusza"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-10",
+        "title": "Daniel King analyses Gukesh's first victory in Geneva",
+        "date": "Tue, 08 Dec 2026 03:40:30 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his video analysis."
+      },
+      {
+        "source": "ChessBase India",
+        "url": "https://www.chessbase.in/news/gukesh-and-sindarovs-press-conference-after-game-11",
+        "title": "SpotlightTop storyRasika Ratnaparkhi·12 hours agoGukesh and Sindarov's press conference after Game 11",
+        "date": "2026-12-07T16:55:54.799606",
+        "tag": "ChessBase India"
+      },
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/twic-news-feed/gukesh-right-back-in-the-match-after-victory-in-game-11",
+        "title": "Gukesh right back in the match after victory in game 11 - 11",
+        "date": "Mon Dec  7 22:36:00 2026",
+        "tag": "TWIC",
+        "_rss_content": "Pressure in sport does strange things to a player. Gukesh had managed to get two stressful games in a row against Sindarov; it was he who needed the fight. One can't help feeling it was an accumulation of this stress that finally got some uncharacteristic errors out of Sindarov today and allowed Gukesh to move back within a point after his win. Sindarov 6-5 Gukesh with three to play."
+      },
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/08/gukesh-slaar-igen-vm-matchen-er-aaben/?utm_source=rss&utm_medium=rss&utm_campaign=gukesh-slaar-igen-vm-matchen-er-aaben",
+        "title": "Gukesh slår igen – VM-matchen er åben",
+        "date": "Tue, 08 Dec 2026 15:10:58 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "Efter 11 af de 14 partier i VM-matchen i Geneve er der pludselig spænding igen. Verdensmester Gukesh vandt mandagens 11. parti med de sorte brikker og har dermed reduceret udfordrer Javokhir Sindarovs føring til 6 &#8211; 5. Det var Gukeshs første sejr i matchen. Siden sidste opdatering på skak.dk, var matchen ellers gået i stå [&#8230;]"
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/08/salesforce-fide-world-championship-2026-10-11-runde/",
+        "title": "Salesforce FIDE World Championship 2026 – 10-11 runde",
+        "date": "Tue, 08 Dec 2026 06:34:29 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Det er ny spenning i VM-matchen Salesforce FIDE World Championship etter at GM Gukesh Dommaraju (IND 2710) vant ellevte matchparti mot GM Javokhir Sindarov (UZB 2782). Den regjerende mesteren tok dermed innpå utfordreren, men Sindarov leder 6-5 med tre partier igjen å spille. Tiende matchparti ble spilt søndag 6. desember 2026 med Gukesh som hvit. Les mer"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/gukesh-is-back",
+        "title": "Gukesh Is Back!",
+        "date": "Tue, 08 Dec 2026 09:17:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Gukesh beats Sindarov in 68 moves in Game 11 after 54.Rc4, his first win of the match. Sindarov leads 6-5 with three games left."
+      }
+    ],
+    "kalla_display": "Bergensjakk + Chess News Network + ChessBase + ChessBase India + Dansk Skak Union + TWIC",
+    "datum": "Tue, 08 Dec 2026 09:20:00 GMT",
+    "hittad": "2026-12-08T16:57:00.842300"
+  },
+  {
+    "id": "19522c19149e",
     "status": "pending",
     "rubriker": [
       {
@@ -28,17 +92,10 @@
         "_rss_content": "Världsmästaren Dommaraju Gukesh från Indien kom närmare en seger än kanske någonsin tidigare under den pågående VM-matchen, i det tionde partiet i Geneve. Han pressade utmanaren Javokhir Sindarov och hade [&#8230;] Inlägget Gukesh pressade &#8211; men missade chansen dök först upp på Sveriges Schackförbund ."
       },
       {
-        "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/fide-world-championship-round-10-in-pictures",
-        "title": "SpotlightTop storyJyotsna Bhushan·8 hours agoFIDE World Championship Round 10 in Pictures: Gukesh Presses, Sindarov Holds",
-        "date": "2026-12-06T17:17:32.275841",
-        "tag": "ChessBase India"
-      },
-      {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-10-10175.html",
         "title": "Lire l'articleChampionnat du monde 2026Partie 10 : Gukesh passe tout près du gain18",
-        "date": "2026-12-06T17:17:43.436412",
+        "date": "2026-12-07T16:56:06.816483",
         "tag": "Europe Echecs"
       },
       {
@@ -58,46 +115,83 @@
         "_rss_content": "Gukesh's 17.Ng5 sacrifice put Sindarov in danger in Game 10, but 25.f4 let him off. A 43-move draw leaves Sindarov three draws from the title."
       }
     ],
-    "kalla_display": "Chess News Network + ChessBase + ChessBase India + Europe Echecs + Schack.se + TWIC",
+    "kalla_display": "Chess News Network + ChessBase + Europe Echecs + Schack.se + TWIC",
     "datum": "Mon, 07 Dec 2026 06:20:00 GMT",
-    "hittad": "2026-12-07T17:18:34.523804",
-    "liknar": {
-      "titel": "RUBRIK: Sindarov håller undan i Genève – leder 5-3 efter åttonde partiet",
-      "url": "https://gambit.se/?p=4227",
-      "datum": "2026-12-05"
-    }
+    "hittad": "2026-12-08T16:57:00.842321"
   },
   {
-    "id": "2f5cd18ef74d",
+    "id": "d13ee3c70e03",
     "status": "pending",
     "rubriker": [
       {
         "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-d-europe-rapide-2026-bilan-10177.html",
-        "title": "Lire l'articleChampionnat d'Europe rapide 2026Denis Lazavik champion d’Europe de parties rapides, Marc’Andria Maurizzi cinquième",
-        "date": "2026-12-06T17:17:43.436378",
+        "url": "https://www.europe-echecs.com/art/championnat-d-europe-de-blitz-2026-bilan-10183.html",
+        "title": "Lire l'articleChampionnat d'Europe de blitz 2026Maxime Lagarde médaillé de bronze au Championnat d’Europe de blitz, le titre pour Dmitrij Kollars",
+        "date": "2026-12-07T16:56:06.816369",
         "tag": "Europe Echecs"
       },
       {
         "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/07/em-i-hurtigsjakk-2026/",
-        "title": "EM i hurtigsjakk 2026",
-        "date": "Mon, 07 Dec 2026 06:23:57 +0000",
+        "url": "https://bergensjakk.no/2026/12/08/em-i-lynsjakk-2026/",
+        "title": "EM i lynsjakk 2026",
+        "date": "Tue, 08 Dec 2026 06:34:22 +0000",
         "tag": "Bergensjakk",
-        "_rss_content": "EM i hurtigsjakk ble spilt i Portugal 5-6. desember 2026. Mesterskapet hadde 678 spillere og besto av 11 runder med betenkningstid 15 + 10. Førsteplass og EM-tittel gikk til GM Denis Lazavik (FID 2626) fra Belarus med 9&#189; poeng. Sølv og bronse gikk til hhv. GM Shant Sargsyan (ARM 2622) og GM Giga Quparadze (GEO Les mer"
+        "_rss_content": "Europamesterskapet i lynsjakk ble spilt i Portugal mandag 7. desember 2026. Mesterskapet hadde 588 deltakere og besto av 13 runder med betenkningstid 3 + 2. Det ble en overraskende vinner i GM Dmitrij Kollars (GER 2584), som på forhånd var rangert som nummer 17. Kollars tok 11 poeng, i likhet med GM Szymon Gumularz (POL Les mer"
       }
     ],
     "kalla_display": "Bergensjakk + Europe Echecs",
-    "datum": "2026-12-06T17:17:43.436378",
-    "hittad": "2026-12-07T17:18:34.523819"
+    "datum": "2026-12-07T16:56:06.816369",
+    "hittad": "2026-12-08T16:57:00.842327"
   },
   {
-    "id": "5e7794455ca1",
+    "id": "aaab1080cfe1",
     "status": "pending",
     "rubriker": [
       {
         "source": "Schack.se",
-        "url": "https://schack.se/nyhet/ettan/2026/12/mandag-kvall-livesant-toppmote-i-lag-dm/?utm_source=rss&utm_medium=rss&utm_campaign=mandag-kvall-livesant-toppmote-i-lag-dm",
+        "url": "https://schack.se/nyhet/internationellt/2026/12/fide-presidentens-foretag-i-blasvader/?utm_source=rss&utm_medium=rss&utm_campaign=fide-presidentens-foretag-i-blasvader",
+        "title": "FIDE-presidentens företag i blåsväder",
+        "date": "Sun, 06 Dec 2026 10:04:54 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "FIDE-presidenten Timur Turlov befinner sig just nu mitt i ett ärende, som fått mycket internationell publicitet. The US Securities and Exchange Commission (SEC) anklagar nu Nasdaq-noterade företaget Freedom Holding Corporation, [&#8230;] Inlägget FIDE-presidentens företag i blåsväder dök först upp på Sveriges Schackförbund ."
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/african-chess-chief-issue-turlov-support",
+        "title": "African Chess Chief Issue Turlov Support",
+        "date": "Tue, 08 Dec 2026 12:14:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "ACC president Wanjala backs Turlov after the SEC suit. Rosenstein asks who authorised the letter and urges the FIDE Council to pause Freedom Holding funding."
+      }
+    ],
+    "kalla_display": "Chess News Network + Schack.se",
+    "datum": "Sun, 06 Dec 2026 10:04:54 +0000",
+    "hittad": "2026-12-08T16:57:00.842332"
+  },
+  {
+    "id": "009edf10cc5d",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/gukesh-vann-som-svart-och-reducerade/?utm_source=rss&utm_medium=rss&utm_campaign=gukesh-vann-som-svart-och-reducerade",
+        "title": "Gukesh vann som svart – och reducerade",
+        "date": "Tue, 08 Dec 2026 08:06:23 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Det såg ut som att utmanaren Javokhir Sindarov var på väg mot ännu en remi i VM-matchen, för att konsolidera sin tvåpoängsledning. Men Sindarov offrade en bonde i sin motståndares [&#8230;] Inlägget Gukesh vann som svart &#8211; och reducerade dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Tue, 08 Dec 2026 08:06:23 +0000",
+    "hittad": "2026-12-08T16:57:00.842336"
+  },
+  {
+    "id": "4148561560dc",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/distrikt-och-klubb/2026/12/mandag-kvall-livesant-toppmote-i-lag-dm/?utm_source=rss&utm_medium=rss&utm_campaign=mandag-kvall-livesant-toppmote-i-lag-dm",
         "title": "Måndag kväll: Livesänt toppmöte i lag-DM",
         "date": "Mon, 07 Dec 2026 15:28:53 +0000",
         "tag": "Svenska Schackförbundet",
@@ -106,7 +200,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Mon, 07 Dec 2026 15:28:53 +0000",
-    "hittad": "2026-12-07T17:18:34.523825"
+    "hittad": "2026-12-08T16:57:00.842340"
   },
   {
     "id": "0f7d6291f2c6",
@@ -123,24 +217,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Mon, 07 Dec 2026 08:18:14 +0000",
-    "hittad": "2026-12-07T17:18:34.523830"
-  },
-  {
-    "id": "539bc08bf6a9",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/internationellt/2026/12/fide-presidentens-foretag-i-blasvader/?utm_source=rss&utm_medium=rss&utm_campaign=fide-presidentens-foretag-i-blasvader",
-        "title": "FIDE-presidentens företag i blåsväder",
-        "date": "Sun, 06 Dec 2026 10:04:54 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "FIDE-presidenten Timur Turlov befinner sig just nu mitt i ett ärende, som fått mycket internationell publicitet. The US Securities and Exchange Commission (SEC) anklagar nu Nasdaq-noterade företaget Freedom Holding Corporation, [&#8230;] Inlägget FIDE-presidentens företag i blåsväder dök först upp på Sveriges Schackförbund ."
-      }
-    ],
-    "kalla_display": "Schack.se",
-    "datum": "Sun, 06 Dec 2026 10:04:54 +0000",
-    "hittad": "2026-12-07T17:18:34.523834"
+    "hittad": "2026-12-08T16:57:00.842344"
   },
   {
     "id": "465f0f412ec1",
@@ -150,13 +227,45 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-12-06T17:17:32.276071",
+        "date": "2026-12-07T16:55:54.799868",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-06T17:17:32.276071",
-    "hittad": "2026-12-07T17:18:34.523839"
+    "datum": "2026-12-07T16:55:54.799868",
+    "hittad": "2026-12-08T16:57:00.842351"
+  },
+  {
+    "id": "f842ae63fdc8",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/marc-quenehen-de-retour-a-cambrils-pour-un-stage-d-echecs-du-7-au-14-mars-2027-10182.html",
+        "title": "Marc Quenehen de retour à Cambrils pour un stage d’échecs du 7 au 14 mars 2027",
+        "date": "2026-12-07T16:56:06.816322",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-07T16:56:06.816322",
+    "hittad": "2026-12-08T16:57:00.842355"
+  },
+  {
+    "id": "ff476b6bcffe",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-12-10179.html",
+        "title": "Lire l'articleChampionnat du monde 2026Partie 12 : Gukesh n'a plus qu'un point de retard3",
+        "date": "2026-12-07T16:56:06.816389",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-07T16:56:06.816389",
+    "hittad": "2026-12-08T16:57:00.842358"
   },
   {
     "id": "a57a3806cfdd",
@@ -165,14 +274,46 @@
       {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-11-10174.html",
-        "title": "Championnat du monde 2026Onzième partie du Championnat du Monde d'Échecs",
-        "date": "2026-12-06T17:17:43.436341",
+        "title": "Lire l'articleChampionnat du monde 2026Mené 2-0, Gukesh l'emporte et relance tout !13",
+        "date": "2026-12-07T16:56:06.816407",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-12-06T17:17:43.436341",
-    "hittad": "2026-12-07T17:18:34.523844"
+    "datum": "2026-12-07T16:56:06.816407",
+    "hittad": "2026-12-08T16:57:00.842361"
+  },
+  {
+    "id": "ba991fef9d8c",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/super-rapid-du-london-chess-2026-bilan-10178.html",
+        "title": "Lire l'articleSuper Rapid du London Chess 2026Vachier-Lagrave partage la victoire avec Carlsen et Sarin au Super Rapid de Londres2",
+        "date": "2026-12-07T16:56:06.816424",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-07T16:56:06.816424",
+    "hittad": "2026-12-08T16:57:00.842364"
+  },
+  {
+    "id": "e2c3c14fcf7e",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-d-europe-rapide-2026-bilan-10177.html",
+        "title": "Lire l'articleChampionnat d'Europe rapide 2026Denis Lazavik champion d’Europe de parties rapides, Marc’Andria Maurizzi cinquième",
+        "date": "2026-12-07T16:56:06.816440",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-07T16:56:06.816440",
+    "hittad": "2026-12-08T16:57:00.842367"
   },
   {
     "id": "0c0de67acbee",
@@ -182,13 +323,13 @@
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/president-cup-2026-bilan-10176.html",
         "title": "Lire l'articlePresident Cup 2026Frederik Svane s’impose avec deux points d’avance à Tachkent, Étienne Bacrot 5e1",
-        "date": "2026-12-06T17:17:43.436396",
+        "date": "2026-12-07T16:56:06.816465",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-12-06T17:17:43.436396",
-    "hittad": "2026-12-07T17:18:34.523851"
+    "datum": "2026-12-07T16:56:06.816465",
+    "hittad": "2026-12-08T16:57:00.842370"
   },
   {
     "id": "8fc9293bdc29",
@@ -205,7 +346,24 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Mon, 07 Dec 2026 06:24:07 +0000",
-    "hittad": "2026-12-07T17:18:34.523857"
+    "hittad": "2026-12-08T16:57:00.842372"
+  },
+  {
+    "id": "041a47fe0fbc",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/07/em-i-hurtigsjakk-2026/",
+        "title": "EM i hurtigsjakk 2026",
+        "date": "Mon, 07 Dec 2026 06:23:57 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Europamesterskapet i hurtigsjakk ble spilt i Portugal 5-6. desember 2026. Mesterskapet hadde 678 spillere og besto av 11 runder med betenkningstid 15 + 10. Førsteplass og EM-tittel gikk til GM Denis Lazavik (FID 2626) fra Belarus med 9&#189; poeng. Sølv og bronse gikk til hhv. GM Shant Sargsyan (ARM 2622) og GM Giga Quparadze (GEO Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Mon, 07 Dec 2026 06:23:57 +0000",
+    "hittad": "2026-12-08T16:57:00.842375"
   },
   {
     "id": "719fea19da71",
@@ -222,7 +380,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Mon, 07 Dec 2026 06:23:40 +0000",
-    "hittad": "2026-12-07T17:18:34.523861"
+    "hittad": "2026-12-08T16:57:00.842378"
   },
   {
     "id": "c56ed6a10bfc",
@@ -239,6 +397,28 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Mon, 07 Dec 2026 12:04:28 GMT",
-    "hittad": "2026-12-07T17:18:34.523865"
+    "hittad": "2026-12-08T16:57:00.842381"
+  },
+  {
+    "id": "b4e76160c940",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/london-chess-classic-2026-9",
+        "title": "Abdusattorov y Svane salen victoriosos en el London Chess Classic",
+        "date": "Mon, 07 Dec 2026 16:00:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "Nodirbek Abdusattorov se proclamó campeón del torneo Masters del London Chess Classic con una puntuación de 7 puntos en 9 partidas, sin conocer la derrota. Mientras que Abdusattorov se quedó con el título en el Masters tras vencer a Luke McShane en la última ronda, en el torneo Challengers fueron Rasmus Svane y Carissa Yip quienes se disputaron el primer puesto en el encuentro decisivo de la última jornada. Yip ya había conseguido su tercera norma de gran maestro, pero fue Svane quien se adjudicó el título. | Foto: Lennart Ootes / London Chess Classic"
+      }
+    ],
+    "kalla_display": "ChessBase España",
+    "datum": "Mon, 07 Dec 2026 16:00:00 GMT",
+    "hittad": "2026-12-08T16:57:00.842385",
+    "liknar": {
+      "titel": "Abdusattorov vinner London Chess Classic för andra året i rad",
+      "url": "https://gambit.se/?p=4231",
+      "datum": "2026-12-06"
+    }
   }
 ]
