@@ -1,14 +1,15 @@
 [
   {
-    "id": "c830d189bcd9",
+    "id": "03bb68734052",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
-        "title": "2026 Fide World Chess Championship Game 13",
-        "date": "2026-12-10T22:08:53.169025",
-        "tag": "Chess.com"
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/gukesh-interview-post-wch-2026",
+        "title": "Gukesh, the day after: \"I don't have any regrets\"",
+        "date": "Sat, 12 Dec 2026 20:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "On 10 December, Javokhir Sindarov held game 13 to reach 7½ points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5½. The next afternoon Gukesh came back to the Fondation Martin Bodmer in Geneva and sat down with our Creative Head Abhyudaya Ram (pictured, right) for 17 minutes. He had slept only a few hours. He spoke about the night after the match, about Sindarov and his family, about the two difficult years since Singapore, about Virat Kohli and Paddy Upton, and for the first time he named the people who worked with him for this match. | Photo: Michal Walusza / FIDE"
       },
       {
         "source": "ChessBase",
@@ -28,7 +29,7 @@
       },
       {
         "source": "Schack.se",
-        "url": "https://schack.se/nyhet/ettantopp/2026/12/sindarov-ny-varldsmastare/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-ny-varldsmastare",
+        "url": "https://schack.se/nyhet/internationellt/2026/12/sindarov-ny-varldsmastare/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-ny-varldsmastare",
         "title": "Sindarov ny världsmästare!",
         "date": "Fri, 11 Dec 2026 07:29:13 +0000",
         "tag": "Svenska Schackförbundet",
@@ -36,16 +37,9 @@
       },
       {
         "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/sindarov-a-gukesh-j-espere-que-tu-reviendras-et-que-tu-nous-ecraseras-tous-a-nouveau-10185.html",
-        "title": "Sindarov à Gukesh : « J’espère que tu reviendras et que tu nous écraseras tous à nouveau »",
-        "date": "2026-12-10T22:09:27.197607",
-        "tag": "Europe Echecs"
-      },
-      {
-        "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-13-10180.html",
         "title": "Lire l'articleChampionnat du monde 2026Sindarov sauve la nulle de haute lutte et devient champion du monde15",
-        "date": "2026-12-10T22:09:27.197663",
+        "date": "2026-12-11T20:54:13.897819",
         "tag": "Europe Echecs"
       },
       {
@@ -79,34 +73,19 @@
         "date": "Thu, 10 Dec 2026 20:52:00 GMT",
         "tag": "Chess News Network",
         "_rss_content": "Sindarov holds Game 13, wins 7.5-5.5 with a game to spare and becomes world champion at 21, ending Gukesh's reign after one defence."
-      }
-    ],
-    "kalla_display": "Bergensjakk + Chess News Network + Chess.com + ChessBase + Dansk Skak Union + Europe Echecs + Schack.se + TWIC",
-    "datum": "2026-12-10T22:08:53.169025",
-    "hittad": "2026-12-11T22:10:22.092442"
-  },
-  {
-    "id": "ebb455860e6a",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12",
-        "title": "2026 Fide World Chess Championship Game 12",
-        "date": "2026-12-10T22:08:53.169084",
-        "tag": "Chess.com"
       },
       {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-11",
-        "title": "2026 Fide World Chess Championship Game 11",
-        "date": "2026-12-10T22:08:53.169142",
-        "tag": "Chess.com"
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/world-championship-2026-13",
+        "title": "Javokhir Sindarov conquista el título mundial en Ginebra",
+        "date": "Fri, 11 Dec 2026 06:20:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "Javokhir Sindarov se convirtió en el decimonoveno campeón mundial de ajedrez tras firmar tablas en 69 jugadas ante Gukesh Dommaraju en la decimotercera partida del duelo disputado en Ginebra. El gran maestro uzbeko de 21 años se quedó con el título con una partida de antelación, al imponerse por un marcador de 7½–5½. Gukesh luchó hasta el último momento, y ambos jugadores dieron muestras del enorme respeto mutuo que se profesan en una memorable rueda de prensa posterior al encuentro. | Foto: Nils Rohde / ChessBase"
       }
     ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169084",
-    "hittad": "2026-12-11T22:10:22.092457",
+    "kalla_display": "Bergensjakk + Chess News Network + ChessBase + ChessBase España + Dansk Skak Union + Europe Echecs + Schack.se + TWIC",
+    "datum": "Sat, 12 Dec 2026 20:00:00 GMT",
+    "hittad": "2026-12-12T20:55:02.443143",
     "liknar": {
       "titel": "RUBRIK: Sindarov vann parti 12 på sin 21-årsdag – nära VM-titeln",
       "url": "https://gambit.se/?p=4238",
@@ -114,196 +93,38 @@
     }
   },
   {
-    "id": "bfaa89ef9be3",
+    "id": "e87bf249ac49",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/freestyle-friday-championship-quarterfinals",
-        "title": "Freestyle Friday Championship Quarterfinals",
-        "date": "2026-12-10T22:08:53.168970",
-        "tag": "Chess.com"
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/chessbase-in-geneva-interviews-with-gukesh-leko-madaminov-and-turlov-4",
+        "title": "ChessBase in Geneva - Interviews with Gukesh, Leko, Madaminov and Turlov (4)",
+        "date": "Sat, 12 Dec 2026 16:08:05 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay for an interview, his friend and second Madaminov stepped in and gave some great insights. Another day later, on the day of the end-ceremony, Arne Kaehler had an interview with FIDE president Timur Turlov | Photo: Nils Rohde"
       }
     ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.168970",
-    "hittad": "2026-12-11T22:10:22.092462"
+    "kalla_display": "ChessBase",
+    "datum": "Sat, 12 Dec 2026 16:08:05 GMT",
+    "hittad": "2026-12-12T20:55:02.443157"
   },
   {
-    "id": "d6343dfe52e0",
+    "id": "d6eb0a949589",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/tabatabaei-nakamura-3-0-thursday-12-10-2026",
-        "title": "Tabatabaei Nakamura 3 0 Thursday 12 10 2026",
-        "date": "2026-12-10T22:08:53.168998",
-        "tag": "Chess.com"
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
+        "title": "Roman Vidonyak – Interview with a world champion's coach",
+        "date": "Sat, 12 Dec 2026 14:35:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Javokhir Sindarov is the 19th world champion in chess history, and he owes much of his success to renowned coach Roman Vidonyak. The two have enjoyed a close working relationship built on trust for quite some time, and the effectiveness of their partnership was apparent long before the Uzbek won the world title. In this interview, Vidonyak offers interesting insights into their collaboration, the course of the World Championship match and what went on behind the scenes in Geneva. | Photo: FIDE / Y.E. Nisenbaum (Vidonyak, Bibisara Assaubayeva and Sindarov)"
       }
     ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.168998",
-    "hittad": "2026-12-11T22:10:22.092466"
-  },
-  {
-    "id": "92e0ef2604ac",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/sindarov-world-championship-team-shevchenko-video",
-        "title": "Sindarov World Championship Team Shevchenko Video",
-        "date": "2026-12-10T22:08:53.169011",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169011",
-    "hittad": "2026-12-11T22:10:22.092469"
-  },
-  {
-    "id": "09c998f6867a",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/hikaru-nakamura-chesscom-blitz-rating-record",
-        "title": "Hikaru Nakamura Chesscom Blitz Rating Record",
-        "date": "2026-12-10T22:08:53.169036",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169036",
-    "hittad": "2026-12-11T22:10:22.092473"
-  },
-  {
-    "id": "f23d319ed55f",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-so-praggnanandhaa",
-        "title": "2026 Speed Chess Championship R16 So Praggnanandhaa",
-        "date": "2026-12-10T22:08:53.169049",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169049",
-    "hittad": "2026-12-11T22:10:22.092476"
-  },
-  {
-    "id": "97f45516603d",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/announcing-goofygen-bot",
-        "title": "Announcing Goofygen Bot",
-        "date": "2026-12-10T22:08:53.169059",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169059",
-    "hittad": "2026-12-11T22:10:22.092484"
-  },
-  {
-    "id": "d3035d20bb1e",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/frederik-svane-wins-president-cup-top-chess-siblings",
-        "title": "Frederik Svane Wins President Cup Top Chess Siblings",
-        "date": "2026-12-10T22:08:53.169073",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169073",
-    "hittad": "2026-12-11T22:10:22.092488"
-  },
-  {
-    "id": "0324eacd1bdc",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/pranesh-wins-titled-tuesday-december-8-2026",
-        "title": "Pranesh Wins Titled Tuesday December 8 2026",
-        "date": "2026-12-10T22:08:53.169094",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169094",
-    "hittad": "2026-12-11T22:10:22.092492"
-  },
-  {
-    "id": "4f5be92325e0",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/judit-polgar-to-tell-her-story-in-new-memoir-queens-move",
-        "title": "Judit Polgar To Tell Her Story In New Memoir Queens Move",
-        "date": "2026-12-10T22:08:53.169105",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169105",
-    "hittad": "2026-12-11T22:10:22.092495"
-  },
-  {
-    "id": "7bafce1ce1cf",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/announcing-chesscom-fog-of-war-championship-2026",
-        "title": "Announcing Chesscom Fog Of War Championship 2026",
-        "date": "2026-12-10T22:08:53.169114",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169114",
-    "hittad": "2026-12-11T22:10:22.092498"
-  },
-  {
-    "id": "77bf26160b1b",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/maghsoodloo-kosteniuk-qualify-for-2027-fide-freestyle-world-championship",
-        "title": "Maghsoodloo Kosteniuk Qualify For 2027 Fide Freestyle World Championship",
-        "date": "2026-12-10T22:08:53.169129",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169129",
-    "hittad": "2026-12-11T22:10:22.092502"
-  },
-  {
-    "id": "0a6462687bad",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/vachier-lagrave-carlsen-nihal-win-2026-london-chess-classic-super-rapid",
-        "title": "Vachier Lagrave Carlsen Nihal Win 2026 London Chess Classic Super Rapid",
-        "date": "2026-12-10T22:08:53.169157",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-10T22:08:53.169157",
-    "hittad": "2026-12-11T22:10:22.092505"
+    "kalla_display": "ChessBase",
+    "datum": "Sat, 12 Dec 2026 14:35:00 GMT",
+    "hittad": "2026-12-12T20:55:02.443163"
   },
   {
     "id": "361c15b1bdd8",
@@ -320,7 +141,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Fri, 11 Dec 2026 16:45:00 GMT",
-    "hittad": "2026-12-11T22:10:22.092508"
+    "hittad": "2026-12-12T20:55:02.443169"
   },
   {
     "id": "936d38bcd60b",
@@ -337,7 +158,12 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Fri, 11 Dec 2026 10:30:00 GMT",
-    "hittad": "2026-12-11T22:10:22.092511"
+    "hittad": "2026-12-12T20:55:02.443173",
+    "liknar": {
+      "titel": "RUBRIK: Sindarov vann parti 12 på sin 21-årsdag – nära VM-titeln",
+      "url": "https://gambit.se/?p=4238",
+      "datum": "2026-12-10"
+    }
   },
   {
     "id": "208add7a8daa",
@@ -354,7 +180,12 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Thu, 10 Dec 2026 12:01:52 GMT",
-    "hittad": "2026-12-11T22:10:22.092515"
+    "hittad": "2026-12-12T20:55:02.443178",
+    "liknar": {
+      "titel": "RUBRIK: Sindarov vann parti 12 på sin 21-årsdag – nära VM-titeln",
+      "url": "https://gambit.se/?p=4238",
+      "datum": "2026-12-10"
+    }
   },
   {
     "id": "020bbdedf361",
@@ -371,7 +202,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Thu, 10 Dec 2026 09:00:00 GMT",
-    "hittad": "2026-12-11T22:10:22.092518"
+    "hittad": "2026-12-12T20:55:02.443183"
   },
   {
     "id": "d4362ab56298",
@@ -388,7 +219,24 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Thu, 10 Dec 2026 01:00:00 GMT",
-    "hittad": "2026-12-11T22:10:22.092521"
+    "hittad": "2026-12-12T20:55:02.443190"
+  },
+  {
+    "id": "a53d388c8ea6",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/malmo-open-fyra-med-full-pott-efter-snabbschacket/?utm_source=rss&utm_medium=rss&utm_campaign=malmo-open-fyra-med-full-pott-efter-snabbschacket",
+        "title": "Malmö Open: Fyra med full pott efter snabbschacket",
+        "date": "Sat, 12 Dec 2026 10:35:27 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Fyra spelare vann samtliga sina fyra snabbschackpartier under Malmö Opens första dag: FM Hugo Wernberg (Wasa SK), IM Jung Min Seo (SK Rockaden Sthlm), GM Tiger Hillarp (Växjö SK) och [&#8230;] Inlägget Malmö Open: Fyra med full pott efter snabbschacket dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Sat, 12 Dec 2026 10:35:27 +0000",
+    "hittad": "2026-12-12T20:55:02.443196"
   },
   {
     "id": "16c1e9d87aee",
@@ -405,7 +253,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 11 Dec 2026 14:25:48 +0000",
-    "hittad": "2026-12-11T22:10:22.092524"
+    "hittad": "2026-12-12T20:55:02.443201"
   },
   {
     "id": "2b9e4ad79ed0",
@@ -422,7 +270,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 11 Dec 2026 13:35:04 +0000",
-    "hittad": "2026-12-11T22:10:22.092528"
+    "hittad": "2026-12-12T20:55:02.443205"
   },
   {
     "id": "7d0e5be8d7ab",
@@ -439,7 +287,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 11 Dec 2026 11:50:52 +0000",
-    "hittad": "2026-12-11T22:10:22.092531"
+    "hittad": "2026-12-12T20:55:02.443210"
   },
   {
     "id": "320dcef31338",
@@ -456,23 +304,23 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Thu, 10 Dec 2026 14:01:44 +0000",
-    "hittad": "2026-12-11T22:10:22.092534"
+    "hittad": "2026-12-12T20:55:02.443214"
   },
   {
-    "id": "e9e4a80e0c73",
+    "id": "79d5476c32da",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/gukesh-and-sindarov-press-conference-after-game-13",
-        "title": "SpotlightTop storyRasika Ratnaparkhi·9 hours agoGukesh and Sindarov press conference after Game 13",
-        "date": "2026-12-10T22:09:15.048424",
+        "url": "https://www.chessbase.in/news/how-the-chess-world-reacted-to-sindarov-becoming-world-champion",
+        "title": "SpotlightTop storyRasika Ratnaparkhi·9 hours agoHow the chess world reacted to Sindarov becoming World Champion",
+        "date": "2026-12-11T20:54:03.702914",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-10T22:09:15.048424",
-    "hittad": "2026-12-11T22:10:22.092538"
+    "datum": "2026-12-11T20:54:03.702914",
+    "hittad": "2026-12-12T20:55:02.443219"
   },
   {
     "id": "465f0f412ec1",
@@ -482,13 +330,29 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-12-10T22:09:15.048670",
+        "date": "2026-12-11T20:54:03.703142",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-10T22:09:15.048670",
-    "hittad": "2026-12-11T22:10:22.092541"
+    "datum": "2026-12-11T20:54:03.703142",
+    "hittad": "2026-12-12T20:55:02.443224"
+  },
+  {
+    "id": "8d2d97fafc99",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/sindarov-a-gukesh-j-espere-que-tu-reviendras-et-que-tu-nous-ecraseras-tous-a-nouveau-10185.html",
+        "title": "Sindarov à Gukesh : « J’espère que tu reviendras et que tu nous écraseras tous à nouveau »",
+        "date": "2026-12-11T20:54:13.897785",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-11T20:54:13.897785",
+    "hittad": "2026-12-12T20:55:02.443228"
   },
   {
     "id": "a6891f56c1df",
@@ -497,14 +361,31 @@
       {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/qui-est-javokhir-sindarov-nouveau-champion-du-monde-d-echecs-10184.html",
-        "title": "Lire l'articleQui est Javokhir Sindarov, nouveau champion du monde d’échecs ?4",
-        "date": "2026-12-10T22:09:27.197680",
+        "title": "Lire l'articleQui est Javokhir Sindarov, nouveau champion du monde d’échecs ?6",
+        "date": "2026-12-11T20:54:13.897837",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-12-10T22:09:27.197680",
-    "hittad": "2026-12-11T22:10:22.092544"
+    "datum": "2026-12-11T20:54:13.897837",
+    "hittad": "2026-12-12T20:55:02.443232"
+  },
+  {
+    "id": "6aac1cce042b",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/12/december-runde-i-skakligaen/?utm_source=rss&utm_medium=rss&utm_campaign=december-runde-i-skakligaen",
+        "title": "December-runde i Skakligaen",
+        "date": "Sat, 12 Dec 2026 13:00:00 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "Søndag d. 13. december spilles 4. runde af Divisionsturneringen, dvs. Skakligaen og de fire 1. divisioner. Alle matcher starter kl. 12. Kampen mellem Fredericia og Skanderborg vises live. Programmet i Skakligaen:Brønshøj &#8211; Køge, Frederiksundsvej 118 A Brønshøj &#8211; 2700Fredericia &#8211; Skanderborg, Vendersgade 4 Fredericia &#8211; 7000 I.P.Schmidts GårdNordkalotten &#8211; Hillerød, Græsted Stationsvej 8 B Græsted [&#8230;]"
+      }
+    ],
+    "kalla_display": "Dansk Skak Union",
+    "datum": "Sat, 12 Dec 2026 13:00:00 +0000",
+    "hittad": "2026-12-12T20:55:02.443236"
   },
   {
     "id": "c7d0a065e817",
@@ -521,7 +402,7 @@
     ],
     "kalla_display": "Dansk Skak Union",
     "datum": "Fri, 11 Dec 2026 09:10:56 +0000",
-    "hittad": "2026-12-11T22:10:22.092548"
+    "hittad": "2026-12-12T20:55:02.443256"
   },
   {
     "id": "b2c66b2da403",
@@ -538,7 +419,7 @@
     ],
     "kalla_display": "Dansk Skak Union",
     "datum": "Thu, 10 Dec 2026 07:00:00 +0000",
-    "hittad": "2026-12-11T22:10:22.092551"
+    "hittad": "2026-12-12T20:55:02.443260"
   },
   {
     "id": "790cfc11bb51",
@@ -555,7 +436,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Thu, 10 Dec 2026 05:50:40 +0000",
-    "hittad": "2026-12-11T22:10:22.092556"
+    "hittad": "2026-12-12T20:55:02.443264"
   },
   {
     "id": "07748914b57c",
@@ -572,7 +453,7 @@
     ],
     "kalla_display": "English Chess Federation",
     "datum": "Fri, 11 Dec 2026 09:05:37 +0000",
-    "hittad": "2026-12-11T22:10:22.092559"
+    "hittad": "2026-12-12T20:55:02.443268"
   },
   {
     "id": "0f299509d6ea",
@@ -589,7 +470,41 @@
     ],
     "kalla_display": "English Chess Federation",
     "datum": "Thu, 10 Dec 2026 16:08:16 +0000",
-    "hittad": "2026-12-11T22:10:22.092563"
+    "hittad": "2026-12-12T20:55:02.443272"
+  },
+  {
+    "id": "6088de75a841",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/sindarov-reveals-banned-shevchenko",
+        "title": "Sindarov Reveals Banned Shevchenko",
+        "date": "Sat, 12 Dec 2026 18:22:30 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Sindarov calls Kirill Shevchenko, banned by FIDE after a 2024 phone incident, his main second since 2025."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Sat, 12 Dec 2026 18:22:30 GMT",
+    "hittad": "2026-12-12T20:55:02.443276"
+  },
+  {
+    "id": "a841c138647d",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/he-becomes-youngest-argentinian-chess-champion",
+        "title": "Oro Becomes Youngest Argentinian Chess Champion",
+        "date": "Sat, 12 Dec 2026 13:56:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "13-year-old GM Faustino Oro wins 101st Argentinian Championship"
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Sat, 12 Dec 2026 13:56:00 GMT",
+    "hittad": "2026-12-12T20:55:02.443280"
   },
   {
     "id": "803333dfdb15",
@@ -606,7 +521,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Fri, 11 Dec 2026 15:05:44 GMT",
-    "hittad": "2026-12-11T22:10:22.092566"
+    "hittad": "2026-12-12T20:55:02.443285"
   },
   {
     "id": "79c4c59aa4a9",
@@ -623,7 +538,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Thu, 10 Dec 2026 12:28:37 GMT",
-    "hittad": "2026-12-11T22:10:22.092570"
+    "hittad": "2026-12-12T20:55:02.443288"
   },
   {
     "id": "ccb569f017a7",
@@ -640,7 +555,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Thu, 10 Dec 2026 12:25:00 GMT",
-    "hittad": "2026-12-11T22:10:22.092574"
+    "hittad": "2026-12-12T20:55:02.443292"
   },
   {
     "id": "14dd3acf880b",
@@ -657,7 +572,7 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Wed, 09 Dec 2026 04:00:00 GMT",
-    "hittad": "2026-12-11T22:10:22.092577"
+    "hittad": "2026-12-12T20:55:02.443296"
   },
   {
     "id": "ce15e7dc1751",
@@ -674,6 +589,6 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Mon, 07 Dec 2026 22:35:00 GMT",
-    "hittad": "2026-12-11T22:10:22.092580"
+    "hittad": "2026-12-12T20:55:02.443300"
   }
 ]
