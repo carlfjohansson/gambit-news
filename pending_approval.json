@@ -1,149 +1,517 @@
 [
   {
-    "source": "Chess.com",
-    "original_url": "https://www.chess.com/news/view/december-2026-fide-rating-list",
-    "original_title": "December 2026 Fide Rating List",
-    "swedish_title": "Caruana tillbaka som tvåa – Carlsen tappar 19 poäng",
-    "swedish_content": "Fabiano Caruana är åter världstvåa på decemberlistan från FIDE, medan Magnus Carlsens ledning i toppen krympt till endast 12 poäng – hans minsta marginal sedan januari 2019. Förändringarna följer efter den dramatiska Total Chess World Championship Tour Pilot.\n\nCaruana var under turneringen kortvarigt tillbaka i 2800-klubben innan han avslutade på 2792, en ökning med nio poäng. Det räckte för att matcha Hikaru Nakamuras rating, men Caruana går om på antal spelade partier.\n\nCarlsen tappade istället 19 poäng och föll till 2804, vilket gör honom till den enda spelaren över 2800. Tappet kom efter att Carlsen på ett kontroversiellt sätt gav upp tre snabba klassiska partier i Budapest.\n\nSamtidigt återvände Anish Giri till topp 10, och Hans Niemann är tillbaka i 2700-klubben en månad efter att ha fallit ur den.",
-    "date": "2026-12-02T05:18:03.227296",
-    "tag": "Chess.com",
-    "processed_at": "2026-12-11T01:03:50.913746",
-    "bild_filnamn": "bildbanken-A0TDJJlcBu.jpg",
-    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
+    "source": "Chess News Network",
+    "original_url": "https://chessnewsnetwork.com/article/fide-world-chess-solving-grand-prix-final-concludes-in-fujairah",
+    "original_title": "FIDE World Chess Solving Grand Prix Final Concludes in Fujairah",
+    "swedish_title": "Pavlov vinner Fujairah Grand Prix med perfekt poäng",
+    "swedish_content": "Danila Pavlov vann WFCC Fujairah Grand Prix 2025-26 med maxpoäng 90 av 90 på 274 minuter, efter att ha löst samtliga 18 problem utan att tappa en enda poäng. Finalen spelades 27–30 november 2026 i Fujairah, med Ural Khasanov tvåa på 84 poäng och Piotr Murdzia trea på 78 poäng. Segern gav Pavlov förstapriset på 3 800 euro och bekräftade honom som världens högst rankade problemlösare. Arton lösare från 13 länder, plus tre under FIDE-flagg, deltog i finalen som bestod av tvådragare, tredragare, studier, hjälpmatter, flerdragare och självmatter – Pavlov hade perfekt resultat i både studier och självmatter. Den totala prispotten för lösarna uppgick till 27 000 euro, med minst 750 euro till varje finalist.",
+    "date": "Thu, 10 Dec 2026 12:25:00 GMT",
+    "tag": "Chess News Network",
+    "processed_at": "2026-12-13T02:33:23.135826",
     "bild_alternativ": [
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Caruana_fabiano_20081120_olympiade_dresden.jpg/960px-Caruana_fabiano_20081120_olympiade_dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Frank Hoppe (Wikimedia Commons, CC BY-SA 3.0)"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/%D0%A0%D0%BE%D0%B4%D1%80%D1%812.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: Вьючнов (Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/FIDE_World_FR_Chess_Championship_2019_-_Carlsen_v_Caruana.jpg/960px-FIDE_World_FR_Chess_Championship_2019_-_Carlsen_v_Caruana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Lennart Ootes (Wikimedia Commons, CC BY-SA 4.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Murdzia_Piotr_20090424.jpg/960px-Murdzia_Piotr_20090424.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Lovuschka (Wikimedia Commons, CC BY-SA 3.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/FIDE_World_FR_Chess_Championship_2019_-_final_four.jpg/960px-FIDE_World_FR_Chess_Championship_2019_-_final_four.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Lennart Ootes (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Grenke_Chess_Classic_2018_a.JPG/960px-Grenke_Chess_Classic_2018_a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: GFHund (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/A0TDJJlcBu.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/A0TDKdXwin.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/A0TDJBQ46v.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/A0TDJ1aVKD.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Carlsen_Giri_draw_in_Tata_Steel_Chess_2020.jpg/960px-Carlsen_Giri_draw_in_Tata_Steel_Chess_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Marien Raat (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Table_from_World_Chess_Championship_2016.jpg/960px-Table_from_World_Chess_Championship_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Upjav (Wikimedia Commons, CC0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Top_chess_GM.png/960px-Top_chess_GM.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: El Comandante (Wikimedia Commons, CC BY 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Top_chess_GM_%28desaturated%29.png/960px-Top_chess_GM_%28desaturated%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: El Comandante (Wikimedia Commons, CC BY 4.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/PMurdzia10.jpg/960px-PMurdzia10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Stefan64 (Wikimedia Commons, CC BY-SA 3.0)"
       }
     ]
   },
   {
-    "source": "Chess.com",
-    "original_url": "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5",
-    "original_title": "2026 London Chess Classic Rounds 2 5",
-    "swedish_title": "Aronian och Yip leder London Chess Classic",
-    "swedish_content": "Levon Aronian leder Masters i XTX Markets London Chess Classic 2026 med 4/5 poäng efter segrar över de engelska stormästarna Shreyas Royal, Michael Adams och Gawain Jones. Regerande mästaren Nodirbek Abdusattorov och Ihor Samunenkov ligger en halv poäng efter – Aronian möter Abdusattorov i rond sex efter vilodagen. Samunenkov repade sig efter en förlust i första ronden och vann sedan mot Royal, Adams och landsmannen Vasyl Ivanchuk i följd.\n\nI Challengers leder Carissa Yip med 4/5 poäng och en prestationsrating på 2734, på jakt efter sin tredje och sista GM-norm. Regerande Europamästaren Roman Dehtiarov följer en halv poäng bakom, medan toppseedade Rasmus Svane – den enda andra obesegrade spelaren – och Mateusz Bartel ligger ytterligare en halv poäng därbakom.\n\nRond sex spelas tisdagen den 1 december med start klockan 17:00 CET.",
-    "date": "2026-12-02T05:18:03.227339",
-    "tag": "Chess.com",
-    "processed_at": "2026-12-11T01:04:07.324032",
-    "bild_filnamn": "bildbanken-AS8Bvm2rU0.jpg",
+    "source": "Schack.se",
+    "original_url": "https://schack.se/nyhet/schack-i-skolan/2026/12/ett-engagemang-som-gor-skillnad-karin-ar-arets-larare-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ett-engagemang-som-gor-skillnad-karin-ar-arets-larare-2026",
+    "original_title": "Ett engagemang som gör skillnad – Karin är Årets Lärare 2026",
+    "swedish_title": "Karin Hallin Ohlström är Årets Lärare 2026",
+    "swedish_content": "Sveriges Schackförbund har utsett Karin Hallin Ohlström på Börje skola i Uppsala till Årets Lärare 2026. Representanter från förbundet besökte skolan och överraskade henne med diplom, blommor och choklad. Utmärkelsen är ett erkännande för hennes engagemang för schack i skolan, där hon bland annat organiserat elevernas deltagande i Schackfyran genom anmälningar, administration, resor och kontakt med vårdnadshavare.",
+    "date": "Fri, 11 Dec 2026 13:35:04 +0000",
+    "tag": "Svenska Schackförbundet",
+    "processed_at": "2026-12-13T02:33:49.381025",
+    "bild_alternativ": []
+  },
+  {
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
+    "original_title": "Roman Vidonyak – Interview with a world champion's coach",
+    "swedish_title": "Sindarovs tränare: Visste redan efter Kandidatturneringen",
+    "swedish_content": "Javokhir Sindarovs tränare Roman Vidonyak berättar i en intervju om VM-matchen i Genève att han redan vid Kandidatturneringen anade att Sindarov kunde bli världsmästare. Det var dock inte förrän efter draget h4 i den avgörande partin som han kände sig säker på att det faktiskt skulle ske.\n\nDe fyra första partierna i VM-matchen slutade alla remi, vilket gav ställningen 2-2. Vidonyak säger att han var nöjd med det förloppet eftersom kvaliteten på Sindarovs drag var mycket hög, och att en jämn ställning efter fyra partier är bra för en ung spelare som för första gången kämpar om titeln.\n\nSindarov tog därefter ledningen genom att vinna två partier i rad, parti fem och sex. Enligt Vidonyak blev den stora utmaningen efteråt att hålla Sindarovs koncentration intakt – tankar om att kunna vinna matchen i förtid, till och med till sin födelsedag, låg ständigt i bakhuvudet. Detta ledde till att Sindarov i ett senare parti spelade på vinst trots att en remi hade varit ett utmärkt resultat i matchläget, och han förlorade partiet.",
+    "date": "Sat, 12 Dec 2026 14:35:00 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-13T02:34:04.855644",
+    "bild_filnamn": "fide-55703995962.jpg",
+    "bild_kredit": "Foto: FIDE / \"FIDE_chess\"",
+    "bild_alternativ": [
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javokhir_Sindarov_chess_player.jpg/960px-Javokhir_Sindarov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Husniddin Ato (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55703995962_bac827626f_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      },
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55705109038_fdf9ed4bb3_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      },
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55705106498_f50002d925_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      },
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55705396100_682ae04f23_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      }
+    ]
+  },
+  {
+    "source": "ChessBase India",
+    "original_url": "https://www.chessbase.in/news/how-the-chess-world-reacted-to-sindarov-becoming-world-champion",
+    "original_title": "SpotlightTop storyRasika Ratnaparkhi·9 hours agoHow the chess world reacted to Sindarov becoming World Champion",
+    "swedish_title": "Sindarov ny världsmästare i schack",
+    "swedish_content": "Javokhir Sindarov spelade remi i parti 13 mot Gukesh Dommaraju och säkrade därmed titeln i Salesforce FIDE World Chess Championship 2026. Slutresultatet blev 7.5–5.5. Sindarov, 21 år, är den näst yngste odiskutabla världsmästaren i historien och den förste från Uzbekistan som tar titeln. Han låg aldrig under i de tretton partierna och avgjorde matchen med en rond till godo. För två år sedan låg Sindarov på 46:e plats i världsrankingen – i dag är han världsfyra.",
+    "date": "2026-12-11T20:54:03.702914",
+    "tag": "ChessBase India",
+    "processed_at": "2026-12-13T02:34:14.725937",
+    "bild_filnamn": "bildbanken-Af8EnQ5YbY.jpg",
     "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
     "bild_alternativ": [
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Grenke_Chess_Classic_2015_Baden-Baden.JPG/960px-Grenke_Chess_Classic_2015_Baden-Baden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: GFHund (Wikimedia Commons, CC BY 3.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Levon_Aronian_2013%282%29.jpg/960px-Levon_Aronian_2013%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: This photo was taken by  Przemysław Jahr  Autorem zdjęcia jest  Przemysław Jahr   Wykorzystując zdjęcie proszę podać jako autora:  Przemysław Jahr / Wikimedia Commons (Wikimedia Commons, CC BY-SA 3.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/London_Chess_Classic_2016_Day2-13_%2831191033580%29.jpg/960px-London_Chess_Classic_2016_Day2-13_%2831191033580%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Wolfgang Jekel (Wikimedia Commons, CC BY 2.0)"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Stamp_of_Armenia_-_2013_-_Colnect_809234_-_Armenia_wins_chess_olympiad_2012.jpeg/960px-Stamp_of_Armenia_-_2013_-_Colnect_809234_-_Armenia_wins_chess_olympiad_2012.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Post of Armenia (Wikimedia Commons, Public domain)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javokhir_Sindarov_chess_player.jpg/960px-Javokhir_Sindarov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Husniddin Ato (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EnQ5YbY.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EosVlC6.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EwJp4qG.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8ExenfeD.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/ShreyasRoyal23.jpg/960px-ShreyasRoyal23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/D_Gukesh_at_2025_Tata_Steel_CT.jpg/960px-D_Gukesh_at_2025_Tata_Steel_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gukesh_in_2025.jpg/960px-Gukesh_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gukesh_in_2025_%28cropped%29.jpg/960px-Gukesh_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/TataSteelChess2023-22.jpg/960px-TataSteelChess2023-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Vysotsky (Wikimedia Commons, CC BY-SA 4.0)"
+      }
+    ]
+  },
+  {
+    "source": "Chess News Network",
+    "original_url": "https://chessnewsnetwork.com/article/sindarov-reveals-banned-shevchenko",
+    "original_title": "Sindarov Reveals Banned Shevchenko",
+    "swedish_title": "Sindarov tackar bannlyst Shevchenko som sekundant",
+    "swedish_content": "Den nye världsmästaren Javokhir Sindarov har i en intervju med Chess.com, återgiven av RookReview den 11 december, lyft fram Kirill Shevchenko som en av de viktigaste personerna i sitt team. Shevchenko är den tidigare stormästare som FIDE 2025 stängde av sedan en mobiltelefon hittades gömd på en toalett under lag-VM i Spanien.\n\nEnligt rapporten har Shevchenko varit Sindarovs huvudsekundant sedan 2025 och arbetat med honom under både World Cup och Kandidatturneringen. Sindarov säger att Shevchenko hjälpt honom mycket och att denne slutat spela själv på grund av problem i sitt privatliv. Shevchenko ska själv ha sagt att han fördjupat sin schackkunskap under tiden borta från tävlingsspel, främst genom arbetet med Sindarov. Sindarov vann i år både World Cup och Kandidatturneringen, och tog nyligen VM-titeln mot Gukesh med 7,5–5,5.\n\nBakgrunden är en incident vid lag-VM i Melilla i oktober 2024, då en telefon med en handskriven lapp hittades gömd på en toalett den 13 oktober. FIDE:s etikkommitté fastslog den 29 augusti 2025 att Shevchenko var skyldig enligt artikel 11.7(e) i disciplinreglerna och utdömde en treårig världsomfattande avstängning, varav ett år villkorligt, samt drog in hans stormästartitel. Avstängningen gällde från den 19 oktober 2024 till den 18 oktober 2026, medan den villkorliga delen löper till den 18 oktober 2027. Shevchenko erkände att han gömt telefonen men nekade till att ha använt den för att fuska med en schackmotor, och FIDE:s nämnd kunde inte fastställa att faktiskt fusk ägt rum – bara ett försök.",
+    "date": "Sat, 12 Dec 2026 18:22:30 GMT",
+    "tag": "Chess News Network",
+    "processed_at": "2026-12-13T02:34:34.801485",
+    "bild_filnamn": "fide-55703995962.jpg",
+    "bild_kredit": "Foto: FIDE / \"FIDE_chess\"",
+    "bild_alternativ": [
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javokhir_Sindarov_chess_player.jpg/960px-Javokhir_Sindarov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Husniddin Ato (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2019-Kirill-Shevchenko.JPG/960px-2019-Kirill-Shevchenko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: This photo was taken by  Krzysztof Szeląg  Autorem zdjęcia jest  Krzysztof Szeląg   Wykorzystując zdjęcie proszę podać jako autora:  Krzysztof Szeląg / Wikimedia Commons (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/2022-Kirill-Shevchenko.JPG/960px-2022-Kirill-Shevchenko.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: This photo was taken by  Krzysztof Szeląg  Autorem zdjęcia jest  Krzysztof Szeląg   Wykorzystując zdjęcie proszę podać jako autora:  Krzysztof Szeląg / Wikimedia Commons (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/KirillShevchenko24.jpg/960px-KirillShevchenko24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "kredit": "Foto: Stefan64 (Wikimedia Commons, CC BY-SA 3.0)"
       },
       {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55703995962_bac827626f_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      },
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55705109038_fdf9ed4bb3_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      },
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55705106498_f50002d925_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      },
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55705396100_682ae04f23_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      }
+    ]
+  },
+  {
+    "source": "ChessBase India",
+    "original_url": "https://www.chessbase.in/news/javokhir-sindarov-becomes-19th-world-chess-champion",
+    "original_title": "SpotlightTop storyDevansh Singh·1 hour agoBreaking News: Javokhir Sindarov Becomes 19th World Chess Champion",
+    "swedish_title": "Sindarov ny världsmästare efter dramatisk remi i Genève",
+    "swedish_content": "Javokhir Sindarov från Uzbekistan är klar som den 19:e världsmästaren i schack sedan han höll remi mot regerande mästaren Gukesh Dommaraju i det 13:e matchpartiet i Genève på torsdagen. Den 21-årige uzbeken, som behövde bara en halv poäng för att säkra titeln, försvarade sig med stor precision och avgjorde matchen med siffrorna 7,5–5,5, med ett parti till godo i den planerade 14-partiersmatchen.\n\nDet avgörande partiet bjöd på rejäl dramatik. Gukesh mötte Sindarovs lugna Alapin-variant (1.e4 c5 2.c3) i siciliansk öppning och tog snabbt initiativet med löparparet och en stark fribonde på d-linjen. Vid ett tillfälle tänkte indiern i omkring 40 minuter på ett enda drag, och efter 20 drag hade svart en liten men tydlig fördel att arbeta med. Höjdpunkten kom i drag 45, då Sindarov hittade det enda draget Qd7 – en insats som fick den ungerske stormästaren Peter Leko att utbrista ”this is inhuman” i FIDE:s sändning. Gukesh promoverade senare sin d-bonde till en andra dam, men Sindarov hade räknat ut en sekvens som eliminerade damen till priset av en springare. Efter 56 drag stod Gukesh med löpare mot tre bönder i slutspelet, och enligt flera bedömare fanns här den avgörande vinstchansen genom 56...Lf8, som han missade. Partiet slutade remi efter 69 utdragna och svårtydda drag, och Sindarov medgav efteråt att han var helt slutkörd: ”Jag är så trött efter det här partiet. Det tog enormt mycket energi.” Han tillade att han inte hamnade i en ställning han ville spela, utan bara försökte vara besvärlig och inte förlora för snabbt.\n\nMatchen som helhet bjöd på stora svängningar. Efter fyra inledande remier bröt Sindarov dödläget i parti fem, då ett damavbyte från Gukesh ledde till ett förlorat tornslutspel som uzbeken vann efter 47 drag. Dagen efter följde han upp med ännu en vinst, denna gång via ett tornoffer som kallats en ren pärla – och historiskt har varje spelare som vunnit parti sex i VM-matcher sedan 2008 också blivit världsmästare. Gukesh svarade med en vinst i parti elva för att komma tillbaka till 2–1, men pressade för hårt i det tolfte partiet och föll återigen, vilket gav Sindarov ett 3–1-ledning i segrar inför den avslutande fasen. Sindarov firade för övrigt sin 21-årsdag bara två dagar innan titeln avgjordes – och det var just på födelsedagen han vann det avgörande tolfte partiet.\n\nVid presskonferensen efter matchen rådde stor ömsesidig respekt mellan spelarna. Sindarov tackade sin motståndare varmt: ”Jag vill först tacka dig för den här fantastiska matchen. Gukesh, du ska veta att du är en mycket stark spelare... Jag hoppas att du vilar upp dig, kommer tillbaka och krossar oss alla igen.” Han berättade också att han lärt sig enormt mycket av att se hur Gukesh reste sig efter sina förluster i partierna fem och sex. Gukesh själv var ärlig i sin analys: han ansåg att han överlag spelat bra schack, men att några dumma misstag – särskilt de två förlusterna med vita pjäser i partierna sex och tolv – kostade honom matchen. Trots besvikelsen var han stolt över sin insats och sa att han, om han ändå skulle förlora, ville göra det stridande till sista draget.\n\nSindarov tar därmed över stafettpinnen i en lång rad av världsmästare som sträcker sig tillbaka till Wilhelm Steinitz 1886, och inkluderar namn som José Raúl Capablanca, Bobby Fischer, Garry Kasparov och Magnus Carlsen.",
+    "date": "2026-12-09T21:02:37.536475",
+    "tag": "ChessBase India",
+    "processed_at": "2026-12-13T02:36:09.092312",
+    "alla_kallor": [
+      {
+        "source": "ChessBase India",
+        "url": "https://www.chessbase.in/news/javokhir-sindarov-becomes-19th-world-chess-champion"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-13-10180.html"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/qui-est-javokhir-sindarov-nouveau-champion-du-monde-d-echecs-10184.html"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/javokhir-sindarov-is-the-21th-world-champion"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-13"
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/sindarov-ny-varldsmastare/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-ny-varldsmastare"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/sindarov-a-gukesh-j-espere-que-tu-reviendras-et-que-tu-nous-ecraseras-tous-a-nouveau-10185.html"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-13-10180.html"
+      },
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/twic-news-feed/sindarov-is-the-new-world-chess-champion-but-only-after-surviving-a-real-fight-in-game-13"
+      },
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/11/javokhir-sindarov-ny-verdensmester/?utm_source=rss&utm_medium=rss&utm_campaign=javokhir-sindarov-ny-verdensmester"
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/11/salesforce-fide-world-championship-2026-13-runde-sindarov-verdensmester/"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/javokhir-sindarov-is-the-21th-world-champion"
+      }
+    ],
+    "alla_urler": [
+      "https://www.chessbase.in/news/javokhir-sindarov-becomes-19th-world-chess-champion",
+      "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-13-10180.html",
+      "https://www.europe-echecs.com/art/qui-est-javokhir-sindarov-nouveau-champion-du-monde-d-echecs-10184.html",
+      "https://chessnewsnetwork.com/article/javokhir-sindarov-is-the-21th-world-champion",
+      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
+      "https://en.chessbase.com/post/world-championship-2026-13",
+      "https://schack.se/nyhet/ettantopp/2026/12/sindarov-ny-varldsmastare/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-ny-varldsmastare",
+      "https://www.europe-echecs.com/art/sindarov-a-gukesh-j-espere-que-tu-reviendras-et-que-tu-nous-ecraseras-tous-a-nouveau-10185.html",
+      "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-13-10180.html",
+      "https://theweekinchess.com/twic-news-feed/sindarov-is-the-new-world-chess-champion-but-only-after-surviving-a-real-fight-in-game-13",
+      "https://nyheder.skak.dk/2026/12/11/javokhir-sindarov-ny-verdensmester/?utm_source=rss&utm_medium=rss&utm_campaign=javokhir-sindarov-ny-verdensmester",
+      "https://bergensjakk.no/2026/12/11/salesforce-fide-world-championship-2026-13-runde-sindarov-verdensmester/",
+      "https://chessnewsnetwork.com/article/javokhir-sindarov-is-the-21th-world-champion"
+    ],
+    "bild_filnamn": "bildbanken-Af8EnQ5YbY.jpg",
+    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
+    "bild_alternativ": [
+      {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/ShreyasRoyal23a.jpg/960px-ShreyasRoyal23a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Stefan64 (Wikimedia Commons, CC BY-SA 3.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javokhir_Sindarov_chess_player.jpg/960px-Javokhir_Sindarov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Husniddin Ato (Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
         "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AS8Bvm2rU0.jpg",
+        "url": "https://bildbanken.schack.se/Home/Af8EnQ5YbY.jpg",
         "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       },
       {
         "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AS2ElwjMt1.jpg",
+        "url": "https://bildbanken.schack.se/Home/Af8EosVlC6.jpg",
         "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       },
       {
         "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AS5Er8fTpF.jpg",
+        "url": "https://bildbanken.schack.se/Home/Af8EwJp4qG.jpg",
         "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       },
       {
         "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AS2EoDaIBB.jpg",
+        "url": "https://bildbanken.schack.se/Home/Af8ExenfeD.jpg",
         "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/London_Chess_Classic_2010_10.JPG/960px-London_Chess_Classic_2010_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Paweł Grochowalski (Wikimedia Commons, CC BY-SA 3.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/D_Gukesh_at_2025_Tata_Steel_CT.jpg/960px-D_Gukesh_at_2025_Tata_Steel_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/London_Chess_Classic_2010_Adams_01.JPG/960px-London_Chess_Classic_2010_Adams_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Paweł Grochowalski (Wikimedia Commons, CC BY-SA 3.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gukesh_in_2025.jpg/960px-Gukesh_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gukesh_in_2025_%28cropped%29.jpg/960px-Gukesh_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/TataSteelChess2023-22.jpg/960px-TataSteelChess2023-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Vysotsky (Wikimedia Commons, CC BY-SA 4.0)"
+      }
+    ]
+  },
+  {
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/chessbase-in-geneva-the-moment-sindarov-became-world-champion-3",
+    "original_title": "ChessBase in Geneva - The Moment Sindarov Became World Champion (3)",
+    "swedish_title": "RUBRIK: Sindarov ny världsmästare efter dramatisk 13:e parti i Genève",
+    "swedish_content": "21-årige Javokhir Sindarov från Uzbekistan är den 19:e odiskutabla världsmästaren i schack. Uzbekern säkrade titeln på torsdagen när han höll remi mot regerande mästaren Gukesh Dommaraju i det trettonde matchpartiet i Genève, vilket gav honom en oåterkallelig ledning i matchen. Slutresultatet blev 7½–5½ med ett parti till godo, och det är första gången sedan Magnus Carlsens 7½–3½-seger över Ian Nepomniachtchi i Dubai 2021 som en VM-match avgörs innan samtliga partier spelats.\n\nDet trettonde partiet blev allt annat än en formalitet. Sindarov hade vitt och behövde bara remi, och mötte Gukeshs sicilianska med den lugna Alapin-varianten, 2.c3 – ett val som redan efter några drag ut ur bokteorin fick uzbeken att i efterhand erkänna att han ”hatade” sin ställning och enbart spelade för att inte förlora snabbt. Gukesh fick löparparet och en aktiv springare, byggde upp tryck och skapade en garderad fribonde på d-linjen som höll spänningen vid liv långt in i slutspelet. Vid drag 45 hittade Sindarov det enda hållbara draget Dd7, vilket fick den ungerske stormästaren Peter Leko att utbrista att det var ”omänskligt” i FIDE:s sändning. Gukesh drev senare igenom sin bonde till en andra dam, men Sindarov hade räknat ut en sekvens som avlägsnade den till priset av en springare. Det avgörande ögonblicket kom i drag 56, då Gukesh missade det vinnande 56...Lf8 och i stället spelade 56...Dе4+. Efter det var Sindarov säker, och efter 69 drag och totalt 56 ratingpoängs styrkeskillnad i ställningen var matchen över. ”Jag är så trött efter det här partiet. Det tog enormt mycket energi”, sa en synbart medtagen men innerst inne lycklig Sindarov efteråt.\n\nVägen dit bjöd på flera vändningar. De fyra första partierna slutade remi, innan Gukesh knäcktes i det femte partiet efter en damavbyte som ledde till ett förlorat tornslutspel. Sindarov följde upp med ännu en seger i parti sex, denna gång med ett tornoffer som kallats en ren brillians – och enligt statistiken har alla som vunnit parti sex sedan 2008 också blivit världsmästare. Gukesh stoppade blödningen i partierna sju till tio, och på sin 21-årsdag svarade han med en vinst i parti elva som reducerade Sindarovs ledning. Men i parti tolv tog Gukesh för stora risker i en jämn ställning, och just på sin egen födelsedag – dagen efter Gukeshs – slog Sindarov tillbaka med en 33-dragsseger som i praktiken avgjorde matchen till 3–1 i partipoäng.\n\nDen nye mästarens resa till toppen har varit anmärkningsvärt snabb. Född i Tasjkent den 8 december 2005 tog Sindarov sin tredje stormästarnorm redan som tolvåring, vid First Saturday-turneringen i Budapest 2018. Hans farfar Kamil, en amatörspelare, följde honom under de tidiga åren och var med redan vid hans första utlandsturnering i Indien när Sindarov bara var sju år gammal. ”Det är tack vare honom jag blev mästare”, har Sindarov sagt om sin farfar. Sedan dess har karriären gått i rasande takt: VM-cupen vann han vid 19 års ålder, och i år dominerade han Kandidatturneringen utan en enda förlust innan han alltså kröntes till världsmästare.\n\nEfter matchens slut rådde stor respekt mellan de två spelarna. Gukesh gratulerade sin motståndare direkt vid presskonferensen och kallade honom en ”mycket förtjänt världsmästare” som visat stor sportsmannaanda genom hela matchen.",
+    "date": "Fri, 11 Dec 2026 10:30:00 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-13T02:37:42.467941",
+    "alla_kallor": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/chessbase-in-geneva-the-moment-sindarov-became-world-champion-3"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/qui-est-javokhir-sindarov-nouveau-champion-du-monde-d-echecs-10184.html"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/gukesh-interview-post-wch-2026"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-championship-2026-13"
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/internationellt/2026/12/sindarov-ny-varldsmastare/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-ny-varldsmastare"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-13-10180.html"
+      },
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/twic-news-feed/sindarov-is-the-new-world-chess-champion-but-only-after-surviving-a-real-fight-in-game-13"
+      },
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/11/javokhir-sindarov-ny-verdensmester/?utm_source=rss&utm_medium=rss&utm_campaign=javokhir-sindarov-ny-verdensmester"
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/11/salesforce-fide-world-championship-2026-13-runde-sindarov-verdensmester/"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/javokhir-sindarov-is-the-21th-world-champion"
+      },
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/world-championship-2026-13"
+      }
+    ],
+    "alla_urler": [
+      "https://en.chessbase.com/post/chessbase-in-geneva-the-moment-sindarov-became-world-champion-3",
+      "https://www.europe-echecs.com/art/qui-est-javokhir-sindarov-nouveau-champion-du-monde-d-echecs-10184.html",
+      "https://en.chessbase.com/post/gukesh-interview-post-wch-2026",
+      "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
+      "https://en.chessbase.com/post/world-championship-2026-13",
+      "https://schack.se/nyhet/internationellt/2026/12/sindarov-ny-varldsmastare/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-ny-varldsmastare",
+      "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-13-10180.html",
+      "https://theweekinchess.com/twic-news-feed/sindarov-is-the-new-world-chess-champion-but-only-after-surviving-a-real-fight-in-game-13",
+      "https://nyheder.skak.dk/2026/12/11/javokhir-sindarov-ny-verdensmester/?utm_source=rss&utm_medium=rss&utm_campaign=javokhir-sindarov-ny-verdensmester",
+      "https://bergensjakk.no/2026/12/11/salesforce-fide-world-championship-2026-13-runde-sindarov-verdensmester/",
+      "https://chessnewsnetwork.com/article/javokhir-sindarov-is-the-21th-world-champion",
+      "https://es.chessbase.com/post/world-championship-2026-13"
+    ],
+    "bild_filnamn": "bildbanken-Af8EnQ5YbY.jpg",
+    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
+    "bild_alternativ": [
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javokhir_Sindarov_chess_player.jpg/960px-Javokhir_Sindarov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Husniddin Ato (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EnQ5YbY.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EosVlC6.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EwJp4qG.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8ExenfeD.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/D_Gukesh_at_2025_Tata_Steel_CT.jpg/960px-D_Gukesh_at_2025_Tata_Steel_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gukesh_in_2025.jpg/960px-Gukesh_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gukesh_in_2025_%28cropped%29.jpg/960px-Gukesh_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/TataSteelChess2023-22.jpg/960px-TataSteelChess2023-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Vysotsky (Wikimedia Commons, CC BY-SA 4.0)"
       }
     ]
   }
