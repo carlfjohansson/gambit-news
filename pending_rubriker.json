@@ -1,326 +1,109 @@
 [
   {
-    "id": "03bb68734052",
+    "id": "5e7233e95ac2",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/gukesh-interview-post-wch-2026",
-        "title": "Gukesh, the day after: \"I don't have any regrets\"",
-        "date": "Sat, 12 Dec 2026 20:00:00 GMT",
+        "url": "https://en.chessbase.com/post/chessbase-in-geneva-part-4",
+        "title": "ChessBase in Geneva - A new world champion during L'Escalade (4)",
+        "date": "Sun, 13 Dec 2026 20:15:00 GMT",
         "tag": "ChessBase",
-        "_rss_content": "On 10 December, Javokhir Sindarov held game 13 to reach 7½ points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5½. The next afternoon Gukesh came back to the Fondation Martin Bodmer in Geneva and sat down with our Creative Head Abhyudaya Ram (pictured, right) for 17 minutes. He had slept only a few hours. He spoke about the night after the match, about Sindarov and his family, about the two difficult years since Singapore, about Virat Kohli and Paddy Upton, and for the first time he named the people who worked with him for this match. | Photo: Michal Walusza / FIDE"
-      },
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
-        "title": "Daniel King analyses the final game of the 2026 World Championship in Geneva",
-        "date": "Fri, 11 Dec 2026 00:10:52 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin. Daniel King shows the key moments of Game 13 in his video analysis."
-      },
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-championship-2026-13",
-        "title": "Javokhir Sindarov becomes the 19th undisputed world chess champion!",
-        "date": "Fri, 11 Dec 2026 00:05:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match in Geneva. The 21-year-old Uzbek grandmaster secured the title with a game to spare, winning the match by a 7½–5½ score. Gukesh fought until the very end, while both players showed tremendous respect for each other at a memorable post-match press conference. | Photo: Nils Rohde / ChessBase"
-      },
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/internationellt/2026/12/sindarov-ny-varldsmastare/?utm_source=rss&utm_medium=rss&utm_campaign=sindarov-ny-varldsmastare",
-        "title": "Sindarov ny världsmästare!",
-        "date": "Fri, 11 Dec 2026 07:29:13 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "21-årige Javokhir Sindarov från Uzbekistan är den 19:e världsmästaren i schack. Detta efter att ha klarat remi från en besvärlig ställning i det 13:e matchpartiet i VM-matchen i Geneve på [&#8230;] Inlägget Sindarov ny världsmästare! dök först upp på Sveriges Schackförbund ."
-      },
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-2026-partie-13-10180.html",
-        "title": "Lire l'articleChampionnat du monde 2026Sindarov sauve la nulle de haute lutte et devient champion du monde15",
-        "date": "2026-12-11T20:54:13.897819",
-        "tag": "Europe Echecs"
-      },
-      {
-        "source": "TWIC",
-        "url": "https://theweekinchess.com/twic-news-feed/sindarov-is-the-new-world-chess-champion-but-only-after-surviving-a-real-fight-in-game-13",
-        "title": "Sindarov is the new World Chess Champion but only after surviving a real fight in game 13 - 13",
-        "date": "Thu Dec 10 23:32:00 2026",
-        "tag": "TWIC",
-        "_rss_content": "Javokhir Sindarov survived a major scare in what turned out to be the final game of his World Championship match against Gukesh. Sindarov chose the quiet 2.c3 against Gukesh's Sicilian and only a few moves out of opening theory already hated his position, saying later that he was fighting for a draw. At one stage it seemed like the worst was over but Gukesh created problems right into the endgame and only after 56...Qe4+ (56...Bf8!) did Sindarov become safe. Sindarov looked subdued at the end of the game, although surely elated inside."
-      },
-      {
-        "source": "Dansk Skak Union",
-        "url": "https://nyheder.skak.dk/2026/12/11/javokhir-sindarov-ny-verdensmester/?utm_source=rss&utm_medium=rss&utm_campaign=javokhir-sindarov-ny-verdensmester",
-        "title": "Javokhir Sindarov ny Verdensmester",
-        "date": "Fri, 11 Dec 2026 16:25:30 +0000",
-        "tag": "Dansk Skak Union",
-        "_rss_content": "21-årige Javokhir Sindarov fra Uzbekistan blev torsdag d. 10. december, dagen efter sin fødselsdag, ny officiel verdensmester efter en hårdt tilkæmpet remis i 13. parti mod D Gukesh. Sindarov valgte at spille Alapin i Siciliansk, der er kendt for nogle meget forcerede varianter, men det lykkedes for Gukesh at få skabt en ubalanceret stilling, hvor [&#8230;]"
-      },
-      {
-        "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/11/salesforce-fide-world-championship-2026-13-runde-sindarov-verdensmester/",
-        "title": "Salesforce FIDE World Championship 2026 – 13. runde – Sindarov verdensmester",
-        "date": "Fri, 11 Dec 2026 06:07:13 +0000",
-        "tag": "Bergensjakk",
-        "_rss_content": "GM Javokhir Sindarov (UZB 2782) er den nye verdensmesteren etter at trettende parti av VM-matchen Salesforce FIDE World Championship mot GM Gukesh Dommaraju (IND 2710) endte remis. Dermed er matchen avgjort med stillingen 7&#189;-5&#189;, og det fjortende partiet blir ikke spilt. Etter 1.e4 c5 spilte Sindarov 2.c3, og vi fikk den solide Alapin-varianten av Siciliansk. Les mer"
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/javokhir-sindarov-is-the-21th-world-champion",
-        "title": "Javokhir Sindarov Is The 21th World Champion",
-        "date": "Thu, 10 Dec 2026 20:52:00 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Sindarov holds Game 13, wins 7.5-5.5 with a game to spare and becomes world champion at 21, ending Gukesh's reign after one defence."
-      },
-      {
-        "source": "ChessBase España",
-        "url": "https://es.chessbase.com/post/world-championship-2026-13",
-        "title": "Javokhir Sindarov conquista el título mundial en Ginebra",
-        "date": "Fri, 11 Dec 2026 06:20:00 GMT",
-        "tag": "ChessBase España",
-        "_rss_content": "Javokhir Sindarov se convirtió en el decimonoveno campeón mundial de ajedrez tras firmar tablas en 69 jugadas ante Gukesh Dommaraju en la decimotercera partida del duelo disputado en Ginebra. El gran maestro uzbeko de 21 años se quedó con el título con una partida de antelación, al imponerse por un marcador de 7½–5½. Gukesh luchó hasta el último momento, y ambos jugadores dieron muestras del enorme respeto mutuo que se profesan en una memorable rueda de prensa posterior al encuentro. | Foto: Nils Rohde / ChessBase"
+        "_rss_content": "On our last day in Geneva the whole city was celebrating L'Escalade, the anniversary of Geneva's famous defence against the surprise attack by the Duke of Savoy in 1602. We headed in for the big evening: a live string ensemble, a light show, the crowning of the new champion, the Uzbek national anthem with family, friends and fans singing along (a really touching moment), and Sindarov's speech as the newly crowned world chess champion! | Photo: Nils Rohde"
       }
     ],
-    "kalla_display": "Bergensjakk + Chess News Network + ChessBase + ChessBase España + Dansk Skak Union + Europe Echecs + Schack.se + TWIC",
-    "datum": "Sat, 12 Dec 2026 20:00:00 GMT",
-    "hittad": "2026-12-12T20:55:02.443143",
+    "kalla_display": "ChessBase",
+    "datum": "Sun, 13 Dec 2026 20:15:00 GMT",
+    "hittad": "2026-12-13T20:07:14.243496",
     "liknar": {
-      "titel": "RUBRIK: Sindarov vann parti 12 på sin 21-årsdag – nära VM-titeln",
-      "url": "https://gambit.se/?p=4238",
-      "datum": "2026-12-10"
+      "titel": "Sindarov ny världsmästare efter dramatisk remi i Genève",
+      "url": "https://gambit.se/sindarov-ny-varldsmastare-efter-dramatisk-remi-i-geneve/",
+      "datum": "2026-12-13"
     }
   },
   {
-    "id": "e87bf249ac49",
+    "id": "486198da3303",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/chessbase-in-geneva-interviews-with-gukesh-leko-madaminov-and-turlov-4",
-        "title": "ChessBase in Geneva - Interviews with Gukesh, Leko, Madaminov and Turlov (4)",
-        "date": "Sat, 12 Dec 2026 16:08:05 GMT",
+        "url": "https://en.chessbase.com/post/a-new-chapter-in-chess-history",
+        "title": "A new chapter in chess history",
+        "date": "Sun, 13 Dec 2026 17:35:36 GMT",
         "tag": "ChessBase",
-        "_rss_content": "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay for an interview, his friend and second Madaminov stepped in and gave some great insights. Another day later, on the day of the end-ceremony, Arne Kaehler had an interview with FIDE president Timur Turlov | Photo: Nils Rohde"
+        "_rss_content": "It has never been easy to categorise chess as an activity. A game, a sport, an art form, a science… chess is a fascinating blend of all these elements! At the end of the match there was a big closing ceremony at CERN's Globe of Science and Innovation (CERN is the European Organization for Nuclear Research). You can watch the full ceremony in a Salesforce FIDE YouTube broadcast. | Photo: Nils Rohde / ChessBase"
       }
     ],
     "kalla_display": "ChessBase",
-    "datum": "Sat, 12 Dec 2026 16:08:05 GMT",
-    "hittad": "2026-12-12T20:55:02.443157"
+    "datum": "Sun, 13 Dec 2026 17:35:36 GMT",
+    "hittad": "2026-12-13T20:07:14.243511"
   },
   {
-    "id": "d6eb0a949589",
+    "id": "cde7db052cdb",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
-        "title": "Roman Vidonyak – Interview with a world champion's coach",
-        "date": "Sat, 12 Dec 2026 14:35:00 GMT",
+        "url": "https://en.chessbase.com/post/upcoming-tournaments-and-events-6",
+        "title": "Upcoming tournaments and events",
+        "date": "Sun, 13 Dec 2026 13:00:00 GMT",
         "tag": "ChessBase",
-        "_rss_content": "Javokhir Sindarov is the 19th world champion in chess history, and he owes much of his success to renowned coach Roman Vidonyak. The two have enjoyed a close working relationship built on trust for quite some time, and the effectiveness of their partnership was apparent long before the Uzbek won the world title. In this interview, Vidonyak offers interesting insights into their collaboration, the course of the World Championship match and what went on behind the scenes in Geneva. | Photo: FIDE / Y.E. Nisenbaum (Vidonyak, Bibisara Assaubayeva and Sindarov)"
+        "_rss_content": "Looking for an interesting over-the-board chess tournament to play, attend, or simply watch? There are plenty being staged all over the world, and we bring you ten remarkable chess events across five continents, taking place in December 2026 and January 2027. We do this in cooperation with MyChess.events, a comprehensive global platform that helps players discover upcoming events, check dates, venues, formats, prize funds and registration details."
       }
     ],
     "kalla_display": "ChessBase",
-    "datum": "Sat, 12 Dec 2026 14:35:00 GMT",
-    "hittad": "2026-12-12T20:55:02.443163"
+    "datum": "Sun, 13 Dec 2026 13:00:00 GMT",
+    "hittad": "2026-12-13T20:07:14.243517"
   },
   {
-    "id": "361c15b1bdd8",
+    "id": "4d086e8075cd",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/what-s-on-the-telly-1",
-        "title": "What's on the Telly? (1)",
-        "date": "Fri, 11 Dec 2026 16:45:00 GMT",
+        "url": "https://en.chessbase.com/post/review-robert-ris-hyper-accelerated-dragon-vol-1-2",
+        "title": "Review: Robert Ris – Hyper-Accelerated Dragon Vol. 1 & 2",
+        "date": "Sun, 13 Dec 2026 07:00:00 GMT",
         "tag": "ChessBase",
-        "_rss_content": "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This Little Thing with Me and Spassky,\" broadcast nine days before the epic match in Reykjavík began. Since 2025, chess content is regularly being uploaded each week to the free YouTube channel BBC Archive. Don't miss these historical shows."
+        "_rss_content": "The Dragon Variation enjoys legendary cult status. Some players devote their entire chess careers to studying it, exploring its possibilities and pitfalls. Those who wish to avoid the most dangerous lines of the Yugoslav Attack often turn to more positional alternatives within the same family of openings. One of these is the Hyper-Accelerated Dragon, which Robert Ris has presented in a repertoire course. Lukas Köpl, himself a long-time advocate of the white side of the opening, draws on his own experience in reviewing the video course."
       }
     ],
     "kalla_display": "ChessBase",
-    "datum": "Fri, 11 Dec 2026 16:45:00 GMT",
-    "hittad": "2026-12-12T20:55:02.443169"
+    "datum": "Sun, 13 Dec 2026 07:00:00 GMT",
+    "hittad": "2026-12-13T20:07:14.243521"
   },
   {
-    "id": "936d38bcd60b",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/chessbase-in-geneva-the-moment-sindarov-became-world-champion-3",
-        "title": "ChessBase in Geneva - The Moment Sindarov Became World Champion (3)",
-        "date": "Fri, 11 Dec 2026 10:30:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the board again. We take you inside the playing hall for an atmospheric look at what Gukesh and Sindarov go through every time they sit down to play. Congratulations to both players for a match full of fantastic games. | Photo: Nils Rohde"
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Fri, 11 Dec 2026 10:30:00 GMT",
-    "hittad": "2026-12-12T20:55:02.443173",
-    "liknar": {
-      "titel": "RUBRIK: Sindarov vann parti 12 på sin 21-årsdag – nära VM-titeln",
-      "url": "https://gambit.se/?p=4238",
-      "datum": "2026-12-10"
-    }
-  },
-  {
-    "id": "208add7a8daa",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/chessbase-in-genf-2-das-beste-geburtstagsgeschenk",
-        "title": "ChessBase in Geneva - The greatest birthday present! (2)",
-        "date": "Thu, 10 Dec 2026 12:01:52 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "On day two we take you behind the scenes. We start outside the players' hall, then go into the exclusive VIP area to see the trophy and the Svidler & Leko commentary studio. In the fan zone we talk with Alina Baiguzhina and Goofygenchess (Suthershun Asokan), and we catch Sindarov's win on his birthday live on camera. Yesterday was a rest day. Is today, the last day of the tournament?"
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Thu, 10 Dec 2026 12:01:52 GMT",
-    "hittad": "2026-12-12T20:55:02.443178",
-    "liknar": {
-      "titel": "RUBRIK: Sindarov vann parti 12 på sin 21-årsdag – nära VM-titeln",
-      "url": "https://gambit.se/?p=4238",
-      "datum": "2026-12-10"
-    }
-  },
-  {
-    "id": "020bbdedf361",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-senior-teams-2027-magdeburg",
-        "title": "Club teams welcome: World Senior Team Chess Championship 2027 in Magdeburg",
-        "date": "Thu, 10 Dec 2026 09:00:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "The 2027 World Senior Team Chess Championship will take place in Magdeburg, Germany, from 31 March to 11 April. Alongside national teams, clubs, cities and regions are welcome to enter, with no limit on the number of teams per federation. The nine-round competition will feature open and women’s sections in the 50+ and 65+ age categories, with a total prize fund of €15,000. The registration deadline is 31 January, and players of all rating levels are eligible."
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Thu, 10 Dec 2026 09:00:00 GMT",
-    "hittad": "2026-12-12T20:55:02.443183"
-  },
-  {
-    "id": "d4362ab56298",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/igor-novikov-1962-2026",
-        "title": "Igor Novikov (1962-2026)",
-        "date": "Thu, 10 Dec 2026 01:00:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Ukrainian-born grandmaster Igor Novikov passed away last Sunday while travelling in Thailand. Novikov was one of the most promising young talents in the Soviet Union. He later represented Ukraine, winning a silver medal at the 1996 Chess Olympiad. In recent years, he enjoyed considerable success with the US team at the World Senior Team Championships. | Photo: Saint Louis Chess Club"
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Thu, 10 Dec 2026 01:00:00 GMT",
-    "hittad": "2026-12-12T20:55:02.443190"
-  },
-  {
-    "id": "a53d388c8ea6",
+    "id": "7d2c2e8a9477",
     "status": "pending",
     "rubriker": [
       {
         "source": "Schack.se",
-        "url": "https://schack.se/nyhet/ettantopp/2026/12/malmo-open-fyra-med-full-pott-efter-snabbschacket/?utm_source=rss&utm_medium=rss&utm_campaign=malmo-open-fyra-med-full-pott-efter-snabbschacket",
-        "title": "Malmö Open: Fyra med full pott efter snabbschacket",
-        "date": "Sat, 12 Dec 2026 10:35:27 +0000",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/malmo-open-tredelad-ledning-infor-sista-dagen/?utm_source=rss&utm_medium=rss&utm_campaign=malmo-open-tredelad-ledning-infor-sista-dagen",
+        "title": "Malmö Open: Tredelad ledning inför sista dagen",
+        "date": "Sun, 13 Dec 2026 07:32:39 +0000",
         "tag": "Svenska Schackförbundet",
-        "_rss_content": "Fyra spelare vann samtliga sina fyra snabbschackpartier under Malmö Opens första dag: FM Hugo Wernberg (Wasa SK), IM Jung Min Seo (SK Rockaden Sthlm), GM Tiger Hillarp (Växjö SK) och [&#8230;] Inlägget Malmö Open: Fyra med full pott efter snabbschacket dök först upp på Sveriges Schackförbund ."
+        "_rss_content": "Tre spelare har 5,5 poäng av 6 i Malmö Open efter de första två dagarnas spel: IM Jung Min Seo (SK Rockaden Sthlm), GM Tiger Hillarp (Växjö SK) och IM [&#8230;] Inlägget Malmö Open: Tredelad ledning inför sista dagen dök först upp på Sveriges Schackförbund ."
       }
     ],
     "kalla_display": "Schack.se",
-    "datum": "Sat, 12 Dec 2026 10:35:27 +0000",
-    "hittad": "2026-12-12T20:55:02.443196"
+    "datum": "Sun, 13 Dec 2026 07:32:39 +0000",
+    "hittad": "2026-12-13T20:07:14.243526"
   },
   {
-    "id": "16c1e9d87aee",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/sverige/2026/12/malmo-open-firar-55-ar-full-fart-under-helgen/?utm_source=rss&utm_medium=rss&utm_campaign=malmo-open-firar-55-ar-full-fart-under-helgen",
-        "title": "Malmö Open firar 55 år – full fart under helgen",
-        "date": "Fri, 11 Dec 2026 14:25:48 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "Malmö Open börjar få några år på nacken. Vår Skåne-rapportör Bengt Kvisth berättar: Malmö Open som nu firar 55-årsjubileum hyser en intressant historia. Initiativtagare&#160; var schackprofilen Lars Grahn som inspirerats [&#8230;] Inlägget Malmö Open firar 55 år &#8211; full fart under helgen dök först upp på Sveriges Schackförbund ."
-      }
-    ],
-    "kalla_display": "Schack.se",
-    "datum": "Fri, 11 Dec 2026 14:25:48 +0000",
-    "hittad": "2026-12-12T20:55:02.443201"
-  },
-  {
-    "id": "2b9e4ad79ed0",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/schack-i-skolan/2026/12/ett-engagemang-som-gor-skillnad-karin-ar-arets-larare-2026/?utm_source=rss&utm_medium=rss&utm_campaign=ett-engagemang-som-gor-skillnad-karin-ar-arets-larare-2026",
-        "title": "Ett engagemang som gör skillnad – Karin är Årets Lärare 2026",
-        "date": "Fri, 11 Dec 2026 13:35:04 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "Karin Hallin Ohlström på Börje skola i Uppsala utses till Årets Lärare 2026 av Sveriges Schackförbund. Med stort engagemang, genuin omtanke och en vilja att ge eleverna fina upplevelser har hon gjort schacket till en uppskattad del av skolvardagen. För Karin handlar schack om mer än spelet – det handlar om gemenskap, glädje och möjligheten för alla elever att vara med. Inlägget Ett engagemang som gör skillnad – Karin är Årets Lärare 2026 dök först upp på Sveriges Schackförbund ."
-      }
-    ],
-    "kalla_display": "Schack.se",
-    "datum": "Fri, 11 Dec 2026 13:35:04 +0000",
-    "hittad": "2026-12-12T20:55:02.443205"
-  },
-  {
-    "id": "7d0e5be8d7ab",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/sverige/2026/12/folj-malmo-open-i-helgen-2/?utm_source=rss&utm_medium=rss&utm_campaign=folj-malmo-open-i-helgen-2",
-        "title": "Följ Malmö Open i helgen",
-        "date": "Fri, 11 Dec 2026 11:50:52 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "Under luciahelgen spelas säsongens tredje deltävling i Svenskt Grand Prix. På programmet står Malmö Open som totalt samlat över 240 anmälda. I länkarna ovan kan du följa tur eringens toppartier [&#8230;] Inlägget Följ Malmö Open i helgen dök först upp på Sveriges Schackförbund ."
-      }
-    ],
-    "kalla_display": "Schack.se",
-    "datum": "Fri, 11 Dec 2026 11:50:52 +0000",
-    "hittad": "2026-12-12T20:55:02.443210"
-  },
-  {
-    "id": "320dcef31338",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/sverige/grand-prix/2026/12/211-anmalda-till-sista-gp-helgen-i-malmo/?utm_source=rss&utm_medium=rss&utm_campaign=211-anmalda-till-sista-gp-helgen-i-malmo",
-        "title": "211 anmälda till sista GP-helgen i Malmö",
-        "date": "Thu, 10 Dec 2026 14:01:44 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "137 spelare är anmälda i Malmö Open 2026, som spelas den 11-13 december. Och 74 i MSF Open, en turnering för spelare med under 1750 i elo-rating (eller lask-rating om [&#8230;] Inlägget 211 anmälda till sista GP-helgen i Malmö dök först upp på Sveriges Schackförbund ."
-      }
-    ],
-    "kalla_display": "Schack.se",
-    "datum": "Thu, 10 Dec 2026 14:01:44 +0000",
-    "hittad": "2026-12-12T20:55:02.443214"
-  },
-  {
-    "id": "79d5476c32da",
+    "id": "95e9a2b4d6fd",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/how-the-chess-world-reacted-to-sindarov-becoming-world-champion",
-        "title": "SpotlightTop storyRasika Ratnaparkhi·9 hours agoHow the chess world reacted to Sindarov becoming World Champion",
-        "date": "2026-12-11T20:54:03.702914",
+        "url": "https://www.chessbase.in/news/how-the-chess-world-reacted-to-gukeshs-loss",
+        "title": "SpotlightTop storyJyotsna Bhushan·2 hours agoHow The Chess World Reacted to Gukesh's Loss",
+        "date": "2026-12-12T20:06:10.490143",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-11T20:54:03.702914",
-    "hittad": "2026-12-12T20:55:02.443219"
+    "datum": "2026-12-12T20:06:10.490143",
+    "hittad": "2026-12-13T20:07:14.243537"
   },
   {
     "id": "465f0f412ec1",
@@ -330,265 +113,114 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-12-11T20:54:03.703142",
+        "date": "2026-12-12T20:06:10.490464",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-11T20:54:03.703142",
-    "hittad": "2026-12-12T20:55:02.443224"
+    "datum": "2026-12-12T20:06:10.490464",
+    "hittad": "2026-12-13T20:07:14.243546"
   },
   {
-    "id": "8d2d97fafc99",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/sindarov-a-gukesh-j-espere-que-tu-reviendras-et-que-tu-nous-ecraseras-tous-a-nouveau-10185.html",
-        "title": "Sindarov à Gukesh : « J’espère que tu reviendras et que tu nous écraseras tous à nouveau »",
-        "date": "2026-12-11T20:54:13.897785",
-        "tag": "Europe Echecs"
-      }
-    ],
-    "kalla_display": "Europe Echecs",
-    "datum": "2026-12-11T20:54:13.897785",
-    "hittad": "2026-12-12T20:55:02.443228"
-  },
-  {
-    "id": "a6891f56c1df",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/qui-est-javokhir-sindarov-nouveau-champion-du-monde-d-echecs-10184.html",
-        "title": "Lire l'articleQui est Javokhir Sindarov, nouveau champion du monde d’échecs ?6",
-        "date": "2026-12-11T20:54:13.897837",
-        "tag": "Europe Echecs"
-      }
-    ],
-    "kalla_display": "Europe Echecs",
-    "datum": "2026-12-11T20:54:13.897837",
-    "hittad": "2026-12-12T20:55:02.443232"
-  },
-  {
-    "id": "6aac1cce042b",
+    "id": "4e41d8d2347b",
     "status": "pending",
     "rubriker": [
       {
         "source": "Dansk Skak Union",
-        "url": "https://nyheder.skak.dk/2026/12/12/december-runde-i-skakligaen/?utm_source=rss&utm_medium=rss&utm_campaign=december-runde-i-skakligaen",
-        "title": "December-runde i Skakligaen",
-        "date": "Sat, 12 Dec 2026 13:00:00 +0000",
+        "url": "https://nyheder.skak.dk/2026/12/13/uge-50/?utm_source=rss&utm_medium=rss&utm_campaign=uge-50",
+        "title": "Kort nyt uge 50",
+        "date": "Sun, 13 Dec 2026 11:28:24 +0000",
         "tag": "Dansk Skak Union",
-        "_rss_content": "Søndag d. 13. december spilles 4. runde af Divisionsturneringen, dvs. Skakligaen og de fire 1. divisioner. Alle matcher starter kl. 12. Kampen mellem Fredericia og Skanderborg vises live. Programmet i Skakligaen:Brønshøj &#8211; Køge, Frederiksundsvej 118 A Brønshøj &#8211; 2700Fredericia &#8211; Skanderborg, Vendersgade 4 Fredericia &#8211; 7000 I.P.Schmidts GårdNordkalotten &#8211; Hillerød, Græsted Stationsvej 8 B Græsted [&#8230;]"
+        "_rss_content": "Skakkalender 2027 – julegaven til alle som elsker skak. International mester Silas Esben Lund har igen i år udvalgt 365 skakopgaver fra det virkelige skakliv og samlet dem i en dag-til-dag kalender for år 2027. Niveauet stiger støt gennem ugen, så du kan se frem til en forholdsvis nem opgave igen om mandagen. Kalenderen koster [&#8230;]"
       }
     ],
     "kalla_display": "Dansk Skak Union",
-    "datum": "Sat, 12 Dec 2026 13:00:00 +0000",
-    "hittad": "2026-12-12T20:55:02.443236"
+    "datum": "Sun, 13 Dec 2026 11:28:24 +0000",
+    "hittad": "2026-12-13T20:07:14.243557"
   },
   {
-    "id": "c7d0a065e817",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Dansk Skak Union",
-        "url": "https://nyheder.skak.dk/2026/12/11/malmoe-open-2026/?utm_source=rss&utm_medium=rss&utm_campaign=malmoe-open-2026",
-        "title": "Malmø Open 2026",
-        "date": "Fri, 11 Dec 2026 09:10:56 +0000",
-        "tag": "Dansk Skak Union",
-        "_rss_content": "I dag, fredag d. 11. december, går startskuddet til Malmö Open 2026 og der er igen dansk islæt i feltet. I år er der 13 danske spillere der er tilmeldt den skånske weekendturnering, der samler over 150 deltagere i Stadions Sporthall fra d. 11. til d. 13. december. Malmö Open har i mange år været [&#8230;]"
-      }
-    ],
-    "kalla_display": "Dansk Skak Union",
-    "datum": "Fri, 11 Dec 2026 09:10:56 +0000",
-    "hittad": "2026-12-12T20:55:02.443256"
-  },
-  {
-    "id": "b2c66b2da403",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Dansk Skak Union",
-        "url": "https://nyheder.skak.dk/2026/12/10/em-i-lyn-hurtig-og-fischer-random-slut/?utm_source=rss&utm_medium=rss&utm_campaign=em-i-lyn-hurtig-og-fischer-random-slut",
-        "title": "EM i lyn, hurtig- og Fischer-random slut",
-        "date": "Thu, 10 Dec 2026 07:00:00 +0000",
-        "tag": "Dansk Skak Union",
-        "_rss_content": "Fra d. 5. til d. 8. december blev EM i lyn-, hurtig-, og Fischer-randomskak spillet i Portugal. Første turnering var hurtigskakken, der blev spillet over d. 5-6. december med hele 689(!) spillere til start. Her blev det endda til et dansk opgør, da Jonas Buhl Bjerre besejrede portugisisk-bosiddende Mogens N. Knudsen i første runde, hvor [&#8230;]"
-      }
-    ],
-    "kalla_display": "Dansk Skak Union",
-    "datum": "Thu, 10 Dec 2026 07:00:00 +0000",
-    "hittad": "2026-12-12T20:55:02.443260"
-  },
-  {
-    "id": "790cfc11bb51",
+    "id": "0ed50e18fa45",
     "status": "pending",
     "rubriker": [
       {
         "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/10/saker-fra-sjakk-no-september-til-desember-2026/",
-        "title": "Saker fra Sjakk.no – september til desember 2026",
-        "date": "Thu, 10 Dec 2026 05:50:40 +0000",
+        "url": "https://bergensjakk.no/2026/12/13/ntg-lyn-gp-desember-2026/",
+        "title": "NTG Lyn-GP desember 2026",
+        "date": "Sun, 13 Dec 2026 06:34:24 +0000",
         "tag": "Bergensjakk",
-        "_rss_content": "Her er et knippe saker fra de siste månedene hos Sjakk.no: 07.12.2026: Medlemsmøte om VM i lyn- og hurtigsjakk (12. desember) 05.12.2026: Gratulerer med frivillighetens dag! 30.11.2026: Sjakk for jenter på Furuset 25.11.2026: Sommerleir 2027 legges ut på anbud! (frist 31.12.2026) 23.11.2026: Bli med på bokprosjekt! (frist 02.01.2027) 23.11.2026: NM for barn og ungdom 2026 Les mer"
+        "_rss_content": "NTG Lyn-GP desember ble spilt hos NTG i Bærum lørdag 12. desember 2026. Arrangører var NTG Sjakklinja og Dragen Sjakklubb. Turneringen inngår i Norges Grand Prix 2026-27. Det var bra deltakelse, med hele 74 spillere. GM Simen Agdestein tapte mot GM Elham Amar i femte runde, men vant sine øvrige 10 partier og tok førsteplassen. Les mer"
       }
     ],
     "kalla_display": "Bergensjakk",
-    "datum": "Thu, 10 Dec 2026 05:50:40 +0000",
-    "hittad": "2026-12-12T20:55:02.443264"
+    "datum": "Sun, 13 Dec 2026 06:34:24 +0000",
+    "hittad": "2026-12-13T20:07:14.243562"
   },
   {
-    "id": "07748914b57c",
+    "id": "d539c3be5aea",
     "status": "pending",
     "rubriker": [
       {
-        "source": "English Chess Federation",
-        "url": "https://www.englishchess.org.uk/ecf-online-chess-change-of-url-for-the-online-site/",
-        "title": "ECF Online chess – change of URL for the online site",
-        "date": "Fri, 11 Dec 2026 09:05:37 +0000",
-        "tag": "English Chess Federation",
-        "_rss_content": "The ECF Online website has a new URL &#8211; https://englishchess.org.uk/Online/ &#8211; so please update your bookmarks to continue using the website. In both cases (Lichess and Chess.com) you will need..."
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/13/juleavslutning-pa-isb-desember-2026-hurtigsjakk/",
+        "title": "Juleavslutning på ISB desember 2026 – hurtigsjakk",
+        "date": "Sun, 13 Dec 2026 06:34:14 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Søråshøgda Sjakklubb i Bergen arrangerte Juleavslutning på ISB desember &#8211; hurtigsjakk lørdag 12. desember 2026. Det var 26 deltakere som spilte 6 runder hurtigsjakk. I A-gruppen endte Manu Michoel og Erland Foshaug begge på 5 poeng, men Michoel vant innbyrdes oppgjør og tok dermed førsteplassen foran Foshaug. Jonas Breivik Hundven på 3 poeng ble nummer Les mer"
       }
     ],
-    "kalla_display": "English Chess Federation",
-    "datum": "Fri, 11 Dec 2026 09:05:37 +0000",
-    "hittad": "2026-12-12T20:55:02.443268"
+    "kalla_display": "Bergensjakk",
+    "datum": "Sun, 13 Dec 2026 06:34:14 +0000",
+    "hittad": "2026-12-13T20:07:14.243566"
   },
   {
-    "id": "0f299509d6ea",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "English Chess Federation",
-        "url": "https://www.englishchess.org.uk/amendments-to-complaints-procedure-regulation-no-5/",
-        "title": "Amendments to Complaints Procedure (Regulation No.5)",
-        "date": "Thu, 10 Dec 2026 16:08:16 +0000",
-        "tag": "English Chess Federation",
-        "_rss_content": "The Board has been reviewing the operation and efficacy of its arrangements for hearing complaints for some time. As part of this review it has made a number of amendments..."
-      }
-    ],
-    "kalla_display": "English Chess Federation",
-    "datum": "Thu, 10 Dec 2026 16:08:16 +0000",
-    "hittad": "2026-12-12T20:55:02.443272"
-  },
-  {
-    "id": "6088de75a841",
+    "id": "dbf8b4953a59",
     "status": "pending",
     "rubriker": [
       {
         "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/sindarov-reveals-banned-shevchenko",
-        "title": "Sindarov Reveals Banned Shevchenko",
-        "date": "Sat, 12 Dec 2026 18:22:30 GMT",
+        "url": "https://chessnewsnetwork.com/article/the-english-opening-from-stauntons-sideline-to-fischers-reykjavik-shock",
+        "title": "The English Opening, From Staunton's Sideline to Fischer's Reykjavik Shock",
+        "date": "Sun, 13 Dec 2026 07:43:00 GMT",
         "tag": "Chess News Network",
-        "_rss_content": "Sindarov calls Kirill Shevchenko, banned by FIDE after a 2024 phone incident, his main second since 2025."
+        "_rss_content": "Fischer called 1.e4 \"best by test\", then shocked Spassky with 1.c4. The English from Staunton to Gukesh's Game 8 against Sindarov."
       }
     ],
     "kalla_display": "Chess News Network",
-    "datum": "Sat, 12 Dec 2026 18:22:30 GMT",
-    "hittad": "2026-12-12T20:55:02.443276"
+    "datum": "Sun, 13 Dec 2026 07:43:00 GMT",
+    "hittad": "2026-12-13T20:07:14.243570"
   },
   {
-    "id": "a841c138647d",
+    "id": "1a52533af100",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/he-becomes-youngest-argentinian-chess-champion",
-        "title": "Oro Becomes Youngest Argentinian Chess Champion",
-        "date": "Sat, 12 Dec 2026 13:56:00 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "13-year-old GM Faustino Oro wins 101st Argentinian Championship"
+        "source": "Kenya Chess Masala",
+        "url": "https://kenyachessmasala.com/2026/12/2026-ctc-open-chess-championship-fm-wanyama-is-the-winner.html",
+        "title": "2026 CTC Open Chess Championship – FM Wanyama is the winner",
+        "date": "Sun, 13 Dec 2026 13:04:01 +0000",
+        "tag": "Kenya Chess Masala",
+        "_rss_content": "2026 CTC Open Chess Championship &#8211; FM Wanyama is the winner The 2026 CTC Open Chess Championship at the USIS Campus along Thika Road saw FM Harold Wanyama of Uganda clinch the Open Section title with an impressive score of 7.5 points out of eight rounds. He took home KES 30,000, beating a strong field [...] The post 2026 CTC Open Chess Championship &#8211; FM Wanyama is the winner appeared first on Kenya Chess Masala ."
       }
     ],
-    "kalla_display": "Chess News Network",
-    "datum": "Sat, 12 Dec 2026 13:56:00 GMT",
-    "hittad": "2026-12-12T20:55:02.443280"
+    "kalla_display": "Kenya Chess Masala",
+    "datum": "Sun, 13 Dec 2026 13:04:01 +0000",
+    "hittad": "2026-12-13T20:07:14.243573"
   },
   {
-    "id": "803333dfdb15",
+    "id": "fb4551e2aec2",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/the-cuenca-storm-continues-but-chess-com-rallies-to-his-defense",
-        "title": "The Cuenca Storm Continues, But Chess.com Rallies To His Defense",
-        "date": "Fri, 11 Dec 2026 15:05:44 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Chess.com backs Pepe Cuenca and apologises to India again, and co-founder Daniel Rensch says its first statement \"blundered\"."
+        "source": "Kenya Chess Masala",
+        "url": "https://kenyachessmasala.com/2026/12/doha-diaries-a-kenyan-at-the-heart-of-the-2025-world-rapid-blitz-championship.html",
+        "title": "Doha Diaries: A Kenyan at the Heart of the 2025 World Rapid & Blitz Championship",
+        "date": "Sun, 13 Dec 2026 09:40:00 +0000",
+        "tag": "Kenya Chess Masala",
+        "_rss_content": "Doha Diaries: A Kenyan at the Heart of the 2025 World Rapid &#38; Blitz Championship By Satya Schroff Some tournaments you follow from afar; others you live. The 2025 World Rapid and Blitz Championships in Doha was firmly the latter for me — a whirlwind of elite chess, unforgettable encounters, and one of the proudest [...] The post Doha Diaries: A Kenyan at the Heart of the 2025 World Rapid &#038; Blitz Championship appeared first on Kenya Chess Masala ."
       }
     ],
-    "kalla_display": "Chess News Network",
-    "datum": "Fri, 11 Dec 2026 15:05:44 GMT",
-    "hittad": "2026-12-12T20:55:02.443285"
-  },
-  {
-    "id": "79c4c59aa4a9",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/two-games-two-points-can-gukesh-still-come-back-and-has-anyone-done-it-before",
-        "title": "Two Games, Two Points: Can Gukesh Still Come Back, and Has Anyone Done It Before?",
-        "date": "Thu, 10 Dec 2026 12:28:37 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Gukesh trails 5-7 with two games left and needs two wins just to force a playoff. We look at the odds and the comebacks of Kasparov, Kramnik and Lasker."
-      }
-    ],
-    "kalla_display": "Chess News Network",
-    "datum": "Thu, 10 Dec 2026 12:28:37 GMT",
-    "hittad": "2026-12-12T20:55:02.443288"
-  },
-  {
-    "id": "ccb569f017a7",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/fide-world-chess-solving-grand-prix-final-concludes-in-fujairah",
-        "title": "FIDE World Chess Solving Grand Prix Final Concludes in Fujairah",
-        "date": "Thu, 10 Dec 2026 12:25:00 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Danila Pavlov emerged victorious with a perfect score in the WFCC Fujairah Grand Prix 2025-26"
-      }
-    ],
-    "kalla_display": "Chess News Network",
-    "datum": "Thu, 10 Dec 2026 12:25:00 GMT",
-    "hittad": "2026-12-12T20:55:02.443292"
-  },
-  {
-    "id": "14dd3acf880b",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase España",
-        "url": "https://es.chessbase.com/post/mark-taimanov-talento-sovietico-uvencio-blanco",
-        "title": "Mark Taimanov, talento del ajedrez y la música soviética",
-        "date": "Wed, 09 Dec 2026 04:00:00 GMT",
-        "tag": "ChessBase España",
-        "_rss_content": "A diez años de su fallecimiento, recordamos la singular trayectoria de Mark Taimanov, figura destacada de la escuela soviética de ajedrez y pianista de renombre internacional. Campeón de la URSS, dos veces candidato al título mundial y notable teórico de aperturas, Taimanov protagonizó una carrera que trascendió su célebre derrota ante Bobby Fischer en 1971. Su biografía entrelaza el ajedrez, la música y las circunstancias políticas de la época soviética. | Foto: Joost Evers / Anefo (Archivo Nacional de los Países Bajos)"
-      }
-    ],
-    "kalla_display": "ChessBase España",
-    "datum": "Wed, 09 Dec 2026 04:00:00 GMT",
-    "hittad": "2026-12-12T20:55:02.443296"
-  },
-  {
-    "id": "ce15e7dc1751",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase España",
-        "url": "https://es.chessbase.com/post/suiza-rica-tradicion-torneos-ajedrez",
-        "title": "Suiza: una larga historia de grandes citas ajedrecísticas",
-        "date": "Mon, 07 Dec 2026 22:35:00 GMT",
-        "tag": "ChessBase España",
-        "_rss_content": "El match por el Campeonato Mundial de Ajedrez se está disputando en Suiza, un país con una rica tradición ajedrecística. Desde hace varias décadas, un festival de ajedrez atrae a aficionados y profesionales, y el país alpino también ha sido sede de un Campeonato Mundial de Ajedrez y de una Olimpiada de Ajedrez. Además, un Torneo de Candidatos celebrado en tierras suizas sigue siendo, hasta nuestros días, uno de los torneos más recordados de la historia. | Foto de portada: La Biblioteca Bodmeriana, sede del match por el Campeonato del Mundo 2026 / Y.E. Nisenbaum (FIDE)"
-      }
-    ],
-    "kalla_display": "ChessBase España",
-    "datum": "Mon, 07 Dec 2026 22:35:00 GMT",
-    "hittad": "2026-12-12T20:55:02.443300"
+    "kalla_display": "Kenya Chess Masala",
+    "datum": "Sun, 13 Dec 2026 09:40:00 +0000",
+    "hittad": "2026-12-13T20:07:14.243576"
   }
 ]
