@@ -1,23 +1,285 @@
 [
   {
     "source": "Chess.com",
-    "original_url": "https://www.chess.com/news/view/judit-polgar-to-tell-her-story-in-new-memoir-queens-move",
-    "original_title": "Judit Polgar To Tell Her Story In New Memoir Queens Move",
-    "swedish_title": "Judit Polgar skriver memoarer – utkommer 2027",
-    "swedish_content": "GM Judit Polgar släpper memoaren \"Queen's Move\" i USA den 4 maj 2027, enligt förlaget Penguin Press. Boken ger en personlig skildring av familjelivet, utmaningarna och ambitionerna bakom hennes karriär, som i februari även skildrades i Netflix-dokumentären \"Queen of Chess\".\n\nPolgar växte upp i kommunisttidens Ungern tillsammans med sina systrar GM Susan Polgar och IM Sofia Polgar, i en uppväxt där fadern Laszlo satsade medvetet på att göra döttrarna till schackprodigier. Boken belyser även stödet från modern Klara samt Judits erfarenheter som mamma och hennes arbete inom utbildning.\n\nPolgar blev 1991 historiens yngsta stormästare vid 15 år och fyra månader, och slog då GM Bobby Fischers rekord. Hon är den enda kvinnan som passerat 2700 i rating eller tagit sig in bland världens tio bästa spelare, med en högsta rating på 2735 och en högsta världsranking som åtta.\n\nBoken har redan fått förhandsomdömen från bland andra GM Viswanathan Anand, IM Levy Rozman (GothamChess) och musikern Yoko Ono, samt skådespelaren och schackentusiasten Arnold Schwarzenegger, som kallar Judit Polgar \"en av alla tiders största idrottare\".",
-    "date": "2026-12-10T22:08:53.169105",
+    "original_url": "https://www.chess.com/news/view/anna-cramling-launches-6-city-european-travel-series",
+    "original_title": "Anna Cramling Launches 6 City European Travel Series",
+    "swedish_title": "Anna Cramling startar vlogg-serie genom sex europeiska städer",
+    "swedish_content": "WFM Anna Cramling bjuder tittarna på en 14-dagars rundresa genom sex städer i en ny reseserie. Det första avsnittet, inspelat i Istanbul, Turkiet, publicerades måndagen den 14 december. Serien omfattar totalt 18 fullängdsavsnitt med specialgäster, utmaningar och lokala upplevelser.\n\nEfter Istanbul besöker Cramling Budapest, Belgrad, London, Madrid och Malaga. I varje stad måste hon klara sex utmaningar, annars väntar eskalerande bestraffningar som att förlora tillgång till GPS, mobiltelefon eller begränsas till kollektivtrafik. I Istanbul fick hon hjälp av den turkiska schackstreamern Sabri Can Onay Yontar, känd som Sabo, och tog en boxningslektion med schackboxningsmästaren Dogukan Cinar.\n\nUnder resan träffade Cramling även GM Judit Polgar och den 11-åriga IM Bodhana Sivanandan, brittisk mästarinna. Efter avslutad resa skrev Cramling på X att det var \"den mest otroliga äventyret\" och att hon kommer minnas resan för alltid.",
+    "date": "2026-12-15T16:09:01.252488",
     "tag": "Chess.com",
-    "processed_at": "2026-12-16T02:48:05.190223",
+    "processed_at": "2026-12-16T22:53:38.595857",
+    "bild_filnamn": "bildbanken-AySDsbmODh.jpg",
+    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
     "bild_alternativ": [
       {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Chess_Park%2C_Santa_Monica_Beach_%288357676702%29.jpg/960px-Chess_Park%2C_Santa_Monica_Beach_%288357676702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: InSapphoWeTrust  from Los Angeles, California, USA (Wikimedia Commons, CC BY-SA 2.0)"
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/AySDsbmODh.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/AyTDsKpkqq.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/An5DW7suo7.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/An5DLeJZdX.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/GCF_logo.png/960px-GCF_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Richárd Nagy (Wikimedia Commons, CC BY-SA 4.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Anna_Cramling%2C_Chess_player_in_Kungstr%C3%A4dg%C3%A5rden%2CStockholm_1.jpg/960px-Anna_Cramling%2C_Chess_player_in_Kungstr%C3%A4dg%C3%A5rden%2CStockholm_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: IngimarE (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Anna_Cramling%2C_Chess_player_in_Kungstr%C3%A4dg%C3%A5rden%2CStockholm_2.jpg/960px-Anna_Cramling%2C_Chess_player_in_Kungstr%C3%A4dg%C3%A5rden%2CStockholm_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: IngimarE (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Anna_Cramling%2C_Chess_player_in_Kungstr%C3%A4dg%C3%A5rden%2CStockholm_3.jpg/960px-Anna_Cramling%2C_Chess_player_in_Kungstr%C3%A4dg%C3%A5rden%2CStockholm_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: IngimarE (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Anna_Cramling%2C_Chess_player_in_Kungstr%C3%A4dg%C3%A5rden%2CStockholm_5.jpg/960px-Anna_Cramling%2C_Chess_player_in_Kungstr%C3%A4dg%C3%A5rden%2CStockholm_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: IngimarE (Wikimedia Commons, CC BY-SA 4.0)"
+      }
+    ]
+  },
+  {
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/elite-chess-soon-to-be-childs-play",
+    "original_title": "Elite chess - soon to be child's play?",
+    "swedish_title": "Schackstjärnor lär sig spelet tidigt – med ett undantag",
+    "swedish_content": "Världens bästa schackspelare lär sig vanligtvis spelets regler mycket tidigt, oftast mellan fyra och sex års ålder, och börjar även tävla i tidig ålder. Magnus Carlsen spelade exempelvis sina första turneringar vid tio års ålder. Ett undantag är den ungerske stormästaren Lajos Portisch, som inte lärde sig schack förrän vid femton års ålder men ändå blev en av världens ledande stormästare, dock utan att någonsin vinna VM-titeln.",
+    "date": "Wed, 16 Dec 2026 14:00:00 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-16T22:53:54.983639",
+    "bild_filnamn": "bildbanken-A0TDJJlcBu.jpg",
+    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
+    "bild_alternativ": [
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/A0TDJJlcBu.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/A0TDKdXwin.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/A0TDJBQ46v.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/A0TDJ1aVKD.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      }
+    ]
+  },
+  {
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/karpov-75-on-the-greatest-players-in-chess-history-3",
+    "original_title": "Karpov, 75, on the greatest players in chess history",
+    "swedish_title": "Karpov uttalar sig om schackhistoriens största spelare",
+    "swedish_content": "ChessBase har publicerat en artikel om att Anatolij Karpov, 75, delar med sig av sina tankar kring de största spelarna genom schackhistorien. Artikelns fullständiga innehåll finns inte tillgängligt i det material som granskats. I kommentarsfältet till artikeln diskuterar läsare bland annat VM-matchen 1969 mellan Boris Spasskij och Bobby Fischer, där flera menar att Spasskij kan ha varit en lätt favorit vid den tidpunkten.",
+    "date": "Wed, 16 Dec 2026 11:21:14 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-16T22:54:10.633741",
+    "bild_filnamn": "bildbanken-9S0MRs6iXO.jpg",
+    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
+    "bild_alternativ": [
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/9S0MRs6iXO.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      }
+    ]
+  },
+  {
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/chess-intelligence-business-overpromising",
+    "original_title": "Chess, intelligence and the business of overpromising",
+    "swedish_title": "Dubov ifrågasätter myten om schackspelares intelligens",
+    "swedish_content": "Stormästare Daniil Dubov hävdar i en intervju att \"schackspelare är bara bra på schack, och det är allt\". Han menar att spelare kan vara exceptionellt begåvade inom ett område men rätt oskickliga inom andra, och tillägger att han själv inte är något undantag. Uttalandet väcker frågan om skicklighet i schack verkligen säger något om en persons allmänna intelligens eller IQ.\n\nDebatten är långt ifrån ny. Filosofen Miguel de Unamuno tog upp samma fråga redan 1910 i artikeln \"Sobre el ajedrez\", publicerad i tidningen La Nación i Buenos Aires och senare inkluderad i boken Contra esto y aquello. Unamuno, som själv var passionerad schackspelare men vars relation till spelet förändrades över tid, ifrågasatte om skicklighet i schack kunde tas som bevis på överlägsen intelligens inom andra områden.",
+    "date": "Wed, 16 Dec 2026 07:00:00 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-16T22:54:23.406998",
+    "bild_alternativ": []
+  },
+  {
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
+    "original_title": "Istanbul prepares for a spectacular end to the chess year",
+    "swedish_title": "Carlsen klar för VM i snabbschack och blixt i Istanbul",
+    "swedish_content": "WOW Istanbul Hotel & Convention Center blir arena för FIDE:s världsmästerskap i snabbschack och blixt när världseliten samlas den 26–30 december. Med en sammanlagd prissumma på över en miljon euro är det den mest prestigefyllda turneringen i snabbschackskalendern, och fyra världstitlar står på spel: mästerskapen i öppen klass och damklass i både rapid och blixt. Turkiet har en lång schacktradition och har tidigare stått värd för bland annat schackolympiaderna 2000 och 2012 samt damens VM 2010, och arrangerar nu även detta avslutande höjdpunkt på schackåret. Arenan kommer att ha ett särskilt publikområde och en fanzon för besökare som vill följa spelet på plats.\n\nRapid- och blixtschack ställer olika krav på spelarna. I rapidformatet hinner spelarna beräkna mer komplexa ställningar, men uthållighet och koncentration blir avgörande när flera ronder ska spelas samma dag. Blixtschacket sätter i stället fokus på intuition, snabba beslut och förmågan att hantera svåra ställningar under extrem tidspress. Rapidturneringarna i både öppen klass och damklass spelas traditionellt som 13 ronder schweizersystem med betänketiden 15/10, medan blixtturneringen i öppen klass blir ännu mer krävande med 19 ronder schweizersystem i 3/2-format, där de fyra bästa sedan går vidare till ett slutspel i cupformat.\n\nMagnus Carlsen har nu bekräftats för att försvara båda sina världstitlar. Norrmannen, som har vunnit ett rekordantal 15 världstitlar i de båda disciplinerna, saknades först på de inledande deltagarlistorna men toppar nu de uppdaterade startfälten i öppen klass, där 220 spelare ställer upp i rapid och 211 i blixt. I damklassen deltar 155 spelare i rapid och 152 i blixt.\n\nÄven de regerande mästarna i damklassen återvänder. GM Bibisara Assaubayeva siktar på sin fjärde världstitel i blixt, efter att nyligen ha firat sin pojkväns, GM Javokhir Sindarovs, VM-seger. GM Aleksandra Goryachkina ska i sin tur försvara sin titel i rapid.\n\nStartfältet i öppen klass är starkt även i övrigt, med namn som GM Fabiano Caruana, GM Arjun Erigaisi, GM Nodirbek Abdusattorov, GM Ian Nepomniachtchi, GM Praggnanandhaa, GM Levon Aronian och GM Maxime Vachier-Lagrave. Norge ställer i år upp med hela nio deltagare. Förutom Carlsen spelar GM Johan-Sebastian Christiansen, GM Elham Amar, GM Aksel Bu Kvaløy, GM Kristian Stuvik Holm, IM Semen Mitusov och IM Håvard Haug i öppen klass, medan Machlik Monika och WFM Oda Kofoed Skramstad representerar Norge i damklassen.\n\nTidsplanen är densamma som brukligt: rapidschacket spelas 26–28 december och blixtschacket 29–30 december. Mästerskapen kommer som vanligt att direktsändas av NRK, med bland andra IM Torstein Bae i studion.",
+    "date": "Tue, 15 Dec 2026 11:00:00 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-16T22:55:16.255502",
+    "alla_kallor": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year"
+      },
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/16/vm-i-lyn-og-hurtigskak/?utm_source=rss&utm_medium=rss&utm_campaign=vm-i-lyn-og-hurtigskak"
+      },
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields"
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/16/vm-i-lynsjakk-og-hurtigsjakk-2026-carlsen-spiller/"
+      }
+    ],
+    "alla_urler": [
+      "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
+      "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
+      "https://nyheder.skak.dk/2026/12/16/vm-i-lyn-og-hurtigskak/?utm_source=rss&utm_medium=rss&utm_campaign=vm-i-lyn-og-hurtigskak",
+      "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields",
+      "https://bergensjakk.no/2026/12/16/vm-i-lynsjakk-og-hurtigsjakk-2026-carlsen-spiller/"
+    ],
+    "bild_filnamn": "bildbanken-A0TDJJlcBu.jpg",
+    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
+    "bild_alternativ": [
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/A0TDJJlcBu.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/A0TDKdXwin.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/A0TDJBQ46v.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/A0TDJ1aVKD.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      }
+    ]
+  },
+  {
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/vishy-s-verdict",
+    "original_title": "Vishy's verdict",
+    "swedish_title": "RUBRIK: Sindarov ny världsmästare – hela historien bakom titeln",
+    "swedish_content": "Javokhir Sindarov är den nya schackvärldsmästaren efter att ha besegrat Gukesh Dommaraju med 7,5–5,5 i Salesforce FIDE World Championship 2026 i Geneve. 21-åringen blir därmed den 19:e obestridda världsmästaren i historien och den näst yngsta någonsin – äldre än Gukesh var när han tog titeln vid 18 år, men yngre än både Garry Kasparov och Magnus Carlsen, som båda var 22 när de kröntes. Sindarov imponerade med övertygande öppningsspel, rationell tidshantering och en stark blandning av anfall och försvar. Vändpunkten kom i parti fem, då Gukesh felaktigt bytte damer in i ett förlorat slutspel, och Sindarov följde upp med ett dödande slag som svart i nästa parti genom att spela den accelererade Hyper-Dragon-sicilianskan och offra en kvalitet – ett drag som imponerade på själva världsettan Magnus Carlsen, som kommenterade \"Modern chess, I suppose!\". Matchen beskrivs som kulmen på ett drömår för Sindarov, som tidigare vunnit Kandidatturneringen på imponerande sätt, medan Gukesh trots ett tungt år lyckades göra ett hårt motstånd efter att nästan ha gett upp kampen.\n\nFemfaldige världsmästaren Viswanathan Anand har nu gett sin slutanalys av matchen, där han går igenom hur de båda spelarna kom till Geneve och vilka ögonblick som avgjorde utgången. Anand pekar ut Sindarov som den klara favoriten inför matchen efter ett år han \"kommer minnas resten av livet\" – med Kandidatseger, flera turneringssegrar och aktivt deltagande i bland annat Grand Chess Tour, samtidigt som han hann förbereda sig grundligt. Anand jämför detta med sin egen förberedelsetid inför titelmatcher 1995 och 2008–2012, och konstaterar att schackets natur förändrats dramatiskt. Han går igenom parti fem, där ett förhastat beslut kostade Gukesh matchen, den dramatiska Accelerated Dragon-överraskningen i parti sex, Gukeshs kamp tillbaka i parti elva samt den avgörande vändningen i parti tolv. Anand delar även tankar om vad Gukesh kan ta med sig framåt, med paralleller till sin egen comeback efter titelförlusten 2013.\n\nBakom Sindarovs triumf ligger ett helt team av medarbetare. Nikita Vitiugov, som var en av Sindarovs sekonder under förberedelserna, beskriver känslan efter matchen främst som lättnad. \"Jag är mycket glad, naturligtvis. Jag är mycket glad för Javokhirs skull, för hans familjs skull. För mig var det ett mycket speciellt ögonblick\", säger Vitiugov, som tidigare själv suttit på \"andra sidan\" i en världsmästarmatch. Han betonar att båda lagen lade ner enorma mängder arbete under flera månader, och liknar de tre veckorna i Geneve vid ett maraton. Två dagar efter matchens slut medger han att han fortfarande är utmattad: \"Jag är verkligen glad att det äntligen är över. Pressen är borta.\"\n\nHuvudtränaren Roman Vidonyak, som beskriver sitt arbete som närmast vetenskapligt – \"det liknar mer en forskares arbete\" – berättar i en längre intervju om hur han och teamet byggde upp Sindarovs förberedelser, parti för parti.",
+    "date": "Tue, 15 Dec 2026 15:28:33 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-16T22:56:14.499873",
+    "alla_kallor": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/vishy-s-verdict"
+      },
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-verdict"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/vishy-s-verdict"
+      },
+      {
+        "source": "Chess.com",
+        "url": "https://www.chess.com/news/view/sindarov-world-champion-gukesh-11-conclusions"
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026"
+      },
+      {
+        "source": "ChessBase India",
+        "url": "https://www.chessbase.in/news/roman-vidonyak-on-javokhir-sindarov-becoming-world-champion"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/dans-l-ombre-qui-sont-les-artisans-du-sacre-mondial-de-sindarov-10187.html"
+      }
+    ],
+    "alla_urler": [
+      "https://en.chessbase.com/post/vishy-s-verdict",
+      "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-verdict",
+      "https://en.chessbase.com/post/vishy-s-verdict",
+      "https://www.chess.com/news/view/sindarov-world-champion-gukesh-11-conclusions",
+      "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
+      "https://www.chessbase.in/news/roman-vidonyak-on-javokhir-sindarov-becoming-world-champion",
+      "https://www.europe-echecs.com/art/dans-l-ombre-qui-sont-les-artisans-du-sacre-mondial-de-sindarov-10187.html"
+    ],
+    "bild_filnamn": "bildbanken-Af8EnQ5YbY.jpg",
+    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
+    "bild_alternativ": [
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javokhir_Sindarov_chess_player.jpg/960px-Javokhir_Sindarov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Husniddin Ato (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EnQ5YbY.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EosVlC6.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8EwJp4qG.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/Af8ExenfeD.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Battle_field_with_chess_board.jpg/960px-Battle_field_with_chess_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Carlos Valenzuela (Wikimedia Commons, CC BY-SA 4.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Chess-tricks-to-win.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: Ujjwal Kumar (Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
         "kalla": "commons",
@@ -28,62 +290,6 @@
         "kalla": "commons",
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Top_chess_GM_%28desaturated%29.png/960px-Top_chess_GM_%28desaturated%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "kredit": "Foto: El Comandante (Wikimedia Commons, CC BY 4.0)"
-      }
-    ]
-  },
-  {
-    "source": "ChessBase",
-    "original_url": "https://en.chessbase.com/post/argentine-championship-2026-report",
-    "original_title": "Faustino Oro scores impressive 9½/11 to win Argentine Championship",
-    "swedish_title": "Faustino Oro argentinsk mästare som 13-åring",
-    "swedish_content": "Faustino Oro vann det argentinska mästerskapet med 1½ poängs marginal till tvåan. 13-åringen, som är stormästare, höll sig obesegrad genom alla elva ronderna. Efter sex raka vinster i turneringens första hälft spelade han sin första remi i rond sju, mot Federico Perez Ponsa. Totalt noterade Oro åtta vinster och tre remier, för 9½ poäng av 11 möjliga.\n\nPerez Ponsa visade sig bli Oros närmaste utmanare och slutade ensam tvåa med 8 poäng, efter fyra remier och en förlust. Tredjeplatsen gick till Diego Flores, den ende spelaren som låg före Oro i startlistans ratingordning – med 2568 i rating var Flores 14 poäng högre rankad än mästaren.\n\nFem deltagare hade en rating över 2500 och sex bar stormästartiteln. I fältet fanns också tre internationella mästare och tre FIDE-mästare. WIM Candela Francisco var den enda kvinnan i turneringen och slutade tia av tolv deltagare med 3½ poäng.",
-    "date": "Mon, 14 Dec 2026 09:00:00 GMT",
-    "tag": "ChessBase",
-    "processed_at": "2026-12-16T02:48:22.636991",
-    "alla_kallor": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/argentine-championship-2026-report"
-      },
-      {
-        "source": "ChessBase España",
-        "url": "https://es.chessbase.com/post/argentine-championship-2026-reportaje"
-      }
-    ],
-    "alla_urler": [
-      "https://en.chessbase.com/post/argentine-championship-2026-report",
-      "https://es.chessbase.com/post/argentine-championship-2026-reportaje"
-    ],
-    "bild_alternativ": [
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Federico_Perez_Ponsa_2026_Olympiad.jpg/960px-Federico_Perez_Ponsa_2026_Olympiad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Yunfan Zhao  / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Federico_Perez_Ponsa_2026_Olympiad_%28cropped%29.jpg/960px-Federico_Perez_Ponsa_2026_Olympiad_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Yunfan Zhao  / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Diego_Flores_2026_Olympiad.jpg/960px-Diego_Flores_2026_Olympiad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Yunfan Zhao / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Diego_Flores_2026_Olympiad_02.jpg/960px-Diego_Flores_2026_Olympiad_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Yunfan Zhao  / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Diego_Flores_2026_Olympiad_02_%28cropped%29.jpg/960px-Diego_Flores_2026_Olympiad_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Yunfan Zhao  / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Flores_diego_20081119_olympiade_dresden.jpg/960px-Flores_diego_20081119_olympiade_dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Frank Hoppe (Wikimedia Commons, Public domain)"
       }
     ]
   }
