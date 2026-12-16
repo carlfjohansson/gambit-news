@@ -1,5 +1,29 @@
 [
   {
+    "id": "88db0e9d5fb5",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
+        "title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
+        "date": "Tue, 15 Dec 2026 23:55:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7½ points and became the 19th undisputed world chess champion. Two days later, on the day of the closing ceremony, Himank Ghosh interviewed Vitiugov, who shared a number of remarkable insights. | Photo: Michal Walusza / FIDE"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/dans-l-ombre-qui-sont-les-artisans-du-sacre-mondial-de-sindarov-10187.html",
+        "title": "Lire l'articleDans l'ombre, qui sont les artisans du sacre mondial de Sindarov ?3",
+        "date": "2026-12-15T01:24:13.534737",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "ChessBase + Europe Echecs",
+    "datum": "Tue, 15 Dec 2026 23:55:00 GMT",
+    "hittad": "2026-12-16T01:25:05.728666"
+  },
+  {
     "id": "c8553978a296",
     "status": "pending",
     "rubriker": [
@@ -22,36 +46,92 @@
     ],
     "kalla_display": "ChessBase + ChessBase España",
     "datum": "Mon, 14 Dec 2026 09:00:00 GMT",
-    "hittad": "2026-12-14T23:00:11.293201"
+    "hittad": "2026-12-16T01:25:05.728684"
   },
   {
-    "id": "47abfa74967a",
+    "id": "55b367eee0e5",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/chessbase-in-geneva-a-new-world-champion-during-l-escalade-5",
-        "title": "ChessBase in Geneva - A new world champion during L'Escalade (5)",
-        "date": "Sun, 13 Dec 2026 20:15:00 GMT",
+        "url": "https://en.chessbase.com/post/vishy-s-verdict",
+        "title": "Vishy's verdict",
+        "date": "Tue, 15 Dec 2026 15:28:33 GMT",
         "tag": "ChessBase",
-        "_rss_content": "On our last day in Geneva the whole city was celebrating L'Escalade, the anniversary of Geneva's famous defence against the surprise attack by the Duke of Savoy in 1602. We headed in for the big evening: a live string ensemble, a light show, the crowning of the new champion, the Uzbek national anthem with family, friends and fans singing along (a really touching moment), and Sindarov's speech as the newly crowned world chess champion! | Photo: Nils Rohde"
-      },
-      {
-        "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/world-championship-closing-ceremony-in-pictures",
-        "title": "SpotlightTop storyJyotsna Bhushan·11 hours agoThe World Championship Closing Ceremony, in pictures!",
-        "date": "2026-12-13T22:59:09.784528",
-        "tag": "ChessBase India"
+        "_rss_content": "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the underdog following two years of heavy public expectations but disappointing results. Anand praises Gukesh's relentless courage—and goes through a number of games. It is most illuminating when a highly experienced five-times World Champion evaluates the match between his younger colleagues. | Photo: Nils Rohde, ChessBase"
       }
     ],
-    "kalla_display": "ChessBase + ChessBase India",
-    "datum": "Sun, 13 Dec 2026 20:15:00 GMT",
-    "hittad": "2026-12-14T23:00:11.293215",
-    "liknar": {
-      "titel": "Sindarov ny världsmästare – Genève firade historisk match",
-      "url": "https://gambit.se/?p=4304",
-      "datum": "2026-12-14"
-    }
+    "kalla_display": "ChessBase",
+    "datum": "Tue, 15 Dec 2026 15:28:33 GMT",
+    "hittad": "2026-12-16T01:25:05.728693"
+  },
+  {
+    "id": "366040587667",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/what-s-on-the-telly-2",
+        "title": "What's on the Telly? (2)",
+        "date": "Tue, 15 Dec 2026 12:25:38 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last fifty years of chess history, you could watch these remarkable documentaries. John Henderson points to them and puts them into perspective."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Tue, 15 Dec 2026 12:25:38 GMT",
+    "hittad": "2026-12-16T01:25:05.728701"
+  },
+  {
+    "id": "0cf2ffbd3ecf",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
+        "title": "Istanbul prepares for a spectacular end to the chess year",
+        "date": "Tue, 15 Dec 2026 11:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Four world titles, more than €1 million in prize money and many of the world's best players: the FIDE World Rapid & Blitz Championships in Istanbul from 26 to 30 December promise an exciting finale to the chess year. Magnus Carlsen will be looking to defend both his titles against a formidable field of challengers, including some of the most talented players of the younger generation."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Tue, 15 Dec 2026 11:00:00 GMT",
+    "hittad": "2026-12-16T01:25:05.728708"
+  },
+  {
+    "id": "d585244cbc7d",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/ivan-sokolov-understanding-middlegame-strategies-vol-15-italian-structures-and-plans",
+        "title": "Ivan Sokolov: Understanding Middlegame Strategies Vol.15 Italian Structures and Plans",
+        "date": "Tue, 15 Dec 2026 06:54:21 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "In volume 15 of his series, GM Ivan Sokolov, who has played Black in the Italian for over 40 years, explains the opening through its key middlegame structures. The Italian has become one of the main battlegrounds of top-level chess, where structure and timing count for more than memorised theory. The course covers four structures, each explained for both colours with recent top-level games from players such as Carlsen, Gukesh and So: doubled e-pawns, White's set-up with Nc3, a3 and Nd5, Black's kingside push with ...h6 and ...g5, and the early ...d5 pawn sacrifice."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Tue, 15 Dec 2026 06:54:21 GMT",
+    "hittad": "2026-12-16T01:25:05.728732"
+  },
+  {
+    "id": "980103e02e7e",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/european-rapid-blitz-chess960-championships-2026",
+        "title": "Lazavik, Kollars and Navara claim European titles in Portugal",
+        "date": "Mon, 14 Dec 2026 23:55:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Denis Lazavik, Dmitrij Kollars and David Navara claimed gold medals at the European Rapid, Blitz and Fischer Random Chess Championships, held in Portimão, Portugal. Lazavik finished a half-point ahead of the field in the rapid, while Kollars and Navara took first place on tiebreaks in the blitz and Fischer Random events respectively. Alexandra Kosteniuk, Stavroula Tsolakidou and Aleksandra Maltsevskaya topped the women's standings in the three tournaments. | Pictured: Giga Quaparadze, Denis Lazavik and Shant Sargsyan | Photo: Portuguese Chess Federation"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Mon, 14 Dec 2026 23:55:00 GMT",
+    "hittad": "2026-12-16T01:25:05.728740"
   },
   {
     "id": "2220c63d4826",
@@ -68,7 +148,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Mon, 14 Dec 2026 19:20:00 GMT",
-    "hittad": "2026-12-14T23:00:11.293221"
+    "hittad": "2026-12-16T01:25:05.728751"
   },
   {
     "id": "a3ce04628e33",
@@ -85,7 +165,41 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Mon, 14 Dec 2026 12:30:00 GMT",
-    "hittad": "2026-12-14T23:00:11.293226"
+    "hittad": "2026-12-16T01:25:05.728758"
+  },
+  {
+    "id": "207ff0d5f1fa",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/chessbase-in-geneva-a-new-world-champion-during-l-escalade-5",
+        "title": "ChessBase in Geneva - A new world champion during L'Escalade (5)",
+        "date": "Sun, 13 Dec 2026 20:15:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "On our last day in Geneva the whole city was celebrating L'Escalade, the anniversary of Geneva's famous defence against the surprise attack by the Duke of Savoy in 1602. We headed in for the big evening: a live string ensemble, a light show, the crowning of the new champion, the Uzbek national anthem with family, friends and fans singing along (a really touching moment), and Sindarov's speech as the newly crowned world chess champion! | Photo: Nils Rohde"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Sun, 13 Dec 2026 20:15:00 GMT",
+    "hittad": "2026-12-16T01:25:05.728764"
+  },
+  {
+    "id": "1423e90225a1",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettan/2026/12/poley-fortsatter-att-arrangera-normturneringar/?utm_source=rss&utm_medium=rss&utm_campaign=poley-fortsatter-att-arrangera-normturneringar",
+        "title": "Poley fortsätter att arrangera normturneringar",
+        "date": "Tue, 15 Dec 2026 13:29:18 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Inlägget Poley fortsätter att arrangera normturneringar dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Tue, 15 Dec 2026 13:29:18 +0000",
+    "hittad": "2026-12-16T01:25:05.728771"
   },
   {
     "id": "ad71c1186f91",
@@ -102,7 +216,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Mon, 14 Dec 2026 12:02:18 +0000",
-    "hittad": "2026-12-14T23:00:11.293232"
+    "hittad": "2026-12-16T01:25:05.728777"
   },
   {
     "id": "864318b97673",
@@ -119,7 +233,23 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Mon, 14 Dec 2026 09:33:25 +0000",
-    "hittad": "2026-12-14T23:00:11.293237"
+    "hittad": "2026-12-16T01:25:05.728783"
+  },
+  {
+    "id": "7f54736f156e",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase India",
+        "url": "https://www.chessbase.in/news/national-junior-championship-2026-round-7-report",
+        "title": "SpotlightTop storyDevansh Singh·4 minutes agoNational Junior 2026 R7: Ilamparthi and Paras Bhoir in Joint Lead; Three-Way Tie in Girls'",
+        "date": "2026-12-15T01:24:03.045274",
+        "tag": "ChessBase India"
+      }
+    ],
+    "kalla_display": "ChessBase India",
+    "datum": "2026-12-15T01:24:03.045274",
+    "hittad": "2026-12-16T01:25:05.728791"
   },
   {
     "id": "465f0f412ec1",
@@ -129,13 +259,29 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-12-13T22:59:09.784741",
+        "date": "2026-12-15T01:24:03.045603",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-13T22:59:09.784741",
-    "hittad": "2026-12-14T23:00:11.293242"
+    "datum": "2026-12-15T01:24:03.045603",
+    "hittad": "2026-12-16T01:25:05.728796"
+  },
+  {
+    "id": "e33f59257060",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/tata-steel-chess-2027-joueurs-10188.html",
+        "title": "Tata Steel Chess 2027Tata Steel Chess 2027 : Firouzja et Sindarov finalement absents",
+        "date": "2026-12-15T01:24:13.534688",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-15T01:24:13.534688",
+    "hittad": "2026-12-16T01:25:05.728800"
   },
   {
     "id": "4c6e2b2a7974",
@@ -152,7 +298,7 @@
     ],
     "kalla_display": "Dansk Skak Union",
     "datum": "Mon, 14 Dec 2026 18:38:59 +0000",
-    "hittad": "2026-12-14T23:00:11.293250"
+    "hittad": "2026-12-16T01:25:05.728804"
   },
   {
     "id": "d440d84b00c0",
@@ -169,7 +315,24 @@
     ],
     "kalla_display": "Dansk Skak Union",
     "datum": "Mon, 14 Dec 2026 15:21:45 +0000",
-    "hittad": "2026-12-14T23:00:11.293255"
+    "hittad": "2026-12-16T01:25:05.728807"
+  },
+  {
+    "id": "f6957fab6858",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/15/norges-sjakkforbund-lanserer-nyhetsbrev-fra-januar-2027/",
+        "title": "Norges Sjakkforbund lanserer nyhetsbrev fra januar 2027",
+        "date": "Tue, 15 Dec 2026 09:00:56 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Norges Sjakkforbund lanserer et ukentlig nyhetsbrev på e-post med oppstart 1. januar 2027: Vi lanserer nyhetsbrev! Sjakk.no er den viktigste kilden til nyheter om det som skjer i norsk sjakk. Samtidig vet vi at ikke alle er innom nettsiden vår hver dag. Derfor har Facebook lenge vært en viktig kanal for å dele innhold og Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Tue, 15 Dec 2026 09:00:56 +0000",
+    "hittad": "2026-12-16T01:25:05.728811"
   },
   {
     "id": "78269f137eb5",
@@ -186,7 +349,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Mon, 14 Dec 2026 16:20:59 +0000",
-    "hittad": "2026-12-14T23:00:11.293260"
+    "hittad": "2026-12-16T01:25:05.728814"
   },
   {
     "id": "2c6e91e002ca",
@@ -203,7 +366,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Mon, 14 Dec 2026 05:52:27 +0000",
-    "hittad": "2026-12-14T23:00:11.293264"
+    "hittad": "2026-12-16T01:25:05.728817"
   },
   {
     "id": "1825fc2563ca",
@@ -220,7 +383,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Mon, 14 Dec 2026 05:52:14 +0000",
-    "hittad": "2026-12-14T23:00:11.293268"
+    "hittad": "2026-12-16T01:25:05.728821"
   },
   {
     "id": "a5999e970f10",
@@ -237,7 +400,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Mon, 14 Dec 2026 10:11:22 GMT",
-    "hittad": "2026-12-14T23:00:11.293272"
+    "hittad": "2026-12-16T01:25:05.728824"
   },
   {
     "id": "906643740819",
@@ -254,7 +417,24 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Mon, 14 Dec 2026 09:48:00 GMT",
-    "hittad": "2026-12-14T23:00:11.293276"
+    "hittad": "2026-12-16T01:25:05.728827"
+  },
+  {
+    "id": "20feed19b2f4",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/torneo-san-andres-azkoitia-2026-final",
+        "title": "XXXI Torneo San Andrés: El MI Carlos Suárez se lleva la victoria",
+        "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "El maestro internacional Carlos Suárez se impuso en la 31.ª edición del Torneo de San Andrés, celebrado en Azkoitia, con 8½ puntos de 9 posibles. Enrique Tejedor obtuvo el segundo puesto gracias a su mejor desempate, mientras que Elisabet Ruiz encabezó la clasificación femenina. El tradicional certamen guipuzcoano reunió a jugadores de distintos niveles e incluyó un homenaje a J. M. Martínez Soria, habitual participante de 79 años."
+      }
+    ],
+    "kalla_display": "ChessBase España",
+    "datum": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "hittad": "2026-12-16T01:25:05.728830"
   },
   {
     "id": "662572cd0ec2",
@@ -271,11 +451,6 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Sat, 12 Dec 2026 18:00:00 GMT",
-    "hittad": "2026-12-14T23:00:11.293280",
-    "liknar": {
-      "titel": "Sindarov ny världsmästare – Genève firade historisk match",
-      "url": "https://gambit.se/?p=4304",
-      "datum": "2026-12-14"
-    }
+    "hittad": "2026-12-16T01:25:05.728833"
   }
 ]
