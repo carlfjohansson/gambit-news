@@ -1,20 +1,23 @@
 [
   {
-    "source": "Chess News Network",
-    "original_url": "https://chessnewsnetwork.com/article/the-english-opening-from-stauntons-sideline-to-fischers-reykjavik-shock",
-    "original_title": "The English Opening, From Staunton's Sideline to Fischer's Reykjavik Shock",
-    "swedish_title": "Fischers chockdrag med engelska öppningen i Reykjavik 1972",
-    "swedish_content": "Den 23 juli 1972 bröt Bobby Fischer ett mönster som hållit i cirka 750 turneringspartier – i stället för sitt vanliga 1.e4, som han kallat \"best by test\", spelade han 1.c4 i parti 6 mot Boris Spassky i VM-matchen i Reykjavik. Publiken på runt 1 600 åskådare i Laugardalsholl väntade sig inte draget. Partiet gled snart in i en Queen's Gambit Declined efter 3.d4, vilket också var första gången Fischer spelade det uppställningen med vitt i ett allvarligt parti. Fischer själv kallade det sitt bästa parti i matchen, och flera källor uppger att Spassky reste sig och applåderade när partiet var slut. Fischer hade inlett matchen två poäng efter Spassky, och segern beskrivs som vändpunkten i matchen. Han upprepade sedan 1.c4 tre gånger till under sina resterande sju partier med vitt, efter att tidigare bara ha spelat draget tre gånger – samtliga 1970, bland annat mot Polugaevsky och Panno vid Interzonturneringen i Palma de Mallorca.\n\nEngelska öppningen har sitt namn efter Howard Staunton, den ledande engelske mästaren på 1840-talet, som spelade draget sex gånger mot Pierre de Saint-Amant i deras inofficiella VM-match 1843 och använde det igen vid London 1851, den första internationella turneringen. Öppningen slog dock inte igenom förrän på 1900-talet, när Mikhail Botvinnik började spela den på 1930-talet. Dess guldålder varade från 1960- till 1980-talet med Tigran Petrosian, Jan Timman och Garry Kasparov bland de som regelbundet spelade den. Öppningen täcks av ECO-koderna A10 till A39 och rankas i dag som det fjärde mest populära första draget samt ett av de fyra mest framgångsrika för vitt.",
-    "date": "Sun, 13 Dec 2026 07:43:00 GMT",
-    "tag": "Chess News Network",
-    "processed_at": "2026-12-14T08:29:31.759329",
-    "bild_filnamn": "fide-55706723964.jpg",
-    "bild_kredit": "Foto: FIDE / \"FIDE_chess\"",
+    "source": "Chess.com",
+    "original_url": "https://www.chess.com/news/view/judit-polgar-to-tell-her-story-in-new-memoir-queens-move",
+    "original_title": "Judit Polgar To Tell Her Story In New Memoir Queens Move",
+    "swedish_title": "Judit Polgar skriver memoarer – utkommer 2027",
+    "swedish_content": "GM Judit Polgar släpper memoaren \"Queen's Move\" i USA den 4 maj 2027, enligt förlaget Penguin Press. Boken ger en personlig skildring av familjelivet, utmaningarna och ambitionerna bakom hennes karriär, som i februari även skildrades i Netflix-dokumentären \"Queen of Chess\".\n\nPolgar växte upp i kommunisttidens Ungern tillsammans med sina systrar GM Susan Polgar och IM Sofia Polgar, i en uppväxt där fadern Laszlo satsade medvetet på att göra döttrarna till schackprodigier. Boken belyser även stödet från modern Klara samt Judits erfarenheter som mamma och hennes arbete inom utbildning.\n\nPolgar blev 1991 historiens yngsta stormästare vid 15 år och fyra månader, och slog då GM Bobby Fischers rekord. Hon är den enda kvinnan som passerat 2700 i rating eller tagit sig in bland världens tio bästa spelare, med en högsta rating på 2735 och en högsta världsranking som åtta.\n\nBoken har redan fått förhandsomdömen från bland andra GM Viswanathan Anand, IM Levy Rozman (GothamChess) och musikern Yoko Ono, samt skådespelaren och schackentusiasten Arnold Schwarzenegger, som kallar Judit Polgar \"en av alla tiders största idrottare\".",
+    "date": "2026-12-10T22:08:53.169105",
+    "tag": "Chess.com",
+    "processed_at": "2026-12-16T02:48:05.190223",
     "bild_alternativ": [
       {
         "kalla": "commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bundesarchiv_Bild_183-76052-0335%2C_Schacholympiade%2C_Tal_%28UdSSR%29_gegen_Fischer_%28USA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "kredit": "Foto: Ulrich Kohls (Wikimedia Commons, CC BY-SA 3.0 de)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Chess_Park%2C_Santa_Monica_Beach_%288357676702%29.jpg/960px-Chess_Park%2C_Santa_Monica_Beach_%288357676702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: InSapphoWeTrust  from Los Angeles, California, USA (Wikimedia Commons, CC BY-SA 2.0)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/GCF_logo.png/960px-GCF_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Richárd Nagy (Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
         "kalla": "commons",
@@ -25,139 +28,62 @@
         "kalla": "commons",
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Top_chess_GM_%28desaturated%29.png/960px-Top_chess_GM_%28desaturated%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "kredit": "Foto: El Comandante (Wikimedia Commons, CC BY 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/IBM-schaaktoernooi%2C_Planinc_en_Spasski_%28rechts%29_met_wedstrijdleiding%2C_Bestanddeelnr_926-5874.jpg/960px-IBM-schaaktoernooi%2C_Planinc_en_Spasski_%28rechts%29_met_wedstrijdleiding%2C_Bestanddeelnr_926-5874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: W. Punt  for  Anefo (Wikimedia Commons, CC0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/IBM-schaaktoernooi%2C_Spasski_%28rechts%29_en_Szabo%2C_Bestanddeelnr_926-5594.jpg/960px-IBM-schaaktoernooi%2C_Spasski_%28rechts%29_en_Szabo%2C_Bestanddeelnr_926-5594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Rob Croes  for  Anefo (Wikimedia Commons, CC0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/KRO-schaaktweekamp_Timman_tegen_Spasky%2C_Bestanddeelnr_932-8169.jpg/960px-KRO-schaaktweekamp_Timman_tegen_Spasky%2C_Bestanddeelnr_932-8169.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Rob Croes  for  Anefo (Wikimedia Commons, CC0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Kazan_Chess_School%2C_interior_%282021-08-25%29_12.jpg/960px-Kazan_Chess_School%2C_interior_%282021-08-25%29_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Engelberthumperdink (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "fide",
-        "url": "https://live.staticflickr.com/65535/55706723964_4e10964565_c.jpg",
-        "kredit": "Foto: FIDE / \"FIDE_chess\""
-      },
-      {
-        "kalla": "fide",
-        "url": "https://live.staticflickr.com/65535/55705544017_92d1e7bb2f_c.jpg",
-        "kredit": "Foto: FIDE / \"FIDE_chess\""
-      },
-      {
-        "kalla": "fide",
-        "url": "https://live.staticflickr.com/65535/55706657378_19d46bab40_c.jpg",
-        "kredit": "Foto: FIDE / \"FIDE_chess\""
-      },
-      {
-        "kalla": "fide",
-        "url": "https://live.staticflickr.com/65535/55706537681_a281259763_c.jpg",
-        "kredit": "Foto: FIDE / \"FIDE_chess\""
       }
     ]
   },
   {
     "source": "ChessBase",
-    "original_url": "https://en.chessbase.com/post/chessbase-in-geneva-part-4",
-    "original_title": "ChessBase in Geneva - A new world champion during L'Escalade (4)",
-    "swedish_title": "Sindarov ny världsmästare – Genève firade historisk match",
-    "swedish_content": "Javokhir Sindarov är den nya schackvärldsmästaren efter att ha besegrat Gukesh Dommaraju i det 13:e och avgörande partiet i Salesforce FIDE World Championship 2026. Med segern blir den unge uzbekiske stormästaren den 19:e obestridda världsmästaren i schackets historia och den näst yngste någonsin att erövra titeln. Samtidigt skriver Gukesh in sig som den yngste forne världsmästaren.\n\nDe två spelarnas möte efter matchens slut präglades av respekt och sportsmannaskap. Gukesh önskade Sindarov lycka till som ny mästare, medan Sindarov i sin tur uppmanade sin motståndare att komma tillbaka starkare. Gesterna väckte stor uppmärksamhet världen över, och många inom schackvärlden hyllade Gukeshs stridsvilja och värdighet i förlusten.\n\nKröningen av den nya mästaren sammanföll med Genèves stora folkfest L'Escalade, som årligen firar stadens försvar mot hertigen av Savojens överraskande anfall 1602. Under den sista kvällen i Genève bjöds publiken på levande stråkmusik, ljusshow och själva kröningsceremonin, följt av att Uzbekistans nationalsång stämdes upp – ett rörande ögonblick där familj, vänner och supportrar sjöng med. Sindarov höll även ett tal som nykrönt världsmästare i schack.\n\nNågra veckor tidigare hade öppningsceremonin hållits i Nationernas palats i Genève, platsen för några av världens viktigaste geopolitiska beslut, medan själva matchen spelades i Fondation Martin Bodmer, där konst och kultur möts i ett av världens finaste bibliotek. Avslutningsceremonin hölls på ett ännu mer symboliskt laddat ställe: CERN:s Globe of Science and Innovation, hem för världens största partikelfysikanläggning, Large Hadron Collider. Kopplingen till schackets vetenskapliga sida lyftes fram genom en tillbakablick på den sjätte världsmästaren Mikhail Botvinnik, en av de första att närma sig spelet på ett systematiskt, vetenskapligt sätt. Kvällen avslutades med en kort video som sammanfattade matchens mest minnesvärda ögonblick och det nya kapitel som Gukesh Dommaraju och Javokhir Sindarov tillsammans har skrivit i världsmästerskapets historia.",
-    "date": "Sun, 13 Dec 2026 20:15:00 GMT",
+    "original_url": "https://en.chessbase.com/post/argentine-championship-2026-report",
+    "original_title": "Faustino Oro scores impressive 9½/11 to win Argentine Championship",
+    "swedish_title": "Faustino Oro argentinsk mästare som 13-åring",
+    "swedish_content": "Faustino Oro vann det argentinska mästerskapet med 1½ poängs marginal till tvåan. 13-åringen, som är stormästare, höll sig obesegrad genom alla elva ronderna. Efter sex raka vinster i turneringens första hälft spelade han sin första remi i rond sju, mot Federico Perez Ponsa. Totalt noterade Oro åtta vinster och tre remier, för 9½ poäng av 11 möjliga.\n\nPerez Ponsa visade sig bli Oros närmaste utmanare och slutade ensam tvåa med 8 poäng, efter fyra remier och en förlust. Tredjeplatsen gick till Diego Flores, den ende spelaren som låg före Oro i startlistans ratingordning – med 2568 i rating var Flores 14 poäng högre rankad än mästaren.\n\nFem deltagare hade en rating över 2500 och sex bar stormästartiteln. I fältet fanns också tre internationella mästare och tre FIDE-mästare. WIM Candela Francisco var den enda kvinnan i turneringen och slutade tia av tolv deltagare med 3½ poäng.",
+    "date": "Mon, 14 Dec 2026 09:00:00 GMT",
     "tag": "ChessBase",
-    "processed_at": "2026-12-14T08:30:18.698076",
+    "processed_at": "2026-12-16T02:48:22.636991",
     "alla_kallor": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/chessbase-in-geneva-part-4"
+        "url": "https://en.chessbase.com/post/argentine-championship-2026-report"
       },
       {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/a-new-chapter-in-chess-history"
-      },
-      {
-        "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/how-the-chess-world-reacted-to-gukeshs-loss"
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/argentine-championship-2026-reportaje"
       }
     ],
     "alla_urler": [
-      "https://en.chessbase.com/post/chessbase-in-geneva-part-4",
-      "https://en.chessbase.com/post/a-new-chapter-in-chess-history",
-      "https://www.chessbase.in/news/how-the-chess-world-reacted-to-gukeshs-loss"
+      "https://en.chessbase.com/post/argentine-championship-2026-report",
+      "https://es.chessbase.com/post/argentine-championship-2026-reportaje"
     ],
-    "bild_filnamn": "bildbanken-Af8EnQ5YbY.jpg",
-    "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
     "bild_alternativ": [
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Federico_Perez_Ponsa_2026_Olympiad.jpg/960px-Federico_Perez_Ponsa_2026_Olympiad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Yunfan Zhao  / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg/960px-Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Federico_Perez_Ponsa_2026_Olympiad_%28cropped%29.jpg/960px-Federico_Perez_Ponsa_2026_Olympiad_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Yunfan Zhao  / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "kredit": "Foto: TheBoburshokh (Wikimedia Commons, CC BY 4.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Diego_Flores_2026_Olympiad.jpg/960px-Diego_Flores_2026_Olympiad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Yunfan Zhao / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Javokhir_Sindarov_chess_player.jpg/960px-Javokhir_Sindarov_chess_player.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Husniddin Ato (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/Af8EnQ5YbY.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/Af8EosVlC6.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/Af8EwJp4qG.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/Af8ExenfeD.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Diego_Flores_2026_Olympiad_02.jpg/960px-Diego_Flores_2026_Olympiad_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Yunfan Zhao  / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/D_Gukesh_at_2025_Tata_Steel_CT.jpg/960px-D_Gukesh_at_2025_Tata_Steel_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Diego_Flores_2026_Olympiad_02_%28cropped%29.jpg/960px-Diego_Flores_2026_Olympiad_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Yunfan Zhao  / lichess.org (Wikimedia Commons, CC BY-SA 4.0)"
       },
       {
         "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Gukesh_in_2024_%28cropped%29.jpg/960px-Gukesh_in_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gukesh_in_2025_%28cropped%29.jpg/960px-Gukesh_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Frans Peeters (Wikimedia Commons, CC BY-SA 2.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/TataSteelChess2023-22.jpg/960px-TataSteelChess2023-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Vysotsky (Wikimedia Commons, CC BY-SA 4.0)"
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Flores_diego_20081119_olympiade_dresden.jpg/960px-Flores_diego_20081119_olympiade_dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "kredit": "Foto: Frank Hoppe (Wikimedia Commons, Public domain)"
       }
     ]
   }
