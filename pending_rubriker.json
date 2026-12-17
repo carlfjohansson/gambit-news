@@ -1,423 +1,58 @@
 [
   {
-    "id": "a083d55a84e6",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-verdict",
-        "title": "Vishy Anand Gukesh Sindarov World Championship Verdict",
-        "date": "2026-12-15T16:09:01.252501",
-        "tag": "Chess.com"
-      },
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/vishy-s-verdict",
-        "title": "Vishy's verdict",
-        "date": "Tue, 15 Dec 2026 15:28:33 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the underdog following two years of heavy public expectations but disappointing results. Anand praises Gukesh's relentless courage—and goes through a number of games. It is most illuminating when a highly experienced five-times World Champion evaluates the match between his younger colleagues. | Photo: Nils Rohde, ChessBase"
-      }
-    ],
-    "kalla_display": "Chess.com + ChessBase",
-    "datum": "2026-12-15T16:09:01.252501",
-    "hittad": "2026-12-16T16:10:37.310267"
-  },
-  {
-    "id": "f5ef3382fb69",
+    "id": "3bafdafa2829",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
-        "title": "Istanbul prepares for a spectacular end to the chess year",
-        "date": "Tue, 15 Dec 2026 11:00:00 GMT",
+        "url": "https://en.chessbase.com/post/speelman-agony-246",
+        "title": "Jon Speelman: Learning through teaching",
+        "date": "Wed, 16 Dec 2026 22:05:00 GMT",
         "tag": "ChessBase",
-        "_rss_content": "Four world titles, more than €1 million in prize money and many of the world's best players: the FIDE World Rapid & Blitz Championships in Istanbul from 26 to 30 December promise an exciting finale to the chess year. Magnus Carlsen will be looking to defend both his titles against a formidable field of challengers, including some of the most talented players of the younger generation."
-      },
-      {
-        "source": "Dansk Skak Union",
-        "url": "https://nyheder.skak.dk/2026/12/16/vm-i-lyn-og-hurtigskak/?utm_source=rss&utm_medium=rss&utm_campaign=vm-i-lyn-og-hurtigskak",
-        "title": "VM i Lyn- og Hurtigskak",
-        "date": "Wed, 16 Dec 2026 12:39:42 +0000",
-        "tag": "Dansk Skak Union",
-        "_rss_content": "Verdensmesterskaberne i Lyn- og Hurtigskak spilles den 26. &#8211; 30. december i Istanbul i Tyrkiet. Hurtigskakken spilles den 26. &#8211; 28. december mens der er lyn den 29. &#8211; 30. december Magnus Carlsen spiller med for at forsvare sine to verdensmesterskaber fra sidste år i den åbne gruppe. Man kan igen i år følge store [&#8230;]"
-      }
-    ],
-    "kalla_display": "ChessBase + Dansk Skak Union",
-    "datum": "Tue, 15 Dec 2026 11:00:00 GMT",
-    "hittad": "2026-12-16T16:10:37.310283"
-  },
-  {
-    "id": "12645f6da98c",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/announcing-trap-door-chess",
-        "title": "Announcing Trap Door Chess",
-        "date": "2026-12-15T16:09:01.252459",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252459",
-    "hittad": "2026-12-16T16:10:37.310289"
-  },
-  {
-    "id": "fded7279fa30",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/anna-cramling-launches-6-city-european-travel-series",
-        "title": "Anna Cramling Launches 6 City European Travel Series",
-        "date": "2026-12-15T16:09:01.252488",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252488",
-    "hittad": "2026-12-16T16:10:37.310293"
-  },
-  {
-    "id": "4e1bc477820c",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/maghsoodloo-wins-titled-tuesday-december-15-2026",
-        "title": "Maghsoodloo Wins Titled Tuesday December 15 2026",
-        "date": "2026-12-15T16:09:01.252514",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252514",
-    "hittad": "2026-12-16T16:10:37.310297"
-  },
-  {
-    "id": "9d968d0231db",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields",
-        "title": "2026 World Rapid Blitz Championships Carlsen Fields",
-        "date": "2026-12-15T16:09:01.252525",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252525",
-    "hittad": "2026-12-16T16:10:37.310301"
-  },
-  {
-    "id": "d50ddbd98e44",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann",
-        "title": "2026 Speed Chess Championship R16 Nihal Niemann",
-        "date": "2026-12-15T16:09:01.252536",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252536",
-    "hittad": "2026-12-16T16:10:37.310305"
-  },
-  {
-    "id": "33dfb60a9e7c",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/announcing-local-chess",
-        "title": "Announcing Local Chess",
-        "date": "2026-12-15T16:09:01.252547",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252547",
-    "hittad": "2026-12-16T16:10:37.310312"
-  },
-  {
-    "id": "db78fad3899e",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/announcing-12-days-of-checkmate-2026",
-        "title": "Announcing 12 Days Of Checkmate 2026",
-        "date": "2026-12-15T16:09:01.252559",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252559",
-    "hittad": "2026-12-16T16:10:37.310316"
-  },
-  {
-    "id": "831aea05446d",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-12-2026",
-        "title": "Hikaru Nakamura Wins Bullet Brawl Dec 12 2026",
-        "date": "2026-12-15T16:09:01.252574",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252574",
-    "hittad": "2026-12-16T16:10:37.310319"
-  },
-  {
-    "id": "932d5fc6cf61",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/sindarov-world-champion-gukesh-11-conclusions",
-        "title": "Sindarov World Champion Gukesh 11 Conclusions",
-        "date": "2026-12-15T16:09:01.252588",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252588",
-    "hittad": "2026-12-16T16:10:37.310322"
-  },
-  {
-    "id": "13695d75aa24",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/faustino-oro-youngest-argentinian-champion-2026",
-        "title": "Faustino Oro Youngest Argentinian Champion 2026",
-        "date": "2026-12-15T16:09:01.252601",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252601",
-    "hittad": "2026-12-16T16:10:37.310326",
-    "liknar": {
-      "titel": "Faustino Oro argentinsk mästare som 13-åring",
-      "url": "https://gambit.se/?p=4306",
-      "datum": "2026-12-16"
-    }
-  },
-  {
-    "id": "92e0ef2604ac",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/sindarov-world-championship-team-shevchenko-video",
-        "title": "Sindarov World Championship Team Shevchenko Video",
-        "date": "2026-12-15T16:09:01.252643",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252643",
-    "hittad": "2026-12-16T16:10:37.310329"
-  },
-  {
-    "id": "2d46b585f6c2",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess.com",
-        "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
-        "title": "2026 Fide World Chess Championship Game 13",
-        "date": "2026-12-15T16:09:01.252658",
-        "tag": "Chess.com"
-      }
-    ],
-    "kalla_display": "Chess.com",
-    "datum": "2026-12-15T16:09:01.252658",
-    "hittad": "2026-12-16T16:10:37.310332",
-    "liknar": {
-      "titel": "Sindarov ny världsmästare efter dramatisk remi i Genève",
-      "url": "https://gambit.se/sindarov-ny-varldsmastare-efter-dramatisk-remi-i-geneve/",
-      "datum": "2026-12-13"
-    }
-  },
-  {
-    "id": "c65382146a18",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/elite-chess-soon-to-be-childs-play",
-        "title": "Elite chess - soon to be child's play?",
-        "date": "Wed, 16 Dec 2026 14:00:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Javokhir Sindarov is the second-youngest world chess champion in history. World champions seem to be getting younger and younger. But is this really the case? And what are the reasons behind it? Anyone aspiring to become world champion should certainly start playing at an early age. And the opportunities to become a strong chess player are better than ever. | Pictured: Mukhiddin Madaminov, Javokhir Sindarov and Bibisara Assaubayeva | Photo: Nils Rohde / ChessBase"
+        "_rss_content": "In his latest column, Jon Speelman reflects on the exchange of ideas between chess teachers and their pupils before examining a tactical game from the London Chess Classic Open. The encounter provides an introduction to the theme of clearance sacrifices, which Speelman illustrates further with an example from his own 1988 Candidates match against Yasser Seirawan (pictured). | Photo: Fernando Pereira / Dutch National Archives (from the 1980 Hoogovens Tournament)"
       }
     ],
     "kalla_display": "ChessBase",
-    "datum": "Wed, 16 Dec 2026 14:00:00 GMT",
-    "hittad": "2026-12-16T16:10:37.310336"
+    "datum": "Wed, 16 Dec 2026 22:05:00 GMT",
+    "hittad": "2026-12-17T11:49:04.169733"
   },
   {
-    "id": "bf7595a310c4",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/karpov-75-on-the-greatest-players-in-chess-history-3",
-        "title": "Karpov, 75, on the greatest players in chess history",
-        "date": "Wed, 16 Dec 2026 11:21:14 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Anatoly Karpov, known for his masterful positional style and exceptional endgame technique, was the undisputed World Chess Champion from 1975 to 1985. That made for one of the most dominant tournament records in chess history. Karpov, who turned 75 this year, has strong opinions about Magnus Carlsen, Bobby Fischer and Garry Kasparov. Here is what he has said publicly about each of them, and the history behind it."
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Wed, 16 Dec 2026 11:21:14 GMT",
-    "hittad": "2026-12-16T16:10:37.310339"
-  },
-  {
-    "id": "4a76d7342006",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/chess-intelligence-business-overpromising",
-        "title": "Chess, intelligence and the business of overpromising",
-        "date": "Wed, 16 Dec 2026 07:00:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Is excellence in chess an indicator of superior intelligence? Drawing on recent remarks by Daniil Dubov and the reflections of Miguel de Unamuno, this article examines the relationship between talent, cognitive abilities and the practice of chess. It also draws parallels with current debates on artificial intelligence and questions the tendency to exaggerate the educational and therapeutic benefits of the game for commercial purposes. | Photo: Xabier Urresti Ortiz"
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Wed, 16 Dec 2026 07:00:00 GMT",
-    "hittad": "2026-12-16T16:10:37.310341"
-  },
-  {
-    "id": "5680dbc2b486",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
-        "title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
-        "date": "Tue, 15 Dec 2026 23:55:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7½ points and became the 19th undisputed world chess champion. Two days later, on the day of the closing ceremony, Himank Ghosh interviewed Vitiugov, who shared a number of remarkable insights. | Photo: Michal Walusza / FIDE"
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Tue, 15 Dec 2026 23:55:00 GMT",
-    "hittad": "2026-12-16T16:10:37.310344"
-  },
-  {
-    "id": "366040587667",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/what-s-on-the-telly-2",
-        "title": "What's on the Telly? (2)",
-        "date": "Tue, 15 Dec 2026 12:25:38 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last fifty years of chess history, you could watch these remarkable documentaries. John Henderson points to them and puts them into perspective."
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Tue, 15 Dec 2026 12:25:38 GMT",
-    "hittad": "2026-12-16T16:10:37.310346"
-  },
-  {
-    "id": "d585244cbc7d",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/ivan-sokolov-understanding-middlegame-strategies-vol-15-italian-structures-and-plans",
-        "title": "Ivan Sokolov: Understanding Middlegame Strategies Vol.15 Italian Structures and Plans",
-        "date": "Tue, 15 Dec 2026 06:54:21 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "In volume 15 of his series, GM Ivan Sokolov, who has played Black in the Italian for over 40 years, explains the opening through its key middlegame structures. The Italian has become one of the main battlegrounds of top-level chess, where structure and timing count for more than memorised theory. The course covers four structures, each explained for both colours with recent top-level games from players such as Carlsen, Gukesh and So: doubled e-pawns, White's set-up with Nc3, a3 and Nd5, Black's kingside push with ...h6 and ...g5, and the early ...d5 pawn sacrifice."
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Tue, 15 Dec 2026 06:54:21 GMT",
-    "hittad": "2026-12-16T16:10:37.310348"
-  },
-  {
-    "id": "980103e02e7e",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/european-rapid-blitz-chess960-championships-2026",
-        "title": "Lazavik, Kollars and Navara claim European titles in Portugal",
-        "date": "Mon, 14 Dec 2026 23:55:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Denis Lazavik, Dmitrij Kollars and David Navara claimed gold medals at the European Rapid, Blitz and Fischer Random Chess Championships, held in Portimão, Portugal. Lazavik finished a half-point ahead of the field in the rapid, while Kollars and Navara took first place on tiebreaks in the blitz and Fischer Random events respectively. Alexandra Kosteniuk, Stavroula Tsolakidou and Aleksandra Maltsevskaya topped the women's standings in the three tournaments. | Pictured: Giga Quaparadze, Denis Lazavik and Shant Sargsyan | Photo: Portuguese Chess Federation"
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Mon, 14 Dec 2026 23:55:00 GMT",
-    "hittad": "2026-12-16T16:10:37.310351"
-  },
-  {
-    "id": "601554a96af6",
+    "id": "6d00c587642a",
     "status": "pending",
     "rubriker": [
       {
         "source": "Schack.se",
-        "url": "https://schack.se/nyhet/ettantopp/2026/12/rekordintresse-for-arets-rilton-cup/?utm_source=rss&utm_medium=rss&utm_campaign=rekordintresse-for-arets-rilton-cup",
-        "title": "Rekordintresse för årets Rilton Cup",
-        "date": "Wed, 16 Dec 2026 11:36:23 +0000",
+        "url": "https://schack.se/nyhet/ettan2/2026/12/inbjudningar-till-veteranernas-lag-vm-och-lag-em/?utm_source=rss&utm_medium=rss&utm_campaign=inbjudningar-till-veteranernas-lag-vm-och-lag-em",
+        "title": "Inbjudningar till veteranernas Lag-VM och Lag-EM",
+        "date": "Thu, 17 Dec 2026 09:40:28 +0000",
         "tag": "Svenska Schackförbundet",
-        "_rss_content": "Årets Rilton Cup kan slå alla rekord, &#8211; I början på veckan så var det 473 registrerade deltagare, alla Rilton-tävlingar inräknade. Från 59 olika länder, berättar Birger Wenzel som är [&#8230;] Inlägget Rekordintresse för årets Rilton Cup dök först upp på Sveriges Schackförbund ."
+        "_rss_content": "Nu finns inbjudan ute till både Lag-VM och Lag-EM för veteraner. Lag-VM för veteraner &#160;(FIDE World Senior Teams Chess Championships) spelas i Magdeburg, Tyskland den 31 mars- 11 april 2027. [&#8230;] Inlägget Inbjudningar till veteranernas Lag-VM och Lag-EM dök först upp på Sveriges Schackförbund ."
       }
     ],
     "kalla_display": "Schack.se",
-    "datum": "Wed, 16 Dec 2026 11:36:23 +0000",
-    "hittad": "2026-12-16T16:10:37.310354"
+    "datum": "Thu, 17 Dec 2026 09:40:28 +0000",
+    "hittad": "2026-12-17T11:49:04.169748"
   },
   {
-    "id": "1423e90225a1",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/ettan/2026/12/poley-fortsatter-att-arrangera-normturneringar/?utm_source=rss&utm_medium=rss&utm_campaign=poley-fortsatter-att-arrangera-normturneringar",
-        "title": "Poley fortsätter att arrangera normturneringar",
-        "date": "Tue, 15 Dec 2026 13:29:18 +0000",
-        "tag": "Svenska Schackförbundet",
-        "_rss_content": "Inlägget Poley fortsätter att arrangera normturneringar dök först upp på Sveriges Schackförbund ."
-      }
-    ],
-    "kalla_display": "Schack.se",
-    "datum": "Tue, 15 Dec 2026 13:29:18 +0000",
-    "hittad": "2026-12-16T16:10:37.310356"
-  },
-  {
-    "id": "871fab237b3e",
+    "id": "0f369373471d",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/roman-vidonyak-on-javokhir-sindarov-becoming-world-champion",
-        "title": "SpotlightTop storySagar Shah·3 hours ago\"No magic, only training\": Roman Vidonyak on how Javokhir Sindarov became World Champion",
-        "date": "2026-12-15T16:09:23.970190",
+        "url": "https://www.chessbase.in/news/sindarov-beats-caruana-at-the-speed-chess-championships-2026",
+        "title": "SpotlightTop storySagar Shah·33 minutes agoSix days after becoming World Champion, Javokhir Sindarov beats Fabiano Caruana 13.5-8.5",
+        "date": "2026-12-16T11:48:00.990278",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-15T16:09:23.970190",
-    "hittad": "2026-12-16T16:10:37.310358"
+    "datum": "2026-12-16T11:48:00.990278",
+    "hittad": "2026-12-17T11:49:04.169753",
+    "liknar": {
+      "titel": "Sindarov ny världsmästare – Genève firade historisk match",
+      "url": "https://gambit.se/?p=4304",
+      "datum": "2026-12-14"
+    }
   },
   {
     "id": "465f0f412ec1",
@@ -427,178 +62,97 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-12-15T16:09:23.970417",
+        "date": "2026-12-16T11:48:00.990455",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-15T16:09:23.970417",
-    "hittad": "2026-12-16T16:10:37.310361"
+    "datum": "2026-12-16T11:48:00.990455",
+    "hittad": "2026-12-17T11:49:04.169758"
   },
   {
-    "id": "dd43d7e149b3",
+    "id": "0e00c72da9a3",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/la-rumeur-enfle-un-match-entre-sindarov-et-carlsen-10190.html",
-        "title": "La rumeur enfle : un match entre Sindarov et Carlsen ?",
-        "date": "2026-12-15T16:09:36.539058",
-        "tag": "Europe Echecs"
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/chessnews/events/magistral-szmetan-giardelli-2026",
+        "title": "Magistral Szmetan-Giardelli 2026 - Games and results",
+        "date": "Wed Dec 16 21:43:00 2026",
+        "tag": "TWIC",
+        "_rss_content": "The Magistral Szmetan-Giardelli 2026 is a 10 player Round Robin taking place in Buenos Aires 13th to 21st December 2026. Players: Aryan Tari, Ivan Cheparinov, Julio Granda Zuniga, Alexei Shirov, Diego Flores, Faustino Oro, Federico Perez Ponsa, Sandro Mareco, Ilan Schnaider and Sergio Slipak. The event is named after the Argentine International Masters Jorge Szmetan and Sergio Giardelli. Last year Tari won on tie-break from Cheparinov after both scored 6/9, and Oro made his second GM norm."
       }
     ],
-    "kalla_display": "Europe Echecs",
-    "datum": "2026-12-15T16:09:36.539058",
-    "hittad": "2026-12-16T16:10:37.310364"
+    "kalla_display": "TWIC",
+    "datum": "Wed Dec 16 21:43:00 2026",
+    "hittad": "2026-12-17T11:49:04.169762"
   },
   {
-    "id": "74d2a32b56ab",
+    "id": "6c227bc2c1ef",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/predichess-2026-zax-renverse-le-classement-lors-du-match-mondial-et-devient-le-meilleur-pronostiqueur-10189.html",
-        "title": "Lire l'articlePredichess 2026 : zax renverse le classement lors du match mondial et devient le meilleur...2",
-        "date": "2026-12-15T16:09:36.539098",
-        "tag": "Europe Echecs"
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/chessnews/events/13th-sunway-sitges-2026",
+        "title": "13th Sunway Sitges 2026 - Games and results",
+        "date": "Tue Dec 15 21:53:00 2026",
+        "tag": "TWIC",
+        "_rss_content": "The 13th Sunway Sitges Chess Festival takes place in Sitges, Spain, 12th to 22nd December 2026. The main event is a 10 round Swiss. Top seeds: Brandon Jacobson, Jules Moussard, Maxime Lagarde, Volodymyr Vetoshko, David Gavrilescu and Yannay Ben Ari. Last year Mahdi Gholami Orimi beat Josep Manuel Lopez Martinez in a blitz play-off after both scored 8/10. Lopez Martinez is back this year, as is Moussard, who finished third."
       }
     ],
-    "kalla_display": "Europe Echecs",
-    "datum": "2026-12-15T16:09:36.539098",
-    "hittad": "2026-12-16T16:10:37.310366"
+    "kalla_display": "TWIC",
+    "datum": "Tue Dec 15 21:53:00 2026",
+    "hittad": "2026-12-17T11:49:04.169766"
   },
   {
-    "id": "e33f59257060",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/tata-steel-chess-2027-joueurs-10188.html",
-        "title": "Lire l'articleTata Steel Chess 2027Tata Steel Chess 2027 : Firouzja et Sindarov finalement absents4",
-        "date": "2026-12-15T16:09:36.539115",
-        "tag": "Europe Echecs"
-      }
-    ],
-    "kalla_display": "Europe Echecs",
-    "datum": "2026-12-15T16:09:36.539115",
-    "hittad": "2026-12-16T16:10:37.310368"
-  },
-  {
-    "id": "433e45aef723",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/dans-l-ombre-qui-sont-les-artisans-du-sacre-mondial-de-sindarov-10187.html",
-        "title": "Lire l'articleDans l'ombre, qui sont les artisans du sacre mondial de Sindarov ?3",
-        "date": "2026-12-15T16:09:36.539129",
-        "tag": "Europe Echecs"
-      }
-    ],
-    "kalla_display": "Europe Echecs",
-    "datum": "2026-12-15T16:09:36.539129",
-    "hittad": "2026-12-16T16:10:37.310371"
-  },
-  {
-    "id": "db5f98af0a46",
+    "id": "a5971f5a0fb5",
     "status": "pending",
     "rubriker": [
       {
         "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/16/vm-i-lynsjakk-og-hurtigsjakk-2026-carlsen-spiller/",
-        "title": "VM i lynsjakk og hurtigsjakk 2026 – Carlsen spiller",
-        "date": "Wed, 16 Dec 2026 06:17:03 +0000",
+        "url": "https://bergensjakk.no/2026/12/17/hjelp-til-bokprosjektet-200-sjakknotter/",
+        "title": "Hjelp til bokprosjektet 200 Sjakknøtter",
+        "date": "Thu, 17 Dec 2026 07:22:03 +0000",
         "tag": "Bergensjakk",
-        "_rss_content": "Nå er det endelig bekreftet at GM Magnus Carlsen spiller årets VM i lynjakk og hurtigsjakk. Carlsen, som er regjerende mester i begge disipliner, har tidligere sagt at han hadde tenkt å delta. Likevel ble det ikke offisielt før denne uken. Det er mange sterke spillere på deltakerlisten i Åpen klasse, og vi kan bl.a. Les mer"
+        "_rss_content": "Norges Sjakkforbund trenger hjelp til bokprosjektet 200 Sjakknøtter: 200 Sjakknøtter! Kjære kretser og klubber i Norges Sjakkforbund! Sammen med Vigemostad og Bjørke lager vi bok. Det skal være en bok som er lavterskel for de som har lyst til å teste sjakk. Vi trenger flere oppgaver til boken, derfor håper vi dere kan være med Les mer"
       }
     ],
     "kalla_display": "Bergensjakk",
-    "datum": "Wed, 16 Dec 2026 06:17:03 +0000",
-    "hittad": "2026-12-16T16:10:37.310373"
+    "datum": "Thu, 17 Dec 2026 07:22:03 +0000",
+    "hittad": "2026-12-17T11:49:04.169770"
   },
   {
-    "id": "5979e5ed01f0",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/16/bergen-desemberhurtigsjakk-3-2026/",
-        "title": "Bergen Desemberhurtigsjakk 3-2026",
-        "date": "Wed, 16 Dec 2026 06:16:47 +0000",
-        "tag": "Bergensjakk",
-        "_rss_content": "Årets tredje og siste Desemberhurtigsjakk i Bergens Schakklub ble spilt tirsdag 15. desember 2026. Førsteplass gikk til Yngve G. Fossheim, som vant alle sine partier og endte på 6 poeng. CM Felix Wiger-Nordås på 5 poeng ble nummer to, fulgt av Navadeep Raja, Ingrid Skaslien og Erland Foshaug på 3&#189; poeng. Bergens Schakklub avslutter sesongen Les mer"
-      }
-    ],
-    "kalla_display": "Bergensjakk",
-    "datum": "Wed, 16 Dec 2026 06:16:47 +0000",
-    "hittad": "2026-12-16T16:10:37.310375"
-  },
-  {
-    "id": "f6957fab6858",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/15/norges-sjakkforbund-lanserer-nyhetsbrev-fra-januar-2027/",
-        "title": "Norges Sjakkforbund lanserer nyhetsbrev fra januar 2027",
-        "date": "Tue, 15 Dec 2026 09:00:56 +0000",
-        "tag": "Bergensjakk",
-        "_rss_content": "Norges Sjakkforbund lanserer et ukentlig nyhetsbrev på e-post med oppstart 1. januar 2027: Vi lanserer nyhetsbrev! Sjakk.no er den viktigste kilden til nyheter om det som skjer i norsk sjakk. Samtidig vet vi at ikke alle er innom nettsiden vår hver dag. Derfor har Facebook lenge vært en viktig kanal for å dele innhold og Les mer"
-      }
-    ],
-    "kalla_display": "Bergensjakk",
-    "datum": "Tue, 15 Dec 2026 09:00:56 +0000",
-    "hittad": "2026-12-16T16:10:37.310377"
-  },
-  {
-    "id": "58130b94ae7e",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/shevchenko-goes-public",
-        "title": "Shevchenko Goes Public",
-        "date": "Wed, 16 Dec 2026 15:40:46 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "ays after Sindarov named him his main second, Shevchenko publishes a public apology for the 2024 phone incident and thanks Sindarov."
-      }
-    ],
-    "kalla_display": "Chess News Network",
-    "datum": "Wed, 16 Dec 2026 15:40:46 GMT",
-    "hittad": "2026-12-16T16:10:37.310380"
-  },
-  {
-    "id": "12ffe90ca2b2",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/game-of-the-day-gm-aryan-tari-beats-gm-diego-flores",
-        "title": "Game of the Day: GM Aryan Tari Beats GM Diego Flores",
-        "date": "Wed, 16 Dec 2026 10:10:00 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "GM Aryan Tari beat GM Diego Flores in round 3, board 1 of the Magistral Szmetan-Giardelli 2026, winning in 43 moves."
-      }
-    ],
-    "kalla_display": "Chess News Network",
-    "datum": "Wed, 16 Dec 2026 10:10:00 GMT",
-    "hittad": "2026-12-16T16:10:37.310382"
-  },
-  {
-    "id": "20feed19b2f4",
+    "id": "322c1bcbcf38",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase España",
-        "url": "https://es.chessbase.com/post/torneo-san-andres-azkoitia-2026-final",
-        "title": "XXXI Torneo San Andrés: El MI Carlos Suárez se lleva la victoria",
-        "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+        "url": "https://es.chessbase.com/post/hondarribia-marlaxka-torneo-femenino-25n",
+        "title": "Hondarribia-Marlaxka: ajedrez, talento femenino e igualdad en torno al 25N",
+        "date": "Thu, 17 Dec 2026 08:00:00 GMT",
         "tag": "ChessBase España",
-        "_rss_content": "El maestro internacional Carlos Suárez se impuso en la 31.ª edición del Torneo de San Andrés, celebrado en Azkoitia, con 8½ puntos de 9 posibles. Enrique Tejedor obtuvo el segundo puesto gracias a su mejor desempate, mientras que Elisabet Ruiz encabezó la clasificación femenina. El tradicional certamen guipuzcoano reunió a jugadores de distintos niveles e incluyó un homenaje a J. M. Martínez Soria, habitual participante de 79 años."
+        "_rss_content": "Con motivo del Día Internacional para la Eliminación de la Violencia contra las Mujeres, el club Hondarribia-Marlaxka organizó en noviembre dos actividades dedicadas a la promoción del ajedrez femenino. La ajedrecista y escritora María Goñi Osácar ofreció una charla sobre literatura, ajedrez y memoria histórica, mientras que la décima edición de la Ttopara Femenina reunió a veinte jugadoras de distintas edades y niveles."
       }
     ],
     "kalla_display": "ChessBase España",
-    "datum": "Tue, 15 Dec 2026 08:00:00 GMT",
-    "hittad": "2026-12-16T16:10:37.310384"
+    "datum": "Thu, 17 Dec 2026 08:00:00 GMT",
+    "hittad": "2026-12-17T11:49:04.169777"
+  },
+  {
+    "id": "e89febcb9eef",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/mitos-y-realidades-1-uvencio-blanco",
+        "title": "La naturaleza del ajedrez: Mitos y realidades (I)",
+        "date": "Wed, 16 Dec 2026 09:30:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "¿Es el ajedrez un juego, un deporte, un arte o una ciencia? En una conferencia impartida en Caracas, en el marco del Campeonato Mundial Sub-20, Uvencio Blanco propuso revisar críticamente estas cuatro concepciones. En esta primera entrega, el autor examina las características lúdicas del ajedrez, repasa su evolución histórica como actividad competitiva y expone los argumentos que sustentan su reconocimiento como disciplina deportiva. | Imagen (IA): Uvencio Blanco"
+      }
+    ],
+    "kalla_display": "ChessBase España",
+    "datum": "Wed, 16 Dec 2026 09:30:00 GMT",
+    "hittad": "2026-12-17T11:49:04.169781"
   }
 ]
