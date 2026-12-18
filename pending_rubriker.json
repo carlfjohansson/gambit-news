@@ -1,5 +1,72 @@
 [
   {
+    "id": "fbafd176f7de",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/kirill-shevchenko-apologises",
+        "title": "Kirill Shevchenko apologises: \"I take full responsibility\"",
+        "date": "Thu, 17 Dec 2026 21:50:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Kirill Shevchenko has publicly apologised for concealing a mobile phone during the 2024 Spanish Team Championship, two months after completing the active part of his FIDE suspension. In a statement posted on X, he accepted responsibility for his conduct, discussed the personal difficulties he faced at the time and outlined his intention to return to competitive chess. He also thanked Javokhir Sindarov for including him in his successful World Championship preparation team. | Photo: European Chess Union"
+      },
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/kirill-shevchenko-disculpa",
+        "title": "Kirill Shevchenko presenta sus disculpas: «Asumo toda la responsabilidad»",
+        "date": "Thu, 17 Dec 2026 21:35:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "Kirill Shevchenko ha pedido disculpas públicamente por haber ocultado un teléfono móvil durante el Campeonato de España por Equipos de 2024, dos meses después de cumplir la parte efectiva de la sanción impuesta por la FIDE. En un comunicado publicado en X, asumió la responsabilidad por su conducta, abordó las dificultades personales que atravesaba en aquel momento y expresó su intención de regresar al ajedrez de competición. También agradeció a Javokhir Sindarov por haberlo incluido en el equipo de preparación que lo ayudó a conquistar el título mundial. | Foto: Unión Europea de Ajedrez"
+      }
+    ],
+    "kalla_display": "ChessBase + ChessBase España",
+    "datum": "Thu, 17 Dec 2026 21:50:00 GMT",
+    "hittad": "2026-12-18T11:30:02.888004"
+  },
+  {
+    "id": "fdb3fa0aa808",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen",
+        "title": "Speed Chess Championship live: Movahed challenges Carlsen",
+        "date": "Thu, 17 Dec 2026 14:45:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has surprised more than once in Blitz. But does he stand a chance against Carlsen? | Follow the match live with commentary from 15:00 CET (14:00 UTC, 9:00 am ET, 7:30 pm IST)."
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/carlsen-beats-movahed-14-7-in-the-speed-chess-championship",
+        "title": "Carlsen Beats Movahed 14-7 in the Speed Chess Championship",
+        "date": "Fri, 18 Dec 2026 10:59:54 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Carlsen beat teenager Sina Movahed 14-7 in the Speed Chess Championship Round of 16, though Movahed won the 3+1 segment. Abdusattorov is next."
+      }
+    ],
+    "kalla_display": "Chess News Network + ChessBase",
+    "datum": "Thu, 17 Dec 2026 14:45:00 GMT",
+    "hittad": "2026-12-18T11:30:02.888021"
+  },
+  {
+    "id": "64b494d20592",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/speed-chess-championship-live-keymer-vs-abdusattorov",
+        "title": "Speed Chess Championship live: Keymer vs Abdusattorov",
+        "date": "Thu, 17 Dec 2026 18:30:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Vincent Keymer and Nodirbek Abdusattorov are among the world's best players and have faced each other many times. Now they meet online in the round of 16 of the Speed Chess Championship. Can Keymer win against the former World Rapid Champion? | Follow the match live with commentary from 18:45 CET (17:45 UTC, 12:45 pm ET, 11:15 pm IST)."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Thu, 17 Dec 2026 18:30:00 GMT",
+    "hittad": "2026-12-18T11:30:02.888028"
+  },
+  {
     "id": "3bafdafa2829",
     "status": "pending",
     "rubriker": [
@@ -14,7 +81,24 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Wed, 16 Dec 2026 22:05:00 GMT",
-    "hittad": "2026-12-17T11:49:04.169733"
+    "hittad": "2026-12-18T11:30:02.888034"
+  },
+  {
+    "id": "b0ac55fec575",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettan/2026/12/nu-ar-schackcykeln-till-salu/?utm_source=rss&utm_medium=rss&utm_campaign=nu-ar-schackcykeln-till-salu",
+        "title": "Nu är ”Schackcykeln” till salu",
+        "date": "Fri, 18 Dec 2026 08:23:18 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "I somras så åkte en “Schackcykel”, en ombyggd cargo bike, runt i Trelleborg. Och besökte parker och torg, stränder och bostadsområden. Det blev succé. Och nu är schackcykeln till salu. [&#8230;] Inlägget Nu är &#8221;Schackcykeln&#8221; till salu dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Fri, 18 Dec 2026 08:23:18 +0000",
+    "hittad": "2026-12-18T11:30:02.888040"
   },
   {
     "id": "6d00c587642a",
@@ -31,28 +115,23 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Thu, 17 Dec 2026 09:40:28 +0000",
-    "hittad": "2026-12-17T11:49:04.169748"
+    "hittad": "2026-12-18T11:30:02.888046"
   },
   {
-    "id": "0f369373471d",
+    "id": "a73d4bd64120",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/sindarov-beats-caruana-at-the-speed-chess-championships-2026",
-        "title": "SpotlightTop storySagar Shah·33 minutes agoSix days after becoming World Champion, Javokhir Sindarov beats Fabiano Caruana 13.5-8.5",
-        "date": "2026-12-16T11:48:00.990278",
+        "url": "https://www.chessbase.in/news/kheerthi-ganta-becomes-latest-woman-international-master",
+        "title": "SpotlightTop storyRasika Ratnaparkhi·3 hours agoKheerthi Ganta becomes India's latest Woman International Master",
+        "date": "2026-12-17T11:29:02.615384",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-16T11:48:00.990278",
-    "hittad": "2026-12-17T11:49:04.169753",
-    "liknar": {
-      "titel": "Sindarov ny världsmästare – Genève firade historisk match",
-      "url": "https://gambit.se/?p=4304",
-      "datum": "2026-12-14"
-    }
+    "datum": "2026-12-17T11:29:02.615384",
+    "hittad": "2026-12-18T11:30:02.888052"
   },
   {
     "id": "465f0f412ec1",
@@ -62,13 +141,34 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-12-16T11:48:00.990455",
+        "date": "2026-12-17T11:29:02.615660",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-16T11:48:00.990455",
-    "hittad": "2026-12-17T11:49:04.169758"
+    "datum": "2026-12-17T11:29:02.615660",
+    "hittad": "2026-12-18T11:30:02.888062"
+  },
+  {
+    "id": "394d348d197a",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/magnus-carlsen-defendra-ses-deux-titres-aux-mondiaux-de-rapide-et-blitz-firouzja-absent-10191.html",
+        "title": "Magnus Carlsen défendra ses deux titres aux Mondiaux de rapide et blitz, Firouzja absent",
+        "date": "2026-12-17T11:29:13.945464",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-17T11:29:13.945464",
+    "hittad": "2026-12-18T11:30:02.888069",
+    "liknar": {
+      "titel": "Carlsen klar för VM i snabbschack och blixt i Istanbul",
+      "url": "https://gambit.se/?p=4308",
+      "datum": "2026-12-17"
+    }
   },
   {
     "id": "0e00c72da9a3",
@@ -85,7 +185,7 @@
     ],
     "kalla_display": "TWIC",
     "datum": "Wed Dec 16 21:43:00 2026",
-    "hittad": "2026-12-17T11:49:04.169762"
+    "hittad": "2026-12-18T11:30:02.888075"
   },
   {
     "id": "6c227bc2c1ef",
@@ -102,7 +202,24 @@
     ],
     "kalla_display": "TWIC",
     "datum": "Tue Dec 15 21:53:00 2026",
-    "hittad": "2026-12-17T11:49:04.169766"
+    "hittad": "2026-12-18T11:30:02.888080"
+  },
+  {
+    "id": "fc9503fd860c",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/18/sotra-sk-klubbmesterskapet-i-lynsjakk-2026/",
+        "title": "Sotra SK Klubbmesterskapet i lynsjakk 2026",
+        "date": "Fri, 18 Dec 2026 09:01:02 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Sotra Sjakklubb arrangerte klubbmesterskap i lynsjakk torsdag 17. desember 2026. Den innledende turneringen var åpen for spillere fra alle klubber. Etter 10 runder gikk de fire beste medlemmene i Sotra Sjakklubb videre til cupspill om tittelen. Kvalifiseringen ble vunnet av Sigur H. Myny fra Søråshøgda med 8&#189; poeng foran CM Felix Wiger-Nordås fra Bergens med Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Fri, 18 Dec 2026 09:01:02 +0000",
+    "hittad": "2026-12-18T11:30:02.888085"
   },
   {
     "id": "a5971f5a0fb5",
@@ -119,7 +236,58 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Thu, 17 Dec 2026 07:22:03 +0000",
-    "hittad": "2026-12-17T11:49:04.169770"
+    "hittad": "2026-12-18T11:30:02.888090"
+  },
+  {
+    "id": "7d2aa602d44b",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/ukrainian-chess-federation-calls-for-fide-to-remove-pavel-kolobkov",
+        "title": "Ukrainian Chess Federation Calls for FIDE to Remove Pavel Kolobkov",
+        "date": "Thu, 17 Dec 2026 21:20:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "In two letters citing new EU sanctions, Ukraine’s federation asks FIDE to replace its vice president and the ECU to review Moldova delegate Victor Bologan’s eligibility."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Thu, 17 Dec 2026 21:20:00 GMT",
+    "hittad": "2026-12-18T11:30:02.888094"
+  },
+  {
+    "id": "c9374d70357c",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/carlsen-vs-sindarov-the-true-world-championship",
+        "title": "Carlsen vs Sindarov – The True World Championship",
+        "date": "Thu, 17 Dec 2026 13:02:30 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "A $50M Carlsen-Sindarov match is only a Guardian column so far. Sindarov says he's \"always ready\", but no deal, sponsor or Carlsen reply is known."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Thu, 17 Dec 2026 13:02:30 GMT",
+    "hittad": "2026-12-18T11:30:02.888099"
+  },
+  {
+    "id": "0539fd827b43",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/rosenstein-hits-back-at-st-ttinger-over-ecu-sponsorship",
+        "title": "Rosenstein Hits Back at Stöttinger Over ECU Sponsorship",
+        "date": "Thu, 17 Dec 2026 12:33:01 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Stöttinger asks if Rosenstein's €1M ECU sponsorship is off, citing a rumour. Rosenstein says the ECU never told him and questions Stöttinger's Freedom ties."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Thu, 17 Dec 2026 12:33:01 GMT",
+    "hittad": "2026-12-18T11:30:02.888104"
   },
   {
     "id": "322c1bcbcf38",
@@ -136,7 +304,7 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Thu, 17 Dec 2026 08:00:00 GMT",
-    "hittad": "2026-12-17T11:49:04.169777"
+    "hittad": "2026-12-18T11:30:02.888109"
   },
   {
     "id": "e89febcb9eef",
@@ -153,6 +321,6 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Wed, 16 Dec 2026 09:30:00 GMT",
-    "hittad": "2026-12-17T11:49:04.169781"
+    "hittad": "2026-12-18T11:30:02.888113"
   }
 ]
