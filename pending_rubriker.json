@@ -1,5 +1,28 @@
 [
   {
+    "id": "5143227b8e58",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase India",
+        "url": "https://www.chessbase.in/news/chola-chess-supports-six-of-indias-rising-chess-stars",
+        "title": "SpotlightTop storyJyotsna Bhushan·3 hours agoChola Chess Supports Six of India’s Rising Chess Stars",
+        "date": "2026-12-18T10:53:57.478185",
+        "tag": "ChessBase India"
+      },
+      {
+        "source": "ChessBase India",
+        "url": "https://www.chessbase.in/news/category/organisation-policy",
+        "title": "175 storiesOrganisation & PolicyChola Chess Supports Six of India’s Rising Chess Stars",
+        "date": "2026-12-18T10:53:57.478459",
+        "tag": "ChessBase India"
+      }
+    ],
+    "kalla_display": "ChessBase India",
+    "datum": "2026-12-18T10:53:57.478185",
+    "hittad": "2026-12-19T10:55:04.811775"
+  },
+  {
     "id": "fbafd176f7de",
     "status": "pending",
     "rubriker": [
@@ -22,10 +45,10 @@
     ],
     "kalla_display": "ChessBase + ChessBase España",
     "datum": "Thu, 17 Dec 2026 21:50:00 GMT",
-    "hittad": "2026-12-18T11:30:02.888004"
+    "hittad": "2026-12-19T10:55:04.811797"
   },
   {
-    "id": "fdb3fa0aa808",
+    "id": "e0b632dd47d7",
     "status": "pending",
     "rubriker": [
       {
@@ -37,6 +60,14 @@
         "_rss_content": "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has surprised more than once in Blitz. But does he stand a chance against Carlsen? | Follow the match live with commentary from 15:00 CET (14:00 UTC, 9:00 am ET, 7:30 pm IST)."
       },
       {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/18/speed-chess-championship-2026-carlsen-til-kvartfinale/",
+        "title": "Speed Chess Championship 2026 – Carlsen til kvartfinale",
+        "date": "Fri, 18 Dec 2026 11:58:19 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "GM Magnus Carlsen (2867) er klar for kvartfinalen i Chess.com sitt Speed Chess Championship 2026. I åttendedelsfinalen torsdag 17. desember ble det seier 14-7 mot GM Sina Movahed (IRI 2524). Det ble først spilt 75 minutter lynsjakk med betenkningstid 5+1. Her var Carlsen helt overlegen, og vant hele 6&#189;-&#189;. Men Movahed slo tilbake i den Les mer"
+      },
+      {
         "source": "Chess News Network",
         "url": "https://chessnewsnetwork.com/article/carlsen-beats-movahed-14-7-in-the-speed-chess-championship",
         "title": "Carlsen Beats Movahed 14-7 in the Speed Chess Championship",
@@ -45,9 +76,68 @@
         "_rss_content": "Carlsen beat teenager Sina Movahed 14-7 in the Speed Chess Championship Round of 16, though Movahed won the 3+1 segment. Abdusattorov is next."
       }
     ],
-    "kalla_display": "Chess News Network + ChessBase",
+    "kalla_display": "Bergensjakk + Chess News Network + ChessBase",
     "datum": "Thu, 17 Dec 2026 14:45:00 GMT",
-    "hittad": "2026-12-18T11:30:02.888021"
+    "hittad": "2026-12-19T10:55:04.811808"
+  },
+  {
+    "id": "fe33aab1ec3a",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/speed-chess-championship-live-carlsen-vs-abdusattorov",
+        "title": "Speed Chess Championship live: Carlsen vs Abdusattorov",
+        "date": "Fri, 18 Dec 2026 18:15:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Magnus Carlsen has already won the Speed Chess Championship five times. On his way to a sixth title, he faces Nodirbek Abdusattorov in the quarterfinals, after the Uzbek grandmaster knocked out Vincent Keymer. Whenever Carlsen enters a chess tournament, regardless of the time control or format, he is the favourite. However, his dominance no longer seems quite as absolute as it once was, and Abdusattorov might well spring a surprise. | Follow the match live with commentary from 18:30 CET (17:30 UTC, 12:30 ET, 23:00 IST)."
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/19/speed-chess-championship-2026-carlsen-til-semifinale/",
+        "title": "Speed Chess Championship 2026 – Carlsen til semifinale",
+        "date": "Sat, 19 Dec 2026 06:00:44 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "GM Magnus Carlsen (2867) vant 12&#189;-10&#189; mot GM Nodirbek Abdusattorov (UZB 2787) i kvartfinalen i Chess.com sitt Speed Chess Championship 2026. Det var en jevn match som ikke ble avgjort før helt mot slutten. Som vanlig startet man med 75 minutter lynsjakk med betenkningstid 5+1. Abdusattorov tok ledelsen med seier i første parti, men etter Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk + ChessBase",
+    "datum": "Fri, 18 Dec 2026 18:15:00 GMT",
+    "hittad": "2026-12-19T10:55:04.811815"
+  },
+  {
+    "id": "5e2b0297b092",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/gashimov-memorial-2026-preview",
+        "title": "Niemann and Erdogmus among six contenders at Gashimov Memorial",
+        "date": "Sat, 19 Dec 2026 06:10:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The 12th edition of the Vugar Gashimov Memorial takes place on 19–21 December in Shusha, Azerbaijan. Six grandmasters, with an average age of 21, will compete in a combined rapid and blitz tournament. Hans Niemann heads the field in both rating lists, while Iran's Amin Tabatabaei, India's Raunak Sadhwani and 15-year-old Turkish star Yagiz Kaan Erdogmus are also in the mix. Aydin Suleymanli and Mahammad Muradli will represent the host country. | Photo: Devansh Singh / ChessBase India"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Sat, 19 Dec 2026 06:10:00 GMT",
+    "hittad": "2026-12-19T10:55:04.811820"
+  },
+  {
+    "id": "6cf3f64c5f43",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/speed-chess-ch-2026-round-of-16",
+        "title": "Speed Chess Championship: Carlsen, Sindarov and Abdusattorov advance",
+        "date": "Fri, 18 Dec 2026 15:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The recently crowned world champion Javokhir Sindarov defeated Fabiano Caruana 13½–8½ in the Speed Chess Championship, winning all three segments of their match to set up a quarterfinal encounter with Alireza Firouzja. Magnus Carlsen also advanced with a 14–7 victory over 16-year-old Sina Movahed, while Nodirbek Abdusattorov beat Vincent Keymer by a score of 16½–7½. Carlsen and Abdusattorov face each other on Friday, with the final stages scheduled to take place in London in February. | Photo: Nils Rohde / ChessBase"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Fri, 18 Dec 2026 15:00:00 GMT",
+    "hittad": "2026-12-19T10:55:04.811825"
   },
   {
     "id": "64b494d20592",
@@ -64,7 +154,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Thu, 17 Dec 2026 18:30:00 GMT",
-    "hittad": "2026-12-18T11:30:02.888028"
+    "hittad": "2026-12-19T10:55:04.811830"
   },
   {
     "id": "3bafdafa2829",
@@ -81,7 +171,29 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Wed, 16 Dec 2026 22:05:00 GMT",
-    "hittad": "2026-12-18T11:30:02.888034"
+    "hittad": "2026-12-19T10:55:04.811839"
+  },
+  {
+    "id": "aa9f89579b60",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/nils-laddar-for-blixt-och-snabb-vm-i-istanbul/?utm_source=rss&utm_medium=rss&utm_campaign=nils-laddar-for-blixt-och-snabb-vm-i-istanbul",
+        "title": "Nils laddar för blixt- och snabb-VM i Istanbul",
+        "date": "Sat, 19 Dec 2026 08:19:26 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Sverigeettan Nils Grandelius kommer att spela VM i blixt och snabbschack i Istanbul, Turkiet i mellandagarna den 26 &#8211; 30 december. Han har redan &#8221;värmt upp&#8221; genom att spela EM [&#8230;] Inlägget Nils laddar för blixt- och snabb-VM i Istanbul dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Sat, 19 Dec 2026 08:19:26 +0000",
+    "hittad": "2026-12-19T10:55:04.811846",
+    "liknar": {
+      "titel": "Carlsen klar för VM i snabbschack och blixt i Istanbul",
+      "url": "https://gambit.se/?p=4308",
+      "datum": "2026-12-17"
+    }
   },
   {
     "id": "b0ac55fec575",
@@ -98,7 +210,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 18 Dec 2026 08:23:18 +0000",
-    "hittad": "2026-12-18T11:30:02.888040"
+    "hittad": "2026-12-19T10:55:04.811851"
   },
   {
     "id": "6d00c587642a",
@@ -115,39 +227,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Thu, 17 Dec 2026 09:40:28 +0000",
-    "hittad": "2026-12-18T11:30:02.888046"
-  },
-  {
-    "id": "a73d4bd64120",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/kheerthi-ganta-becomes-latest-woman-international-master",
-        "title": "SpotlightTop storyRasika Ratnaparkhi·3 hours agoKheerthi Ganta becomes India's latest Woman International Master",
-        "date": "2026-12-17T11:29:02.615384",
-        "tag": "ChessBase India"
-      }
-    ],
-    "kalla_display": "ChessBase India",
-    "datum": "2026-12-17T11:29:02.615384",
-    "hittad": "2026-12-18T11:30:02.888052"
-  },
-  {
-    "id": "465f0f412ec1",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/category/organisation-policy",
-        "title": "174 storiesOrganisation & PolicyYohan Yadav Tarala and Jihan Shah win the 7th Edition of Pursue Your Chess Scholarship",
-        "date": "2026-12-17T11:29:02.615660",
-        "tag": "ChessBase India"
-      }
-    ],
-    "kalla_display": "ChessBase India",
-    "datum": "2026-12-17T11:29:02.615660",
-    "hittad": "2026-12-18T11:30:02.888062"
+    "hittad": "2026-12-19T10:55:04.811856"
   },
   {
     "id": "394d348d197a",
@@ -157,18 +237,13 @@
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/magnus-carlsen-defendra-ses-deux-titres-aux-mondiaux-de-rapide-et-blitz-firouzja-absent-10191.html",
         "title": "Magnus Carlsen défendra ses deux titres aux Mondiaux de rapide et blitz, Firouzja absent",
-        "date": "2026-12-17T11:29:13.945464",
+        "date": "2026-12-18T10:54:09.650614",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-12-17T11:29:13.945464",
-    "hittad": "2026-12-18T11:30:02.888069",
-    "liknar": {
-      "titel": "Carlsen klar för VM i snabbschack och blixt i Istanbul",
-      "url": "https://gambit.se/?p=4308",
-      "datum": "2026-12-17"
-    }
+    "datum": "2026-12-18T10:54:09.650614",
+    "hittad": "2026-12-19T10:55:04.811860"
   },
   {
     "id": "0e00c72da9a3",
@@ -185,7 +260,7 @@
     ],
     "kalla_display": "TWIC",
     "datum": "Wed Dec 16 21:43:00 2026",
-    "hittad": "2026-12-18T11:30:02.888075"
+    "hittad": "2026-12-19T10:55:04.811865"
   },
   {
     "id": "6c227bc2c1ef",
@@ -202,7 +277,24 @@
     ],
     "kalla_display": "TWIC",
     "datum": "Tue Dec 15 21:53:00 2026",
-    "hittad": "2026-12-18T11:30:02.888080"
+    "hittad": "2026-12-19T10:55:04.811869"
+  },
+  {
+    "id": "dbfe29232cd2",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/18/kort-nyt-uge-51-5/?utm_source=rss&utm_medium=rss&utm_campaign=kort-nyt-uge-51-5",
+        "title": "Kort Nyt uge 51",
+        "date": "Fri, 18 Dec 2026 20:51:01 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "GM Allan Stig Rasmussen vandt ROMA CITTA&#8217; APERTA &#8211; 7° International Chess Festival 2026 med 7 point af 9 mulige. FM Mikkel Vinh Løftgaard havde også en fin turnering og scorede 6½ point som nummer 8. Resultater: https://s3.chess-results.com/tnr1523734.aspx?lan=1&#38;art=1&#38;fed=DEN&#38;flag=30&#38;SNode=S0Turneringens hjemmeside: https://vesus.org/tournament/Lgw2aYq8 Som vi tidligere har skrevet bliver den 28. december bliver en stor hurtigskak-dag. Hele tre [&#8230;]"
+      }
+    ],
+    "kalla_display": "Dansk Skak Union",
+    "datum": "Fri, 18 Dec 2026 20:51:01 +0000",
+    "hittad": "2026-12-19T10:55:04.811874"
   },
   {
     "id": "fc9503fd860c",
@@ -219,7 +311,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Fri, 18 Dec 2026 09:01:02 +0000",
-    "hittad": "2026-12-18T11:30:02.888085"
+    "hittad": "2026-12-19T10:55:04.811878"
   },
   {
     "id": "a5971f5a0fb5",
@@ -236,7 +328,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Thu, 17 Dec 2026 07:22:03 +0000",
-    "hittad": "2026-12-18T11:30:02.888090"
+    "hittad": "2026-12-19T10:55:04.811882"
   },
   {
     "id": "7d2aa602d44b",
@@ -253,7 +345,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Thu, 17 Dec 2026 21:20:00 GMT",
-    "hittad": "2026-12-18T11:30:02.888094"
+    "hittad": "2026-12-19T10:55:04.811887"
   },
   {
     "id": "c9374d70357c",
@@ -270,7 +362,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Thu, 17 Dec 2026 13:02:30 GMT",
-    "hittad": "2026-12-18T11:30:02.888099"
+    "hittad": "2026-12-19T10:55:04.811891"
   },
   {
     "id": "0539fd827b43",
@@ -287,7 +379,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Thu, 17 Dec 2026 12:33:01 GMT",
-    "hittad": "2026-12-18T11:30:02.888104"
+    "hittad": "2026-12-19T10:55:04.811896"
   },
   {
     "id": "322c1bcbcf38",
@@ -304,7 +396,7 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Thu, 17 Dec 2026 08:00:00 GMT",
-    "hittad": "2026-12-18T11:30:02.888109"
+    "hittad": "2026-12-19T10:55:04.811900"
   },
   {
     "id": "e89febcb9eef",
@@ -321,6 +413,6 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Wed, 16 Dec 2026 09:30:00 GMT",
-    "hittad": "2026-12-18T11:30:02.888113"
+    "hittad": "2026-12-19T10:55:04.811904"
   }
 ]
