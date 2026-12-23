@@ -1,53 +1,28 @@
 [
   {
-    "id": "7a3b6fdc433c",
+    "id": "bbb76332793c",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup",
-        "title": "So and Erigaisi join Wijk aan Zee field as Sindarov and Firouzja withdraw",
-        "date": "Sat, 19 Dec 2026 20:45:00 GMT",
+        "url": "https://en.chessbase.com/post/speed-chess-ch-2026-qf-underdogs",
+        "title": "Speed Chess Championship: Sindarov beats Firouzja, Nihal stuns Nakamura",
+        "date": "Wed, 23 Dec 2026 04:25:00 GMT",
         "tag": "ChessBase",
-        "_rss_content": "The Masters lineup for the 89th Tata Steel Chess Tournament has been finalised following the withdrawal of newly crowned world champion Javokhir Sindarov and Alireza Firouzja. Wesley So, Arjun Erigaisi (pictured) and Parham Maghsoodloo have joined the field, filling the two vacated places and the spot left open in November. Defending champion Nodirbek Abdusattorov, Vincent Keymer, Anish Giri and Levon Aronian are among those set to compete in Wijk aan Zee in January. | Photo: Nils Rohde / ChessBase"
+        "_rss_content": "Nihal Sarin (pictured) and Javokhir Sindarov defeated Hikaru Nakamura and Alireza Firouzja respectively to grab the last two spots in the semifinals of the Speed Chess Championship. Nihal won both blitz sections against five-time champion Nakamura, while Sindarov, making his debut in the competition, remarkably outscored Firouzja in all three sections. In February, Nihal will face Magnus Carlsen and Sindarov will take on Denis Lazavik in London. | Photo: Nils Rohde / ChessBase"
       },
       {
-        "source": "ChessBase España",
-        "url": "https://es.chessbase.com/post/tata-steel-chess-2027-participantes",
-        "title": "So y Erigaisi se incorporan al torneo de Wijk aan Zee tras las bajas de Sindarov y Firouzja",
-        "date": "Sat, 19 Dec 2026 19:40:00 GMT",
-        "tag": "ChessBase España",
-        "_rss_content": "La lista de participantes del torneo Masters de la 89.ª edición del Tata Steel Chess ya está completa tras las bajas del recién coronado campeón mundial Javokhir Sindarov y de Alireza Firouzja. Wesley So, Arjun Erigaisi (en la foto) y Parham Maghsoodloo se han incorporado al plantel para cubrir las dos bajas y la plaza que había quedado vacante en noviembre. El vigente campeón, Nodirbek Abdusattorov, Vincent Keymer, Anish Giri y Levon Aronian figuran entre los jugadores que competirán en Wijk aan Zee en enero. | Foto: Nils Rohde / ChessBase"
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/nihal-and-sindarov-stun-nakamura-and-firouzja-at-speed-chess",
+        "title": "Nihal and Sindarov Stun Nakamura and Firouzja at Speed Chess",
+        "date": "Tue, 22 Dec 2026 11:25:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Nihal knocked out Nakamura 11.5-9.5 and Sindarov beat Firouzja 14-8. London semifinals: Carlsen v Nihal and Sindarov v Lazavik."
       }
     ],
-    "kalla_display": "ChessBase + ChessBase España",
-    "datum": "Sat, 19 Dec 2026 20:45:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854357"
-  },
-  {
-    "id": "fbafd176f7de",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/kirill-shevchenko-apologises",
-        "title": "Kirill Shevchenko apologises: \"I take full responsibility\"",
-        "date": "Thu, 17 Dec 2026 21:50:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Kirill Shevchenko has publicly apologised for concealing a mobile phone during the 2024 Spanish Team Championship, two months after completing the active part of his FIDE suspension. In a statement posted on X, he accepted responsibility for his conduct, discussed the personal difficulties he faced at the time and outlined his intention to return to competitive chess. He also thanked Javokhir Sindarov for including him in his successful World Championship preparation team. | Photo: European Chess Union"
-      },
-      {
-        "source": "ChessBase España",
-        "url": "https://es.chessbase.com/post/kirill-shevchenko-disculpa",
-        "title": "Kirill Shevchenko presenta sus disculpas: «Asumo toda la responsabilidad»",
-        "date": "Thu, 17 Dec 2026 21:35:00 GMT",
-        "tag": "ChessBase España",
-        "_rss_content": "Kirill Shevchenko ha pedido disculpas públicamente por haber ocultado un teléfono móvil durante el Campeonato de España por Equipos de 2024, dos meses después de cumplir la parte efectiva de la sanción impuesta por la FIDE. En un comunicado publicado en X, asumió la responsabilidad por su conducta, abordó las dificultades personales que atravesaba en aquel momento y expresó su intención de regresar al ajedrez de competición. También agradeció a Javokhir Sindarov por haberlo incluido en el equipo de preparación que lo ayudó a conquistar el título mundial. | Foto: Unión Europea de Ajedrez"
-      }
-    ],
-    "kalla_display": "ChessBase + ChessBase España",
-    "datum": "Thu, 17 Dec 2026 21:50:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854375"
+    "kalla_display": "Chess News Network + ChessBase",
+    "datum": "Wed, 23 Dec 2026 04:25:00 GMT",
+    "hittad": "2026-12-23T12:31:34.663182"
   },
   {
     "id": "ca95d7b78521",
@@ -80,7 +55,107 @@
     ],
     "kalla_display": "Bergensjakk + ChessBase",
     "datum": "Sat, 19 Dec 2026 16:20:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854387"
+    "hittad": "2026-12-23T12:31:34.663202"
+  },
+  {
+    "id": "fdb3fa0aa808",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen",
+        "title": "Speed Chess Championship live: Movahed challenges Carlsen",
+        "date": "Thu, 17 Dec 2026 14:45:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has surprised more than once in Blitz. But does he stand a chance against Carlsen? | Follow the match live with commentary from 15:00 CET (14:00 UTC, 9:00 am ET, 7:30 pm IST)."
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/carlsen-beats-movahed-14-7-in-the-speed-chess-championship",
+        "title": "Carlsen Beats Movahed 14-7 in the Speed Chess Championship",
+        "date": "Fri, 18 Dec 2026 10:59:54 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Carlsen beat teenager Sina Movahed 14-7 in the Speed Chess Championship Round of 16, though Movahed won the 3+1 segment. Abdusattorov is next."
+      }
+    ],
+    "kalla_display": "Chess News Network + ChessBase",
+    "datum": "Thu, 17 Dec 2026 14:45:00 GMT",
+    "hittad": "2026-12-23T12:31:34.663212"
+  },
+  {
+    "id": "7a3b6fdc433c",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/tata-steel-chess-2027-lineup",
+        "title": "So and Erigaisi join Wijk aan Zee field as Sindarov and Firouzja withdraw",
+        "date": "Sat, 19 Dec 2026 20:45:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The Masters lineup for the 89th Tata Steel Chess Tournament has been finalised following the withdrawal of newly crowned world champion Javokhir Sindarov and Alireza Firouzja. Wesley So, Arjun Erigaisi (pictured) and Parham Maghsoodloo have joined the field, filling the two vacated places and the spot left open in November. Defending champion Nodirbek Abdusattorov, Vincent Keymer, Anish Giri and Levon Aronian are among those set to compete in Wijk aan Zee in January. | Photo: Nils Rohde / ChessBase"
+      },
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/tata-steel-chess-2027-participantes",
+        "title": "So y Erigaisi se incorporan al torneo de Wijk aan Zee tras las bajas de Sindarov y Firouzja",
+        "date": "Sat, 19 Dec 2026 19:40:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "La lista de participantes del torneo Masters de la 89.ª edición del Tata Steel Chess ya está completa tras las bajas del recién coronado campeón mundial Javokhir Sindarov y de Alireza Firouzja. Wesley So, Arjun Erigaisi (en la foto) y Parham Maghsoodloo se han incorporado al plantel para cubrir las dos bajas y la plaza que había quedado vacante en noviembre. El vigente campeón, Nodirbek Abdusattorov, Vincent Keymer, Anish Giri y Levon Aronian figuran entre los jugadores que competirán en Wijk aan Zee en enero. | Foto: Nils Rohde / ChessBase"
+      }
+    ],
+    "kalla_display": "ChessBase + ChessBase España",
+    "datum": "Sat, 19 Dec 2026 20:45:00 GMT",
+    "hittad": "2026-12-23T12:31:34.663219"
+  },
+  {
+    "id": "fbafd176f7de",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/kirill-shevchenko-apologises",
+        "title": "Kirill Shevchenko apologises: \"I take full responsibility\"",
+        "date": "Thu, 17 Dec 2026 21:50:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Kirill Shevchenko has publicly apologised for concealing a mobile phone during the 2024 Spanish Team Championship, two months after completing the active part of his FIDE suspension. In a statement posted on X, he accepted responsibility for his conduct, discussed the personal difficulties he faced at the time and outlined his intention to return to competitive chess. He also thanked Javokhir Sindarov for including him in his successful World Championship preparation team. | Photo: European Chess Union"
+      },
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/kirill-shevchenko-disculpa",
+        "title": "Kirill Shevchenko presenta sus disculpas: «Asumo toda la responsabilidad»",
+        "date": "Thu, 17 Dec 2026 21:35:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "Kirill Shevchenko ha pedido disculpas públicamente por haber ocultado un teléfono móvil durante el Campeonato de España por Equipos de 2024, dos meses después de cumplir la parte efectiva de la sanción impuesta por la FIDE. En un comunicado publicado en X, asumió la responsabilidad por su conducta, abordó las dificultades personales que atravesaba en aquel momento y expresó su intención de regresar al ajedrez de competición. También agradeció a Javokhir Sindarov por haberlo incluido en el equipo de preparación que lo ayudó a conquistar el título mundial. | Foto: Unión Europea de Ajedrez"
+      }
+    ],
+    "kalla_display": "ChessBase + ChessBase España",
+    "datum": "Thu, 17 Dec 2026 21:50:00 GMT",
+    "hittad": "2026-12-23T12:31:34.663226"
+  },
+  {
+    "id": "0f837e665be8",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/chessnews/events/13th-sunway-sitges-2026",
+        "title": "13th Sunway Sitges 2026 - Games and results",
+        "date": "Tue Dec 15 21:53:00 2026",
+        "tag": "TWIC",
+        "_rss_content": "The 13th Sunway Sitges Chess Festival takes place in Sitges, Spain, 12th to 22nd December 2026. The main event is a 10 round Swiss. Top seeds: Brandon Jacobson, Jules Moussard, Maxime Lagarde, Volodymyr Vetoshko, David Gavrilescu and Yannay Ben Ari. Last year Mahdi Gholami Orimi beat Josep Manuel Lopez Martinez in a blitz play-off after both scored 8/10. Lopez Martinez is back this year, as is Moussard, who finished third."
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/23/sunway-sitges-international-chess-festival-2026/",
+        "title": "Sunway Sitges International Chess Festival 2026",
+        "date": "Wed, 23 Dec 2026 08:07:17 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Spanske Sunway Sitges International Chess Festival ble spilt i Sitges like sør for Barcelona 12-22. desember 2026. Det var 297 deltakere som spilte 10 runder langsjakk. A-gruppen ble vunnet av den høyest ratede spilleren, GM Brandon Jacobson (USA 2631) med 9 poeng. GM Volodymyr Vetoshko (UKR 2519) på 8 poeng tok andreplassen, fulgt av IM Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk + TWIC",
+    "datum": "Tue Dec 15 21:53:00 2026",
+    "hittad": "2026-12-23T12:31:34.663232"
   },
   {
     "id": "c45b5d183379",
@@ -105,40 +180,74 @@
     ],
     "kalla_display": "Bergensjakk + TWIC",
     "datum": "Wed Dec 16 21:43:00 2026",
-    "hittad": "2026-12-22T12:52:31.854396"
+    "hittad": "2026-12-23T12:31:34.663239"
   },
   {
-    "id": "e0b632dd47d7",
+    "id": "395f651ca91e",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen",
-        "title": "Speed Chess Championship live: Movahed challenges Carlsen",
-        "date": "Thu, 17 Dec 2026 14:45:00 GMT",
+        "url": "https://en.chessbase.com/post/speed-chess-championship-live-sindarov-vs-firouzja",
+        "title": "Speed Chess Championship live: Sindarov vs Firouzja",
+        "date": "Mon, 21 Dec 2026 17:30:00 GMT",
         "tag": "ChessBase",
-        "_rss_content": "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has surprised more than once in Blitz. But does he stand a chance against Carlsen? | Follow the match live with commentary from 15:00 CET (14:00 UTC, 9:00 am ET, 7:30 pm IST)."
+        "_rss_content": "Recently crowned world chess champion Javokhir Sindarov faces blitz and bullet specialist Alireza Firouzja in the quarterfinals of the Speed Chess Championship. The winner will face Denis Lazavik in the semis, which are set to take place on 5-7 February in London. | Follow the match live with commentary from 19:30 CET (18:30 UTC, 13:30 ET, 0:00 IST)."
+      },
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/speed-chess-championship-live-nakamura-vs-nihal",
+        "title": "Speed Chess Championship live: Nakamura vs Nihal",
+        "date": "Mon, 21 Dec 2026 15:45:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Hikaru Nakamura has already won the Speed Chess Championship five times and, as one of the world's best online blitz players, is the favourite in his quarterfinal match against Nihal Sarin. However, Nihal is himself a renowned blitz specialist and an excellent bullet player - perhaps he can spring a surprise. The winner will qualify for the semifinals, which will take place in London on 5 February 2027. | Follow the match live with commentary from 16:00 CET (15:00 UTC, 10:00 ET, 20:30 IST)."
       },
       {
         "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/18/speed-chess-championship-2026-carlsen-til-kvartfinale/",
-        "title": "Speed Chess Championship 2026 – Carlsen til kvartfinale",
-        "date": "Fri, 18 Dec 2026 11:58:19 +0000",
+        "url": "https://bergensjakk.no/2026/12/22/speed-chess-championship-2026-semifinalistene-klare/",
+        "title": "Speed Chess Championship 2026 – Semifinalistene klare",
+        "date": "Tue, 22 Dec 2026 05:58:59 +0000",
         "tag": "Bergensjakk",
-        "_rss_content": "GM Magnus Carlsen (2867) er klar for kvartfinalen i Chess.com sitt Speed Chess Championship 2026. I åttendedelsfinalen torsdag 17. desember ble det seier 14-7 mot GM Sina Movahed (IRI 2524). Det ble først spilt 75 minutter lynsjakk med betenkningstid 5+1. Her var Carlsen helt overlegen, og vant hele 6&#189;-&#189;. Men Movahed slo tilbake i den Les mer"
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/carlsen-beats-movahed-14-7-in-the-speed-chess-championship",
-        "title": "Carlsen Beats Movahed 14-7 in the Speed Chess Championship",
-        "date": "Fri, 18 Dec 2026 10:59:54 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Carlsen beat teenager Sina Movahed 14-7 in the Speed Chess Championship Round of 16, though Movahed won the 3+1 segment. Abdusattorov is next."
+        "_rss_content": "De to siste semifinalistene i Chess.com sitt Speed Chess Championship 2026 er nå klare, etter at de to siste kvartfinalene ble spilt mandag 21. desember 2026. I begge matcher ble favoritten utslått med klare sifre. Kvartfinalene besto av 75 minutter lynsjakk med betenkningstid 5+1, 50 minutter lynsjakk med betenkningstid 3+1 og 25 minutter bullet med Les mer"
       }
     ],
-    "kalla_display": "Bergensjakk + Chess News Network + ChessBase",
-    "datum": "Thu, 17 Dec 2026 14:45:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854404"
+    "kalla_display": "Bergensjakk + ChessBase",
+    "datum": "Mon, 21 Dec 2026 17:30:00 GMT",
+    "hittad": "2026-12-23T12:31:34.663251"
+  },
+  {
+    "id": "378f69bd5ff4",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/svitlana-s-smart-moves-how-to-defeat-the-scandinavian",
+        "title": "Svitlana's Smart Moves - How to defeat the Scandinavian",
+        "date": "Tue, 22 Dec 2026 19:14:22 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Svitlana shows how White can tackle the Scandinavian Defence and get more than just a small opening edge. She covers the main setups with ...Qa5, ...Qd6, ...Qd8 and the Portuguese Variation, highlighting recurring ideas such as Ne5, Bc4, g4, h4 and timely queenside expansion. Along the way, Svitlana explains which aggressive plans are genuinely dangerous for Black, which pawn sacrifices are worth considering, and how to keep Black’s pieces from reaching their ideal squares. The lesson gives White a practical blueprint for meeting the Scandinavian with confidence instead of simply settling for a comfortable position."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Tue, 22 Dec 2026 19:14:22 GMT",
+    "hittad": "2026-12-23T12:31:34.663258"
+  },
+  {
+    "id": "d9338ea69e2e",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/chessbase-for-mac-why-it-took-so-long",
+        "title": "ChessBase for Mac: Why it took so long",
+        "date": "Tue, 22 Dec 2026 17:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "For years, Mac users had been asking for a native version of ChessBase. Now it is finally here. But how do you adapt a program with roughly one million lines of code to a different operating system? In an interview with IM Grayson Rorrer for American Chess Magazine, ChessBase developer Jeroen van den Belt talks about the technical challenges, the benefits and pitfalls of AI, and why he deliberately left out some of the features of the Windows version."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Tue, 22 Dec 2026 17:00:00 GMT",
+    "hittad": "2026-12-23T12:31:34.663263"
   },
   {
     "id": "f5bc6b4d290b",
@@ -155,7 +264,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Tue, 22 Dec 2026 09:57:24 GMT",
-    "hittad": "2026-12-22T12:52:31.854411"
+    "hittad": "2026-12-23T12:31:34.663268"
   },
   {
     "id": "c8200003def0",
@@ -172,41 +281,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Tue, 22 Dec 2026 01:20:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854418"
-  },
-  {
-    "id": "dd501c89436d",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/speed-chess-championship-live-sindarov-vs-firouzja",
-        "title": "Speed Chess Championship live: Sindarov vs Firouzja",
-        "date": "Mon, 21 Dec 2026 17:30:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Recently crowned world chess champion Javokhir Sindarov faces blitz and bullet specialist Alireza Firouzja in the quarterfinals of the Speed Chess Championship. The winner will face Denis Lazavik in the semis, which are set to take place on 5-7 February in London. | Follow the match live with commentary from 19:30 CET (18:30 UTC, 13:30 ET, 0:00 IST)."
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Mon, 21 Dec 2026 17:30:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854429"
-  },
-  {
-    "id": "50dc8a1d743b",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/speed-chess-championship-live-nakamura-vs-nihal",
-        "title": "Speed Chess Championship live: Nakamura vs Nihal",
-        "date": "Mon, 21 Dec 2026 15:45:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "Hikaru Nakamura has already won the Speed Chess Championship five times and, as one of the world's best online blitz players, is the favourite in his quarterfinal match against Nihal Sarin. However, Nihal is himself a renowned blitz specialist and an excellent bullet player - perhaps he can spring a surprise. The winner will qualify for the semifinals, which will take place in London on 5 February 2027. | Follow the match live with commentary from 16:00 CET (15:00 UTC, 10:00 ET, 20:30 IST)."
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Mon, 21 Dec 2026 15:45:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854436"
+    "hittad": "2026-12-23T12:31:34.663273"
   },
   {
     "id": "ce7b51e8f398",
@@ -223,7 +298,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Mon, 21 Dec 2026 06:23:15 GMT",
-    "hittad": "2026-12-22T12:52:31.854442"
+    "hittad": "2026-12-23T12:31:34.663278"
   },
   {
     "id": "25cefe672cc7",
@@ -240,7 +315,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Sun, 20 Dec 2026 20:00:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854449"
+    "hittad": "2026-12-23T12:31:34.663283"
   },
   {
     "id": "a2399f0f6d48",
@@ -257,7 +332,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Sun, 20 Dec 2026 16:00:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854455"
+    "hittad": "2026-12-23T12:31:34.663287"
   },
   {
     "id": "ea8d92506c34",
@@ -274,7 +349,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Sun, 20 Dec 2026 12:00:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854460"
+    "hittad": "2026-12-23T12:31:34.663292"
   },
   {
     "id": "75fed55aa0cf",
@@ -291,7 +366,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Sun, 20 Dec 2026 10:50:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854466"
+    "hittad": "2026-12-23T12:31:34.663296"
   },
   {
     "id": "f9edb476b51f",
@@ -308,7 +383,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Sun, 20 Dec 2026 07:00:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854471"
+    "hittad": "2026-12-23T12:31:34.663299"
   },
   {
     "id": "5e2b0297b092",
@@ -325,7 +400,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Sat, 19 Dec 2026 06:10:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854477"
+    "hittad": "2026-12-23T12:31:34.663303"
   },
   {
     "id": "6cf3f64c5f43",
@@ -342,7 +417,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Fri, 18 Dec 2026 15:00:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854482"
+    "hittad": "2026-12-23T12:31:34.663308"
   },
   {
     "id": "64b494d20592",
@@ -359,7 +434,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Thu, 17 Dec 2026 18:30:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854487"
+    "hittad": "2026-12-23T12:31:34.663312"
   },
   {
     "id": "3bafdafa2829",
@@ -376,7 +451,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Wed, 16 Dec 2026 22:05:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854492"
+    "hittad": "2026-12-23T12:31:34.663316"
   },
   {
     "id": "d1b335f9f9b7",
@@ -393,7 +468,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Tue, 22 Dec 2026 09:15:54 +0000",
-    "hittad": "2026-12-22T12:52:31.854498"
+    "hittad": "2026-12-23T12:31:34.663321"
   },
   {
     "id": "ff18803348ca",
@@ -410,7 +485,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Mon, 21 Dec 2026 12:09:30 +0000",
-    "hittad": "2026-12-22T12:52:31.854504"
+    "hittad": "2026-12-23T12:31:34.663325"
   },
   {
     "id": "df128aa7cda8",
@@ -427,7 +502,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Sat, 19 Dec 2026 08:19:26 +0000",
-    "hittad": "2026-12-22T12:52:31.854509"
+    "hittad": "2026-12-23T12:31:34.663330"
   },
   {
     "id": "b0ac55fec575",
@@ -444,7 +519,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 18 Dec 2026 08:23:18 +0000",
-    "hittad": "2026-12-22T12:52:31.854515"
+    "hittad": "2026-12-23T12:31:34.663334"
   },
   {
     "id": "6d00c587642a",
@@ -461,7 +536,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Thu, 17 Dec 2026 09:40:28 +0000",
-    "hittad": "2026-12-22T12:52:31.854521"
+    "hittad": "2026-12-23T12:31:34.663339"
   },
   {
     "id": "4cfa0eb37d41",
@@ -478,7 +553,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Wed, 16 Dec 2026 11:36:23 +0000",
-    "hittad": "2026-12-22T12:52:31.854526"
+    "hittad": "2026-12-23T12:31:34.663343"
   },
   {
     "id": "6b33c8ea04a1",
@@ -495,23 +570,23 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Mon, 14 Dec 2026 09:33:25 +0000",
-    "hittad": "2026-12-22T12:52:31.854532"
+    "hittad": "2026-12-23T12:31:34.663347"
   },
   {
-    "id": "eed01ad84e8f",
+    "id": "afccc02974fb",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/jan-markos-practical-tips-for-the-tournament-player-vol2-attack-and-defence",
-        "title": "SpotlightTop storyChessBase India Shop·2 hours agoJan Markos: Practical Tips for the Tournament Player Vol.2: Attack & Defence",
-        "date": "2026-12-21T12:51:20.878075",
+        "url": "https://www.chessbase.in/news/15th-national-schools-chess-championship-2026",
+        "title": "SpotlightTop storySagar Shah·44 minutes agoPritika Nandi scores 9/9 as 1,909 players compete at the 15th National Schools 2026",
+        "date": "2026-12-22T12:30:25.778489",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-21T12:51:20.878075",
-    "hittad": "2026-12-22T12:52:31.854539"
+    "datum": "2026-12-22T12:30:25.778489",
+    "hittad": "2026-12-23T12:31:34.663353"
   },
   {
     "id": "465f0f412ec1",
@@ -521,13 +596,13 @@
         "source": "ChessBase India",
         "url": "https://www.chessbase.in/news/category/organisation-policy",
         "title": "175 storiesOrganisation & PolicyChola Chess Supports Six of India’s Rising Chess Stars",
-        "date": "2026-12-21T12:51:20.878407",
+        "date": "2026-12-22T12:30:25.778737",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-21T12:51:20.878407",
-    "hittad": "2026-12-22T12:52:31.854545"
+    "datum": "2026-12-22T12:30:25.778737",
+    "hittad": "2026-12-23T12:31:34.663357"
   },
   {
     "id": "394d348d197a",
@@ -537,30 +612,30 @@
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/magnus-carlsen-defendra-ses-deux-titres-aux-mondiaux-de-rapide-et-blitz-firouzja-absent-10191.html",
         "title": "Magnus Carlsen défendra ses deux titres aux Mondiaux de rapide et blitz, Firouzja absent",
-        "date": "2026-12-21T12:51:31.916011",
+        "date": "2026-12-22T12:30:36.728604",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-12-21T12:51:31.916011",
-    "hittad": "2026-12-22T12:52:31.854550"
+    "datum": "2026-12-22T12:30:36.728604",
+    "hittad": "2026-12-23T12:31:34.663362"
   },
   {
-    "id": "6c227bc2c1ef",
+    "id": "ce3570040cd3",
     "status": "pending",
     "rubriker": [
       {
-        "source": "TWIC",
-        "url": "https://theweekinchess.com/chessnews/events/13th-sunway-sitges-2026",
-        "title": "13th Sunway Sitges 2026 - Games and results",
-        "date": "Tue Dec 15 21:53:00 2026",
-        "tag": "TWIC",
-        "_rss_content": "The 13th Sunway Sitges Chess Festival takes place in Sitges, Spain, 12th to 22nd December 2026. The main event is a 10 round Swiss. Top seeds: Brandon Jacobson, Jules Moussard, Maxime Lagarde, Volodymyr Vetoshko, David Gavrilescu and Yannay Ben Ari. Last year Mahdi Gholami Orimi beat Josep Manuel Lopez Martinez in a blitz play-off after both scored 8/10. Lopez Martinez is back this year, as is Moussard, who finished third."
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/22/stoet-dansk-skak-union/?utm_source=rss&utm_medium=rss&utm_campaign=stoet-dansk-skak-union",
+        "title": "Støt Dansk Skak Union",
+        "date": "Tue, 22 Dec 2026 16:56:56 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "Et støttemedlemsskab i Dansk Skak Union er en enkel måde at støtte skaklivet i Danmark på – uanset om du selv spiller turneringer eller blot ønsker at bakke op om skakkens udvikling i Danmark. Dit bidrag hjælper os med at styrke talentarbejde, breddeaktiviteter og udbredelsen af skak i klubber, skoler og lokalsamfund. Støttemedlemskabet har samtidig [&#8230;]"
       }
     ],
-    "kalla_display": "TWIC",
-    "datum": "Tue Dec 15 21:53:00 2026",
-    "hittad": "2026-12-22T12:52:31.854556"
+    "kalla_display": "Dansk Skak Union",
+    "datum": "Tue, 22 Dec 2026 16:56:56 +0000",
+    "hittad": "2026-12-23T12:31:34.663366"
   },
   {
     "id": "dbfe29232cd2",
@@ -577,24 +652,7 @@
     ],
     "kalla_display": "Dansk Skak Union",
     "datum": "Fri, 18 Dec 2026 20:51:01 +0000",
-    "hittad": "2026-12-22T12:52:31.854563"
-  },
-  {
-    "id": "48413568987e",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/22/speed-chess-championship-2026-semifinalistene-klare/",
-        "title": "Speed Chess Championship 2026 – Semifinalistene klare",
-        "date": "Tue, 22 Dec 2026 05:58:59 +0000",
-        "tag": "Bergensjakk",
-        "_rss_content": "De to siste semifinalistene i Chess.com sitt Speed Chess Championship 2026 er nå klare, etter at de to siste kvartfinalene ble spilt mandag 21. desember 2026. I begge matcher ble favoritten utslått med klare sifre. Kvartfinalene besto av 75 minutter lynsjakk med betenkningstid 5+1, 50 minutter lynsjakk med betenkningstid 3+1 og 25 minutter bullet med Les mer"
-      }
-    ],
-    "kalla_display": "Bergensjakk",
-    "datum": "Tue, 22 Dec 2026 05:58:59 +0000",
-    "hittad": "2026-12-22T12:52:31.854568"
+    "hittad": "2026-12-23T12:31:34.663371"
   },
   {
     "id": "80d2cc9f1c7b",
@@ -611,7 +669,24 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Sun, 20 Dec 2026 05:44:36 +0000",
-    "hittad": "2026-12-22T12:52:31.854574"
+    "hittad": "2026-12-23T12:31:34.663375"
+  },
+  {
+    "id": "44e2ac599155",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/18/speed-chess-championship-2026-carlsen-til-kvartfinale/",
+        "title": "Speed Chess Championship 2026 – Carlsen til kvartfinale",
+        "date": "Fri, 18 Dec 2026 11:58:19 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "GM Magnus Carlsen (2867) er klar for kvartfinalen i Chess.com sitt Speed Chess Championship 2026. I åttendedelsfinalen torsdag 17. desember ble det seier 14-7 mot GM Sina Movahed (IRI 2524). Det ble først spilt 75 minutter lynsjakk med betenkningstid 5+1. Her var Carlsen helt overlegen, og vant hele 6&#189;-&#189;. Men Movahed slo tilbake i den Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Fri, 18 Dec 2026 11:58:19 +0000",
+    "hittad": "2026-12-23T12:31:34.663390"
   },
   {
     "id": "fc9503fd860c",
@@ -628,7 +703,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Fri, 18 Dec 2026 09:01:02 +0000",
-    "hittad": "2026-12-22T12:52:31.854580"
+    "hittad": "2026-12-23T12:31:34.663393"
   },
   {
     "id": "a5971f5a0fb5",
@@ -645,7 +720,24 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Thu, 17 Dec 2026 07:22:03 +0000",
-    "hittad": "2026-12-22T12:52:31.854585"
+    "hittad": "2026-12-23T12:31:34.663396"
+  },
+  {
+    "id": "710d207a3a85",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "English Chess Federation",
+        "url": "https://www.englishchess.org.uk/ecf-office-at-christmas/",
+        "title": "ECF Office at Christmas",
+        "date": "Tue, 22 Dec 2026 15:22:20 +0000",
+        "tag": "English Chess Federation",
+        "_rss_content": "The office will remain open on Christmas eve, and will be open Tuesday &#8211; Thursday inclusive (29th December &#8211; 31st December) between Christmas and the New Year, although we are..."
+      }
+    ],
+    "kalla_display": "English Chess Federation",
+    "datum": "Tue, 22 Dec 2026 15:22:20 +0000",
+    "hittad": "2026-12-23T12:31:34.663400"
   },
   {
     "id": "e27827f2877b",
@@ -662,24 +754,24 @@
     ],
     "kalla_display": "English Chess Federation",
     "datum": "Mon, 21 Dec 2026 08:34:58 +0000",
-    "hittad": "2026-12-22T12:52:31.854591"
+    "hittad": "2026-12-23T12:31:34.663403"
   },
   {
-    "id": "c644f48a8e44",
+    "id": "87ff28286d8a",
     "status": "pending",
     "rubriker": [
       {
         "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/nihal-and-sindarov-stun-nakamura-and-firouzja-at-speed-chess",
-        "title": "Nihal and Sindarov Stun Nakamura and Firouzja at Speed Chess",
-        "date": "Tue, 22 Dec 2026 11:25:00 GMT",
+        "url": "https://chessnewsnetwork.com/article/mastrokoukos-calls-for-no-vote-on-kazakhstan-s-2030-olympiad-bid",
+        "title": "Mastrokoukos calls for ‘no’ vote on Kazakhstan’s 2030 Olympiad bid",
+        "date": "Wed, 23 Dec 2026 11:18:00 GMT",
         "tag": "Chess News Network",
-        "_rss_content": "Nihal knocked out Nakamura 11.5-9.5 and Sindarov beat Firouzja 14-8. London semifinals: Carlsen v Nihal and Sindarov v Lazavik."
+        "_rss_content": "Former FIDE official says the process was unfair, days before federations decide on Astana. FIDE says earlier candidates failed to deliver their paperwork."
       }
     ],
     "kalla_display": "Chess News Network",
-    "datum": "Tue, 22 Dec 2026 11:25:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854597"
+    "datum": "Wed, 23 Dec 2026 11:18:00 GMT",
+    "hittad": "2026-12-23T12:31:34.663406"
   },
   {
     "id": "5646ca9380db",
@@ -696,7 +788,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Tue, 22 Dec 2026 10:31:26 GMT",
-    "hittad": "2026-12-22T12:52:31.854603"
+    "hittad": "2026-12-23T12:31:34.663409"
   },
   {
     "id": "6db4bcfe441f",
@@ -713,7 +805,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Mon, 21 Dec 2026 19:08:48 GMT",
-    "hittad": "2026-12-22T12:52:31.854608"
+    "hittad": "2026-12-23T12:31:34.663412"
   },
   {
     "id": "796af0832d40",
@@ -730,7 +822,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Mon, 21 Dec 2026 11:37:15 GMT",
-    "hittad": "2026-12-22T12:52:31.854614"
+    "hittad": "2026-12-23T12:31:34.663415"
   },
   {
     "id": "e6726e14b7a8",
@@ -747,7 +839,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Sun, 20 Dec 2026 21:06:34 GMT",
-    "hittad": "2026-12-22T12:52:31.854620"
+    "hittad": "2026-12-23T12:31:34.663418"
   },
   {
     "id": "fe1b00ad4ca4",
@@ -764,7 +856,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Sun, 20 Dec 2026 18:04:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854626"
+    "hittad": "2026-12-23T12:31:34.663421"
   },
   {
     "id": "8ef9c067504b",
@@ -781,7 +873,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Sat, 19 Dec 2026 22:40:04 GMT",
-    "hittad": "2026-12-22T12:52:31.854633"
+    "hittad": "2026-12-23T12:31:34.663424"
   },
   {
     "id": "d11c3594e561",
@@ -798,7 +890,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Sat, 19 Dec 2026 20:03:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854638"
+    "hittad": "2026-12-23T12:31:34.663426"
   },
   {
     "id": "c65732689c53",
@@ -815,7 +907,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Sat, 19 Dec 2026 11:29:08 GMT",
-    "hittad": "2026-12-22T12:52:31.854642"
+    "hittad": "2026-12-23T12:31:34.663429"
   },
   {
     "id": "7d2aa602d44b",
@@ -832,7 +924,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Thu, 17 Dec 2026 21:20:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854645"
+    "hittad": "2026-12-23T12:31:34.663432"
   },
   {
     "id": "c9374d70357c",
@@ -849,7 +941,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Thu, 17 Dec 2026 13:02:30 GMT",
-    "hittad": "2026-12-22T12:52:31.854648"
+    "hittad": "2026-12-23T12:31:34.663434"
   },
   {
     "id": "0539fd827b43",
@@ -866,7 +958,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Thu, 17 Dec 2026 12:33:01 GMT",
-    "hittad": "2026-12-22T12:52:31.854651"
+    "hittad": "2026-12-23T12:31:34.663437"
   },
   {
     "id": "76f33d902928",
@@ -883,7 +975,7 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Fri, 18 Dec 2026 17:30:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854654"
+    "hittad": "2026-12-23T12:31:34.663440"
   },
   {
     "id": "322c1bcbcf38",
@@ -900,7 +992,7 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Thu, 17 Dec 2026 08:00:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854658"
+    "hittad": "2026-12-23T12:31:34.663443"
   },
   {
     "id": "e89febcb9eef",
@@ -917,7 +1009,7 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Wed, 16 Dec 2026 09:30:00 GMT",
-    "hittad": "2026-12-22T12:52:31.854661"
+    "hittad": "2026-12-23T12:31:34.663445"
   },
   {
     "id": "98b1bf827eb6",
@@ -934,7 +1026,7 @@
     ],
     "kalla_display": "Kenya Chess Masala",
     "datum": "Sat, 19 Dec 2026 19:22:24 +0000",
-    "hittad": "2026-12-22T12:52:31.854664"
+    "hittad": "2026-12-23T12:31:34.663449"
   },
   {
     "id": "a7111c8dff06",
@@ -951,6 +1043,6 @@
     ],
     "kalla_display": "Kenya Chess Masala",
     "datum": "Sat, 19 Dec 2026 10:55:22 +0000",
-    "hittad": "2026-12-22T12:52:31.854667"
+    "hittad": "2026-12-23T12:31:34.663452"
   }
 ]
