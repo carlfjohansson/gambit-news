@@ -1,67 +1,121 @@
 [
   {
     "source": "ChessBase",
-    "original_url": "https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report",
-    "original_title": "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place",
-    "swedish_title": "Tari vinner Szmetan-Giardelli Masters igen",
-    "swedish_content": "Aryan Tari vann för andra året i rad Szmetan-Giardelli Masters i Buenos Aires. Turneringen, som hölls 13–21 december på Casa de la Provincia de Buenos Aires, var en rundturnering med tio spelare och betänketiden 90 minuter plus 30 sekunders tillägg per drag från drag ett.\n\nEvenemanget hedrar minnet av de argentinska IM Jorge Szmetan och Sergio Giardelli och samlade fyra internationella stormästare samt sex representanter för värdlandet. Förutom Tari deltog bulgaren Ivan Cheparinov, peruanen Julio Granda och spanjoren Alexei Shirov i stormästargruppen. Bland de argentinska spelarna fanns 13-årige GM Faustino Oro, som nyligen blivit den yngsta nationella mästaren i Argentinas historia, samt 15-årige IM Ilan Schnaider, tillsammans med GM-spelarna Diego Flores, Federico Pérez Ponsa, Sandro Mareco och Sergio Slipak.\n\nTari, som är rankad tvåa i Norge efter Magnus Carlsen och 66:a i världen, gick obesegrad genom turneringen med fyra vinster och fem remier för totalt 6½ poäng av 9 möjliga. Faustino Oro och Julio Granda delade andraplatsen, en halv poäng bakom segraren.",
-    "date": "Wed, 23 Dec 2026 21:10:00 GMT",
+    "original_url": "https://en.chessbase.com/post/calabria-cradle-of-modern-chess",
+    "original_title": "Calabria - the cradle of modern chess",
+    "swedish_title": "Calabria – vaggan för det italienska schackspelet",
+    "swedish_content": "Calabria, den sydligaste regionen på det italienska fastlandet, lyfts fram som ursprungsort för flera av de tidiga schackhistoriens starkaste spelare. Mest känd är Gioachino Greco, vars namn är oupplösligt förknippat med den italienska öppningen: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5. I Mega Database redovisas Greco med 100 procents vinststatistik, men hans motståndare anges nästan uteslutande som \"NN\". De flesta schackhistoriker tror att Greco komponerade många av dessa partier som instruktiva exempel snarare än att han faktiskt spelade dem över bordet, även om få tvivlar på att han hade kunnat göra det. Regionens huvudstad är Catanzaro, och bland de mer kända resmålen finns Tropea vid Costa degli Dei.",
+    "date": "Fri, 25 Dec 2026 08:00:00 GMT",
     "tag": "ChessBase",
-    "processed_at": "2026-12-24T18:17:18.670189",
-    "bild_filnamn": "bildbanken-AdBDcKcBUH.jpg",
+    "processed_at": "2026-12-25T18:18:46.648005",
+    "bild_alternativ": [
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Gioachino_Greco_on_the_game_of_chess_-_DPLA_-_71f69c4615c194ee3f6833ee7d2ef333_%28page_133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: Greco, Gioachino (Wikimedia Commons, Public domain)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Gioachino_Greco_on_the_game_of_chess_-_DPLA_-_71f69c4615c194ee3f6833ee7d2ef333_%28page_136%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: Greco, Gioachino (Wikimedia Commons, Public domain)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Gioachino_Greco_on_the_game_of_chess_-_DPLA_-_71f69c4615c194ee3f6833ee7d2ef333_%28page_19%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: Greco, Gioachino (Wikimedia Commons, Public domain)"
+      },
+      {
+        "kalla": "commons",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Gioachino_Greco_on_the_game_of_chess_-_DPLA_-_71f69c4615c194ee3f6833ee7d2ef333_%28page_96%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "kredit": "Foto: Greco, Gioachino (Wikimedia Commons, Public domain)"
+      }
+    ]
+  },
+  {
+    "source": "ChessBase",
+    "original_url": "https://en.chessbase.com/post/sunway-sitges-2026-final-report",
+    "original_title": "Brandon Jacobson scores 9/10 to obtain clear victory in Sitges",
+    "swedish_title": "Jacobson vann Sitges med 9/10",
+    "swedish_content": "Den amerikanske stormästaren Brandon Jacobson, 23, vann den 13:e upplagan av Sunway Sitges International Chess Festival med 9/10 poäng, en hel poäng före närmaste utmanare. Turneringen, ett 10-rondigt schweizersystem, spelades 12–22 december på Hotel Sunway Playa Golf & Spa i Sitges utanför Barcelona.\n\nJacobson, från Plainfield, New Jersey, var högst rankad i fältet med 2631 i rating och inledde turneringen med tre raka vinster. Efter två remier mot internationella mästare låg han en halv poäng efter de delade ledarna inför vilodagen, men gav sedan inte bort ytterligare en halv poäng under resten av turneringen. Han avslutade med fem raka segrar, däribland vinster över IM Mandar Pradip Lad, IM Gianmarco Leiva samt mot de högt rankade Jules Moussard och David Gavrilescu.\n\nFältet bestod av 191 deltagare, varav 10 stormästare, 20 internationella mästare och 25 kvinnor. Totalt delades 23 750 euro ut i prispengar, med 5 000 euro till vinnaren.",
+    "date": "Thu, 24 Dec 2026 20:26:00 GMT",
+    "tag": "ChessBase",
+    "processed_at": "2026-12-25T18:19:00.985573",
+    "bild_filnamn": "bildbanken-AaTGP87knQ.jpg",
     "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
     "bild_alternativ": [
       {
         "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AdBDcKcBUH.jpg",
+        "url": "https://bildbanken.schack.se/Home/AaTGP87knQ.jpg",
         "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       },
       {
         "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AdAE0jkyEI.jpg",
+        "url": "https://bildbanken.schack.se/Home/AaQFLpTIaV.jpg",
         "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       },
       {
         "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/ASEA4qDpi3.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/9f3E24ntHQ.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AS4ExTIAnc.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AS2EoUTWHL.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AS3EwkHUql.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AS7Eq2msPd.jpg",
+        "url": "https://bildbanken.schack.se/Home/AaRGRMT5tM.jpg",
         "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       }
     ]
   },
   {
-    "source": "Chess News Network",
-    "original_url": "https://chessnewsnetwork.com/article/gothamchess-hits-10-million-subscribers",
-    "original_title": "GothamChess Hits 10 Million Subscribers",
-    "swedish_title": "GothamChess första med 10 miljoner prenumeranter",
-    "swedish_content": "Levy Rozman, känd som GothamChess, passerade den 21 december 10 miljoner prenumeranter på YouTube – en milstolpe ingen schackkanal tidigare nått. Rozman gick om agadmator som etta i september 2021, då med 1,17 miljoner prenumeranter, och ledningen har sedan dess vuxit kraftigt.\n\nIM:en började som schacklärare i New York och slog igenom efter pandemin. Han har samarbetat med Chess.com sedan 2017 och kommenterat bland annat Titled Tuesday, PogChamps, Kandidatturneringen och VM-matcher. Rozman har gett ut tre bästsäljande böcker, finansierat ett stipendium på 100 000 dollar till skolschackprogram och utsetts till Forbes 30 under 30.\n\nI november förra året deltog han i vad Chess.com kallade det största online-schackpartiet någonsin, där 225 000 spelare avgav 988 000 röster över 41 drag innan Rozman satte matt under Thanksgiving-helgen.\n\nI år blev Rozman Head of Chess på BASILISK, där lagkamraterna inkluderar Anish Giri och Vincent Keymer.",
-    "date": "Wed, 23 Dec 2026 16:36:52 GMT",
-    "tag": "Chess News Network",
-    "processed_at": "2026-12-24T18:17:32.924798",
-    "bild_alternativ": []
+    "source": "TWIC",
+    "original_url": "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026",
+    "original_title": "FIDE World Rapid and Blitz Championships 2026 - Games and results",
+    "swedish_title": "VM i snabbschack och blixt inleds i Istanbul",
+    "swedish_content": "FIDE World Rapid and Blitz Championships 2026 går av stapeln i Istanbul, Turkiet, 26–30 december, med fyra VM-titlar på spel. Snabbschacket spelas 26–28 december med 13 ronder i den öppna klassen och 11 i damklassen, tidskontroll 15 minuter plus 10 sekunder per drag. Blixten följer 29–30 december med 19 respektive 15 ronder, tidskontroll 3 minuter plus 2 sekunder per drag. De fyra bästa i varje blixtklass går vidare till ett slutspel sista dagen. Spelet startar klockan 14.00 lokal tid i Istanbul varje dag, och turneringen hålls i WOW Istanbul Hotel & Convention Center.\n\nToppseedade i snabbschacket är Magnus Carlsen, Arjun Erigaisi, Ian Nepomniachtchi, R Praggnanandhaa, Levon Aronian och Nihal Sarin, medan Carlsen, Erigaisi, Nodirbek Abdusattorov, Daniil Dubov, Aronian och Maxime Vachier-Lagrave toppar blixtfältet. I damklassen leds snabbschacket av Tan Zhongyi, Aleksandra Goryachkina, Lei Tingjie, Harika Dronavalli, Zhu Jiner och Bibisara Assaubayeva, medan Goryachkina, Teodora Injac, Anna Muzychuk, Lei, Kateryna Lagno och Tan är högst rankade i damblixten.\n\nMagnus Carlsen försvarar båda öppna titlarna efter segrarna i Doha förra året, då han vann snabbschacks-VM på 10,5 poäng av 13, en hel poäng före fältet, och sedan besegrade Nodirbek Abdusattorov med 2,5–1,5 i blixtfinalen. Det gav honom sammanlagt 15 VM-titlar i de två formaten, och en seger i endera grenen i Istanbul skulle ta honom till 16. Han är toppseedad i båda klasserna, med 2792 i snabbschack och 2867 i blixt. Hans namn saknades till en början på startlistorna, men han har sedan bekräftats till båda tävlingarna. Den totala prispotten uppgår till 1,05 miljoner euro, varav 700 000 euro i den öppna klassen, med 70 000 euro till vardera öppna mästaren.\n\nCarlsen kommer till Turkiet med en pågående tvist i bagaget. Efter Total Chess World Championship Tour-pilotturneringen i Budapest i november kallade FIDE hans forfeited partier oacceptabla och hänsköt hans agerande till förbundets etik- och disciplinnämnd, i ett uttalande undertecknat av FIDE-president Timur Turlov och vice ordförande Viswanathan Anand.\n\nI damklassen försvarar Aleksandra Goryachkina sin titel i snabbschack, som hon vann efter särspel mot Zhu Jiner, medan Bibisara Assaubayeva försvarar sin blixttitel efter finalseger över Anna Muzychuk.\n\nBland deltagarna i damklassen finns även svenska Julia Östensson från Uppsala SSS, som kvalificerade sig genom att vinna Dam-SM i snabbschack i Hägersten i somras. 21-åringen, som drogs in i schacket vid tolv års ålder genom Schackfyran, studerar numera på heltid i Umeå och spelar mindre än tidigare – men menar att hon ändå gjort några av sina bästa tävlingsresultat i år.\n\n– Jag tycker att jag har börjat spela bättre nu, när jag har börjat studera. Jag har känt mig mer avslappnad. Jag hinner inte träna lika mycket, men jag har ändå nått min högsta rating nu, säger hon.\n\nJulia Östensson har en elorating på omkring 2020 och räknar med att ligga runt plats 130 av 150 spelare i fältet. Tack vare SM-guldet fick hon ett bidrag på 10 000 kronor från Elitkommittén inom Sveriges Schackförbund för att kunna resa till Istanbul. Även Inna Agrest, som har både snabbschacks- och blixtrating över 2250 och är rankad bland topp 60, representerar Sverige i damklassen. I den öppna klassen har Nils Grandelius kvalificerat sig via rating.",
+    "date": "Wed Dec 23 13:39:00 2026",
+    "tag": "TWIC",
+    "processed_at": "2026-12-25T18:19:32.255463",
+    "alla_kallor": [
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026"
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettan/2026/12/julia-ostensson-spelar-vm-i-istanbul/?utm_source=rss&utm_medium=rss&utm_campaign=julia-ostensson-spelar-vm-i-istanbul"
+      },
+      {
+        "source": "TWIC",
+        "url": "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/carlsen-heads-to-istanbul-with-two-world-titles-to-defend"
+      }
+    ],
+    "alla_urler": [
+      "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026",
+      "https://schack.se/nyhet/ettan/2026/12/julia-ostensson-spelar-vm-i-istanbul/?utm_source=rss&utm_medium=rss&utm_campaign=julia-ostensson-spelar-vm-i-istanbul",
+      "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026",
+      "https://chessnewsnetwork.com/article/carlsen-heads-to-istanbul-with-two-world-titles-to-defend"
+    ],
+    "bild_filnamn": "fide-55705544017.jpg",
+    "bild_kredit": "Foto: FIDE / \"FIDE_chess\"",
+    "bild_alternativ": [
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55705544017_92d1e7bb2f_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      },
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55707942721_c678653557_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      },
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55708346290_16b29d9492_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      },
+      {
+        "kalla": "fide",
+        "url": "https://live.staticflickr.com/65535/55708128824_8616a2c2d9_c.jpg",
+        "kredit": "Foto: FIDE / \"FIDE_chess\""
+      }
+    ]
   }
 ]
