@@ -1,15 +1,15 @@
 [
   {
-    "id": "7cb0de92751f",
+    "id": "3f582cdeb137",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase",
         "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
         "title": "World Rapid Championship - Live!",
-        "date": "Sat, 26 Dec 2026 11:50:00 GMT",
+        "date": "Sun, 27 Dec 2026 11:50:00 GMT",
         "tag": "ChessBase",
-        "_rss_content": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections respectively. Five rounds in the open and four in the women's section are scheduled for Saturday. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Photo: Lennart Ootes / FIDE"
+        "_rss_content": "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, Türkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections respectively. Four rounds in the open and four in the women's section are scheduled for Sunday. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Zhu Jiner | Photo: Michal Walusza / FIDE"
       },
       {
         "source": "Schack.se",
@@ -20,31 +20,125 @@
         "_rss_content": "Nils Grandelius och Jung Min Seo i den öppna klassen &#8211; Inna Agrest och Julia Östensson i damklassen. De är Sveriges representanter när FIDE World Rapid &#38; Blitz, alltså VM [&#8230;] Inlägget VM i Turkiet är igång! dök först upp på Sveriges Schackförbund ."
       },
       {
-        "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/fide-world-rapid-and-blitz-2026-starts-today-in-istanbul",
-        "title": "SpotlightTop storyRasika Ratnaparkhi·7 minutes agoFIDE World Rapid and Blitz 2026 begins in Istanbul",
-        "date": "2026-12-25T11:48:34.266068",
-        "tag": "ChessBase India"
-      },
-      {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/championnat-du-monde-de-rapide-2026-presentation-10194.html",
-        "title": "Championnat du monde de rapide 2026Début du Championnat du monde de parties rapides à Istanbul",
-        "date": "2026-12-25T11:48:45.836339",
+        "title": "Lire l'articleChampionnat du monde de rapide 2026Début du Championnat du monde de parties rapides à Istanbul1",
+        "date": "2026-12-26T11:56:13.655860",
         "tag": "Europe Echecs"
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/26/vm-i-hurtigsjakk-2026-starter/",
+        "title": "VM i hurtigsjakk 2026 starter",
+        "date": "Sat, 26 Dec 2026 06:05:29 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "I&#160;dag starter VM i hurtigsjakk i tyrkiske Istanbul. Mesterskapet spilles fra 26. til 28. desember 2026. Det er 13 runder i åpen klasse og 11 runder i kvinneklassen. Deretter går spillerne direkte videre til VM i lynsjakk, som arrangeres 29. og 30. desember. GM Magnus Carlsen (2792) er regjerende mester fra 2025 og høyest ratet Les mer"
       },
       {
         "source": "ChessBase España",
         "url": "https://es.chessbase.com/post/world-rapid-blitz-2026-live",
-        "title": "Mundial de Rápidas: Día 1",
+        "title": "Mundial de Rápidas: Día 2",
         "date": "Sat, 26 Dec 2026 12:00:00 GMT",
         "tag": "ChessBase España",
-        "_rss_content": "Los Campeonatos Mundiales de Ajedrez Rápido y Blitz se celebran del 26 al 30 de diciembre en Estambul (Turquía). Las tres primeras jornadas están dedicadas al ajedrez rápido, modalidad en la que Magnus Carlsen y Aleksandra Goryachkina defienden sus títulos en las categorías abierta y femenina, respectivamente. El sábado se disputarán cinco rondas en la sección abierta y cuatro en la femenina. | Sigue las partidas en directo a partir de las 12.00 hora de Madrid (8.00 Buenos Aires, 5.00 Ciudad de México) | Foto: Anna Shtourman / FIDE"
+        "_rss_content": "Los Campeonatos Mundiales de Ajedrez Rápido y Blitz se celebran del 26 al 30 de diciembre en Estambul (Turquía). Las tres primeras jornadas están dedicadas al ajedrez rápido, modalidad en la que Magnus Carlsen y Aleksandra Goryachkina defienden sus títulos en las categorías abierta y femenina, respectivamente. El domingo se disputarán cuatro rondas en la sección abierta y cuatro en la femenina. | Sigue las partidas en directo a partir de las 12.00 hora de Madrid (8.00 Buenos Aires, 5.00 Ciudad de México) | Foto: Michal Walusza / FIDE"
       }
     ],
-    "kalla_display": "ChessBase + ChessBase España + ChessBase India + Europe Echecs + Schack.se",
-    "datum": "Sat, 26 Dec 2026 11:50:00 GMT",
-    "hittad": "2026-12-26T11:50:26.271681"
+    "kalla_display": "Bergensjakk + ChessBase + ChessBase España + Europe Echecs + Schack.se",
+    "datum": "Sun, 27 Dec 2026 11:50:00 GMT",
+    "hittad": "2026-12-27T11:57:14.355911",
+    "liknar": {
+      "titel": "VM i snabbschack och blixt inleds i Istanbul",
+      "url": "https://gambit.se/?p=4353",
+      "datum": "2026-12-25"
+    }
+  },
+  {
+    "id": "e0cedc87843f",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
+        "title": "World Rapid Open: Sarana sole leader with perfect score",
+        "date": "Sun, 27 Dec 2026 01:05:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Alexey Sarana emerged as the sole leader after five rounds of play at the World Rapid Championship in Istanbul. The Serbian grandmaster defeated Arjun Erigaisi and Fabiano Caruana in successive rounds to end the day on a perfect 5/5. Two surprise contenders, Leon Livaic and Aldiyar Ansat, stand half a point behind, while defending champion Magnus Carlsen is among 13 players sharing fourth place on 4/5. | Photo: FIDE / Michal Walusza"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-de-parties-rapide-2026-ronde-1-a-5-10195.html",
+        "title": "Lire l'articleChampionnat du monde de parties rapide 2026Alexey Sarana seul en tête du Championnat du monde rapide1",
+        "date": "2026-12-26T11:56:13.655846",
+        "tag": "Europe Echecs"
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/27/vm-i-hurtigsjakk-2026-dag-1/",
+        "title": "VM i hurtigsjakk 2026 – dag 1",
+        "date": "Sun, 27 Dec 2026 06:17:57 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "GM&#160;Magnus Carlsen (2792) har fått en bra start på VM i hurtigsjakk i Istanbul, med 4 poeng på de 5 første rundene. GM Alexey Sarana (SRB 2681) leder Åpen klasse som eneste spiller med 5 poeng, mens GM Aldiyar Ansat (KAZ 2484) og GM Leon Livaic (CRO 2528) på de neste plassene har 4&#189; poeng. Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk + ChessBase + Europe Echecs",
+    "datum": "Sun, 27 Dec 2026 01:05:00 GMT",
+    "hittad": "2026-12-27T11:57:14.355928",
+    "liknar": {
+      "titel": "VM i snabbschack och blixt inleds i Istanbul",
+      "url": "https://gambit.se/?p=4353",
+      "datum": "2026-12-25"
+    }
+  },
+  {
+    "id": "f19b9d8b8db1",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/chessbase-christmas-puzzles-4",
+        "title": "ChessBase Christmas Puzzles 2",
+        "date": "Sun, 27 Dec 2026 10:30:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The second instalment, provided by Werner Keym. Again it is about unusual move and unexpected manoeuvres. Like in this position. Can you figure out what White must play in order to deliver mate in three moves? Congratulations if you can't do it in your mind. If not, proceed to the article, where you can move pieces around on the diagram. But this time there will be no assistance at all from the built-in engine."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Sun, 27 Dec 2026 10:30:00 GMT",
+    "hittad": "2026-12-27T11:57:14.355933"
+  },
+  {
+    "id": "3d1e35721cf8",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-schools-team-championship-2026-in-istanbul",
+        "title": "World Schools Team Championship 2026 in Istanbul",
+        "date": "Sun, 27 Dec 2026 08:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Over the past few days, young chess players from 15 countries have made their way to Istanbul. Today, they finally sat down to compete for the world title. The Grand Final of the FIDE ISCF World Schools Team Championship 2026 got underway at the WOW Convention Center, bringing together 16 school teams from Asia, Africa, the Americas and Europe."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Sun, 27 Dec 2026 08:00:00 GMT",
+    "hittad": "2026-12-27T11:57:14.355937"
+  },
+  {
+    "id": "7862b9948cba",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-1",
+        "title": "Women's World Rapid: Tan, Dzagnidze, Song and Mkrtchyan lead",
+        "date": "Sat, 26 Dec 2026 23:55:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Four players share the lead after the first day of the Women's World Rapid Championship in Istanbul. Top seed Tan Zhongyi (pictured) is joined by Nana Dzagnidze, Song Yuxin and Mariam Mkrtchyan on a perfect 4/4. Particularly impressive was the performance of Armenia's Mkrtchyan, who defeated four higher-rated opponents, including two-time world rapid champion Humpy Koneru. Six players stand half a point behind the leaders. | Photo: FIDE / Michal Walusza"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Sat, 26 Dec 2026 23:55:00 GMT",
+    "hittad": "2026-12-27T11:57:14.355940"
   },
   {
     "id": "eddcae6374da",
@@ -61,7 +155,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Sat, 26 Dec 2026 07:45:00 GMT",
-    "hittad": "2026-12-26T11:50:26.271697"
+    "hittad": "2026-12-27T11:57:14.355944"
   },
   {
     "id": "dca07b8e5fd7",
@@ -78,7 +172,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Fri, 25 Dec 2026 20:15:00 GMT",
-    "hittad": "2026-12-26T11:50:26.271705"
+    "hittad": "2026-12-27T11:57:14.355947"
   },
   {
     "id": "def14f07d7da",
@@ -95,7 +189,39 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 25 Dec 2026 09:45:01 +0000",
-    "hittad": "2026-12-26T11:50:26.271712"
+    "hittad": "2026-12-27T11:57:14.355954"
+  },
+  {
+    "id": "fd3c14bab94e",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase India",
+        "url": "https://www.chessbase.in/news/meet-aradhy-roy-an-emerging-chess-talent-from-haryana",
+        "title": "SpotlightTop storyJyotsna Bhushan·19 minutes agoMeet Aradhy Roy: A Young Emerging Chess Talent from Haryana",
+        "date": "2026-12-26T11:56:01.899629",
+        "tag": "ChessBase India"
+      }
+    ],
+    "kalla_display": "ChessBase India",
+    "datum": "2026-12-26T11:56:01.899629",
+    "hittad": "2026-12-27T11:57:14.355959"
+  },
+  {
+    "id": "2bf34a463e50",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/les-10-plus-beaux-coups-d-echecs-de-2026-10193.html",
+        "title": "Les 10 plus beaux coups d'échecs de 2026",
+        "date": "2026-12-26T11:56:13.655808",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2026-12-26T11:56:13.655808",
+    "hittad": "2026-12-27T11:57:14.355963"
   },
   {
     "id": "a9367022069c",
@@ -112,7 +238,7 @@
     ],
     "kalla_display": "Dansk Skak Union",
     "datum": "Fri, 25 Dec 2026 19:00:05 +0000",
-    "hittad": "2026-12-26T11:50:26.271719"
+    "hittad": "2026-12-27T11:57:14.355966"
   },
   {
     "id": "c042a7ee7f56",
@@ -129,6 +255,6 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Fri, 25 Dec 2026 13:18:08 GMT",
-    "hittad": "2026-12-26T11:50:26.271725"
+    "hittad": "2026-12-27T11:57:14.355970"
   }
 ]
