@@ -1,76 +1,125 @@
 [
   {
-    "source": "Chess News Network",
-    "original_url": "https://chessnewsnetwork.com/article/tani-adewumi-is-a-grandmaster-elect-at-16",
-    "original_title": "Tani Adewumi Is a Grandmaster-Elect at 16",
-    "swedish_title": "Tani Adewumi, 16, klar för stormästartitel",
-    "swedish_content": "Tani Adewumi, 16, vann North American Junior Championship i Charlotte, North Carolina, den 23 december och säkrade därmed sin tredje och sista stormästarnorm. \"By His grace, I am now a Grandmaster-elect,\" skrev han på X. Titeln väntar dock fortfarande på formellt godkännande från FIDE.\n\nTurneringen spelades 18–23 december på Hilton Charlotte University Place, ett schweizersystem över nio ronder med 90 minuter plus 30 sekunders tillägg per drag. Adewumi var högst seedad och gick obesegrad genom turneringen med 7½/9 poäng. Han vann sina första sex partier, däribland mot IM Bach Ngo i rond fem och med svart mot IM Alice Lee i rond sex. De tre sista ronderna slutade i remi, bland annat mot FM Linxi Zhu i sista ronden när han bjöd remi i bättre ställning för att säkra förstaplatsen. Benjamin Amrany tog silver på bättre tiebreak bland de som delade andraplatsen med 7/9. I flicksektionen vann WFM Sophie Li med samma poängskörd, 7½/9.\n\nGM Gregory Kaidanov, som tränat Adewumi i cirka två år, kallar honom sin starkaste elev efter Brewington Hardaway. Samtliga tre normer kom under 2026, inklusive en obesegrad insats vid en Fall GM Invitational i New York i november. Adewumi blev FIDE-mästare 2021 och internationell mästare 2025. Enligt Chess.com blir han den tredje svarta amerikanska stormästaren efter Maurice Ashley och Hardaway, och den förste född i Nigeria.",
-    "date": "Fri, 25 Dec 2026 13:18:08 GMT",
-    "tag": "Chess News Network",
-    "processed_at": "2026-12-27T17:17:01.656486",
-    "bild_alternativ": []
-  },
-  {
     "source": "ChessBase",
-    "original_url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-1",
-    "original_title": "Women's World Rapid: Tan, Dzagnidze, Song and Mkrtchyan lead",
-    "swedish_title": "VM i snabbschack inlett i Istanbul – Sarana och Carlsen i topp",
-    "swedish_content": "FIDE World Rapid & Blitz Championships 2026 drog igång i Istanbul på annandagen, med fyra VM-titlar på spel och en total prissumma på över en miljon euro. Tävlingarna hålls på WOW Istanbul Hotel & Convention Center och pågår i fem dagar, där snabbschacket spelas 26–28 december följt av blixtschack 29–30 december.\n\nI öppen klass ställer 228 spelare upp under 13 ronder i schweizersystem. Regerande mästare Magnus Carlsen toppar startlistan med en snabbschackrating på 2792, före Arjun Erigaisi, Ian Nepomniachtchi, Praggnanandhaa Rameshbabu och Levon Aronian. Hela nio spelare har en rating på 2700 eller högre, och 40 deltagare ligger över 2600. Bland de märkbara frånvarande finns nykrönte klassiska världsmästaren Javokhir Sindarov och hans finalmotståndare Gukesh Dommaraju, samt Alireza Firouzja och Hikaru Nakamura. Lokalt intresse riktas mot 15-årige Yagiz Kaan Erdogmus, som är nummer 22 i världen i klassiskt schack. Sverige representeras av Nils Grandelius, rankad 34:a med rating 2611, och Jung Min Seo på 75:e plats. Norge ställer upp med bland andra Elham Amar, Johan-Sebastian Christiansen och Kristian Stuvik Holm.\n\nDamklassen samlar 150 spelare under 11 ronder, med samma betänketid som i herrklassen – 15 minuter plus tio sekunders tillägg per drag. Tan Zhongyi, den enda deltagaren med rating över 2500, toppar fältet före regerande mästaren Aleksandra Goryachkina, Lei Tingjie, Harika Dronavalli och Bibisara Assaubayeva. Klassiska världsmästaren Ju Wenjun och World Cup-vinnaren Divya Deshmukh lyser med sin frånvaro, liksom den halvpensionerade Hou Yifan. Vaishali Rameshbabu, som nyligen vann Women's Candidates Tournament på Cypern och väntar på besked om när VM-matchen i klassiskt schack ska spelas, är seedad som 18:e. Sverige ställer upp med Inna Agrest, rankad 58:a, och Dam-SM-vinnaren Julia Östensson. Norge representeras av Monika Machlik och Oda Kofoed Skramstad.\n\nEfter fem ronder i öppen klass stod serbiska Alexey Sarana ensam i täten med full pott, 5 av 5, med Maxime Vachier-Lagrave tätt bakom på 4 poäng. Magnus Carlsen fick en stark start med tre raka segrar, däribland en imponerande vinst över Bojan Maksimovic med kvalitetsoffer och krossande kungsangrepp, innan han bromsade in med remi mot Hans Moke Niemann och Aydin Suleymanli. Carlsen delar därmed fjärdeplatsen på 4 poäng tillsammans med bland andra Erigaisi, Praggnanandhaa, Caruana och Grandelius, som också noterat 4 poäng. Bäste norske spelare blev Elham Amar med 2½ poäng.\n\nI damklassen gick fyra spelare igenom den första dagen med fullt hus, 4 av 4 poäng: Nana Dzagnidze, Tan Zhongyi, Mariam Mkrtchyan och Yuxin Song. Vaishali Rameshbabu noterade 3½ av 4 efter lördagens ronder. Nästa ronds spel inleddes klockan 12 lokal tid den 27 december, och partierna gick att följa direkt via bland annat Lichess, Chess.com och på schack.se.",
-    "date": "Sat, 26 Dec 2026 23:55:00 GMT",
+    "original_url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-2",
+    "original_title": "World Rapid Open: 15-year-old Ahmad among six co-leaders",
+    "swedish_title": "Sarana och Ahmad överraskar – Pranav V och Lei Tingjie tar VM-guld",
+    "swedish_content": "Världens bästa schackspelare samlades i Istanbul den 26–28 december för VM i hurtigschack 2026, ett mästerskap utan julledighet för eliten. Magnus Carlsen försvarade sin titel från Doha som toppseedad i ett startfält där bland andra Alireza Firouzja, Javokhir Sindarov, Hikaru Nakamura och Gukesh D lyste med sin frånvaro. På damsidan skulle regerande mästaren Aleksandra Goryachkina försvara sin titel i ett fält utan Ju Wenjun, Divya Deshmukh och Hou Yifan.\n\nFörsta tävlingsdagen, med fem ronder i rad, bjöd på en stor överraskning. Serbiske Alexey Sarana, seedad som nummer 13, gick igenom dagen obesegrad och ledde ensam på 5/5 efter att ha slagit både Arjun Erigaisi och Fabiano Caruana i ronderna fyra och fem. Kroaten Leon Livaic och kazakstanske Aldiyar Ansat, seedade långt ner på listan, följde på 4,5 poäng efter att ha tagit poäng mot betydligt högre rankade motståndare, däribland förra årets hurtigschackmästare Volodar Murzin. Carlsen själv låg på 4/5 efter remier mot Hans Niemann och Aydin Suleymanli. I damklassen gick hela fyra spelare obesegrade genom dagen: toppseedade Tan Zhongyi, Nana Dzagnidze, Song Yuxin samt den stora överraskningen Mariam Mkrtchyan, en 2175-ratad internationell mästare från Armenien som besegrade fyra högre rankade motståndare, däribland tvåfaldiga världsmästaren Humpy Koneru.\n\nSöndagens fyra ronder vände upp och ner på tätstriden i öppna klassen. Sarana förlorade sin perfekta start mot Livaic i rond sex och remiserade sedan tre partier i rad, vilket öppnade för andra att klättra förbi. Vid dagens slut delade sex spelare förstaplatsen på 7/9: Carlsen, Erigaisi, Praggnanandhaa Rameshbabu, Caruana, den franske mästaren Marc'Andria Maurizzi – som vann sex partier i rad efter en svag start med två förluster – samt den stora sensationen Khagan Ahmad, en femtonårig IM från Azerbajdzjan rankad hela 355 poäng lägre än Carlsen. Ahmad besegrade Pranesh M i rond nio efter att ha remiserat mot Sarana dagen innan. Carlsens tuffaste prövning kom i sista rondens möte med Praggnanandhaa, som med vit nådde ett vinnande men knepigt tornslutspel. Indiern spelade dock fel i avgörande ögonblick, och Carlsen räddade remi trots knapp tid på klockan – ett parti som analyserades i detalj av stormästare Karsten Müller i efterhand. Norske Carlsen var själv inte nöjd med sitt spel under dagen, trots att han vann två av fyra partier, bland annat en krossande seger mot Aldiyar Ansat. Bland de övriga norska deltagarna noterades Elham Amar på 5 poäng och 16-årige Håvard Haug på 4,5 poäng efter att ha tagit 2,5 poäng mot enbart stormästare rankade över 2500.\n\nI damklassen blev söndagen en fest för Kateryna Lagno, som fyllde 37 år och firade med fyra raka segrar. Efter en förlust mot Gulrukhbegim Tokhirjonova i rond två hade ryskan vunnit sex partier i följd inför sista dagen, däribland mot Mariam Mkrtchyan och mot Nana Dzagnidze, som båda inlett dagen som delade ledare. Lagno gick in i måndagen ensam i täten på 7/8, en halv poäng före Dzagnidze, Mariya Muzychuk, Humpy Koneru och Polina Shuvalova. Koneru svarade på en förlust mot Mkrtchyan i rond fyra med fyra raka segrar, bland annat mot Song Yuxin, som själv hade lett med perfekt score efter fem ronder innan hon föll tillbaka.\n\nPå tävlingens sista dag, med fyra avslutande ronder i öppna klassen, briserade mästerskapet i en helt ny riktning.",
+    "date": "Mon, 28 Dec 2026 08:40:00 GMT",
     "tag": "ChessBase",
-    "processed_at": "2026-12-27T17:17:54.043846",
+    "processed_at": "2026-12-28T23:12:30.292578",
     "alla_kallor": [
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-1"
+        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-2"
       },
       {
         "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-live"
+        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-2"
       },
       {
-        "source": "Schack.se",
-        "url": "https://schack.se/nyhet/ettantopp/2026/12/vm-i-turkiet-ar-igang/?utm_source=rss&utm_medium=rss&utm_campaign=vm-i-turkiet-ar-igang"
-      },
-      {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-de-rapide-2026-presentation-10194.html"
-      },
-      {
-        "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/26/vm-i-hurtigsjakk-2026-starter/"
-      },
-      {
-        "source": "ChessBase España",
-        "url": "https://es.chessbase.com/post/world-rapid-blitz-2026-live"
-      },
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1"
+        "source": "ChessBase India",
+        "url": "https://www.chessbase.in/news/fide-world-rapid-championship-2026-day-2-report"
       },
       {
         "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-de-parties-rapide-2026-ronde-1-a-5-10195.html"
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-rapide-2026-ronde-9-a-13-10197.html"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-rapide-2026-ronde-6-a-9-10196.html"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-rapide-2026-ronde-1-a-5-10195.html"
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-rapide-2026-presentation-10194.html"
       },
       {
         "source": "Bergensjakk",
-        "url": "https://bergensjakk.no/2026/12/27/vm-i-hurtigsjakk-2026-dag-1/"
+        "url": "https://bergensjakk.no/2026/12/28/vm-i-hurtigsjakk-2026-dag-2/"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/lagno-takes-the-womens-lead-with-six-straight-wins-on-her-birthday"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/carlsen-survives-praggnanandhaa-and-joins-a-six-way-lead"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/four-women-start-4-4-in-istanbul"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/sarana-starts-5-5-in-istanbul-after-beating-erigaisi-and-caruana"
       }
     ],
     "alla_urler": [
-      "https://en.chessbase.com/post/world-rapid-blitz-2026-women-1",
-      "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
-      "https://schack.se/nyhet/ettantopp/2026/12/vm-i-turkiet-ar-igang/?utm_source=rss&utm_medium=rss&utm_campaign=vm-i-turkiet-ar-igang",
-      "https://www.europe-echecs.com/art/championnat-du-monde-de-rapide-2026-presentation-10194.html",
-      "https://bergensjakk.no/2026/12/26/vm-i-hurtigsjakk-2026-starter/",
-      "https://es.chessbase.com/post/world-rapid-blitz-2026-live",
-      "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
-      "https://www.europe-echecs.com/art/championnat-du-monde-de-parties-rapide-2026-ronde-1-a-5-10195.html",
-      "https://bergensjakk.no/2026/12/27/vm-i-hurtigsjakk-2026-dag-1/"
+      "https://en.chessbase.com/post/world-rapid-blitz-2026-open-2",
+      "https://en.chessbase.com/post/world-rapid-blitz-2026-women-2",
+      "https://www.chessbase.in/news/fide-world-rapid-championship-2026-day-2-report",
+      "https://www.europe-echecs.com/art/championnat-du-monde-rapide-2026-ronde-9-a-13-10197.html",
+      "https://www.europe-echecs.com/art/championnat-du-monde-rapide-2026-ronde-6-a-9-10196.html",
+      "https://www.europe-echecs.com/art/championnat-du-monde-rapide-2026-ronde-1-a-5-10195.html",
+      "https://www.europe-echecs.com/art/championnat-du-monde-rapide-2026-presentation-10194.html",
+      "https://bergensjakk.no/2026/12/28/vm-i-hurtigsjakk-2026-dag-2/",
+      "https://chessnewsnetwork.com/article/lagno-takes-the-womens-lead-with-six-straight-wins-on-her-birthday",
+      "https://chessnewsnetwork.com/article/carlsen-survives-praggnanandhaa-and-joins-a-six-way-lead",
+      "https://chessnewsnetwork.com/article/four-women-start-4-4-in-istanbul",
+      "https://chessnewsnetwork.com/article/sarana-starts-5-5-in-istanbul-after-beating-erigaisi-and-caruana"
     ],
-    "bild_filnamn": "bildbanken-A0TDJJlcBu.jpg",
+    "bild_filnamn": "bildbanken-AySF32bur5.jpg",
     "bild_kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund",
     "bild_alternativ": [
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/AySF32bur5.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/An4JAt0bPL.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/An4JBH-dgr.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/An4JBHR4j8.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/9n4J5pEqSA.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/9n4Jbxmoxw.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/9f0HCJB1cv.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/9f2Iok-J5w.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
+      {
+        "kalla": "bildbanken",
+        "url": "https://bildbanken.schack.se/Home/9V3JwtXv_q.jpg",
+        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
+      },
       {
         "kalla": "bildbanken",
         "url": "https://bildbanken.schack.se/Home/A0TDJJlcBu.jpg",
@@ -84,51 +133,6 @@
       {
         "kalla": "bildbanken",
         "url": "https://bildbanken.schack.se/Home/A0TDJBQ46v.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/A0TDJ1aVKD.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Carlsen_Giri_draw_in_Tata_Steel_Chess_2020.jpg/960px-Carlsen_Giri_draw_in_Tata_Steel_Chess_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Marien Raat (Wikimedia Commons, CC BY-SA 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Table_from_World_Chess_Championship_2016.jpg/960px-Table_from_World_Chess_Championship_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: Upjav (Wikimedia Commons, CC0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Top_chess_GM.png/960px-Top_chess_GM.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: El Comandante (Wikimedia Commons, CC BY 4.0)"
-      },
-      {
-        "kalla": "commons",
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Top_chess_GM_%28desaturated%29.png/960px-Top_chess_GM_%28desaturated%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "kredit": "Foto: El Comandante (Wikimedia Commons, CC BY 4.0)"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/Af8ExHPW_B.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/Af8EmTgj3M.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/Af8F814iBz.jpg",
-        "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
-      },
-      {
-        "kalla": "bildbanken",
-        "url": "https://bildbanken.schack.se/Home/AS5Evbh8c-.jpg",
         "kredit": "Foto: Lars OA Hedlund/Sveriges Schackförbund"
       }
     ]
