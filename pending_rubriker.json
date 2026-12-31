@@ -1,6 +1,130 @@
 [
   {
-    "id": "5f9dd04d1d7f",
+    "id": "06520ba6e741",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+        "title": "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row",
+        "date": "Thu, 31 Dec 2026 06:30:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2½–½ in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss winner Hans Niemann in the semifinals, while Carlsen needed an Armageddon decider to get the better of Yu Yangyi. Niemann and Yu took home bronze medals. | Photo: FIDE / Michal Walusza"
+      },
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettan/2026/12/carlsen-segrade-i-blixt-vm-i-turkiet/?utm_source=rss&utm_medium=rss&utm_campaign=carlsen-segrade-i-blixt-vm-i-turkiet",
+        "title": "Carlsen segrade i blixt-VM i Turkiet",
+        "date": "Thu, 31 Dec 2026 11:18:15 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Världsettan Magnus Carlsen segrade i blixt-VM på onsdagen. Det är hans 22:a VM-titel totalt och hans delade guld från 2024 inräknat så är det hans tionde blixt-VM titel och hans [&#8230;] Inlägget Carlsen segrade i blixt-VM i Turkiet dök först upp på Sveriges Schackförbund ."
+      },
+      {
+        "source": "ChessBase India",
+        "url": "https://www.chessbase.in/news/fide-world-blitz-championship-2026-day-2-report",
+        "title": "SpotlightTop storyDevansh Singh·10 hours agoThe King Keeps His Crown: Carlsen Captures 10th World Blitz Title",
+        "date": "2026-12-30T13:18:12.558813",
+        "tag": "ChessBase India"
+      },
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/31/vm-i-lynsjakk-2026-dag-2/",
+        "title": "VM i lynsjakk 2026 – dag 2",
+        "date": "Thu, 31 Dec 2026 06:01:00 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "GM Magnus Carlsen (2867) er verdensmester i lynsjakk for tiende gang etter seier mot GM Ediz Gurel (TUR 2599) i finalen i Åpen klasse. De tapende semifinalistene GM Yangyi Yu (CHN 2722) og GM Hans Moke Niemann (USA 2712) delte tredjeplassen. VM i lynsjakk ble spilt i Istanbul 29-30. desember 2026. Før cupspillet ble de Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk + ChessBase + ChessBase India + Schack.se",
+    "datum": "Thu, 31 Dec 2026 06:30:00 GMT",
+    "hittad": "2026-12-31T13:19:18.767994",
+    "liknar": {
+      "titel": "Pranav och Lei Tingjie nya världsmästare i hurtigschack",
+      "url": "https://gambit.se/?p=4379",
+      "datum": "2026-12-29"
+    }
+  },
+  {
+    "id": "52326eb16b40",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-de-blitz-2026-deuxieme-journee-10199.html",
+        "title": "Championnat du Monde de Blitz 2026Magnus Carlsen glane un 22ème titre, Zhu Jiner sacrée Championne du Monde",
+        "date": "2026-12-30T13:18:23.095517",
+        "tag": "Europe Echecs"
+      },
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2026/12/30/carlsen-og-zhu-jiner-verdensmestre-i-lyn/?utm_source=rss&utm_medium=rss&utm_campaign=carlsen-og-zhu-jiner-verdensmestre-i-lyn",
+        "title": "Carlsen og Zhu Jiner verdensmestre i lyn",
+        "date": "Wed, 30 Dec 2026 22:21:45 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "Årets VM i lynskak blev afgjort efter en benhård knockoutfase til sidst i turneringen, hvor Carlsen og Zhu Jiner fik hævet niveauet til over konkurrenterne. Åben række Forhåndsfavorit Magnus Carlsen blev endnu engang verdensmester i lynskak efter en finalesejr på 2½-½ mod det unge tyrkiske hjemmebanehåb Ediz Gurel. Samtidig blev det også Carlsens 5. titel [&#8230;]"
+      }
+    ],
+    "kalla_display": "Dansk Skak Union + Europe Echecs",
+    "datum": "2026-12-30T13:18:23.095517",
+    "hittad": "2026-12-31T13:19:18.768011",
+    "liknar": {
+      "titel": "Pranav och Lei Tingjie nya världsmästare i hurtigschack",
+      "url": "https://gambit.se/?p=4379",
+      "datum": "2026-12-29"
+    }
+  },
+  {
+    "id": "adf117e2d8d5",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-schools-team-championship-2026-winners",
+        "title": "Kurchatov School wins the World Schools Team Championship in Istanbul",
+        "date": "Wed, 30 Dec 2026 21:40:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Russia's Kurchatov School won the 2026 FIDE ISCF World Schools Team Championship in Istanbul, defeating Uzbekistan's Wisdom School 3–1 in the final to complete the event unbeaten. Gymnasium No. 50 of Minsk secured bronze after overcoming Harvest Park Middle School of the United States. The Grand Final brought together 16 schools that had qualified through four continental stages and was held alongside the FIDE World Rapid and Blitz Championships. | Photos: Arlan Olzhabai"
+      },
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/world-schools-team-championship-2026-ganadores",
+        "title": "La escuela Kurchatov gana el Mundial Escolar por Equipos en Estambul",
+        "date": "Tue, 29 Dec 2026 09:00:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "La escuela rusa Kurchatov se proclamó campeona del Mundial Escolar por Equipos FIDE ISCF 2026 en Estambul, tras derrotar por 3–1 a la escuela uzbeka Wisdom en la final y completar el torneo invicta. El Gimnasio n.º 50 de Minsk obtuvo la medalla de bronce tras superar a la escuela estadounidense Harvest Park Middle School. La gran final reunió a 16 centros educativos que se habían clasificado a través de cuatro fases continentales y se celebró en paralelo a los Campeonatos Mundiales de Rápidas y Blitz de la FIDE. | Fotos: Arlan Olzhabai"
+      }
+    ],
+    "kalla_display": "ChessBase + ChessBase España",
+    "datum": "Wed, 30 Dec 2026 21:40:00 GMT",
+    "hittad": "2026-12-31T13:19:18.768018"
+  },
+  {
+    "id": "3fda23d84cb7",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-4",
+        "title": "Women's World Blitz: Song scores 9/10, Sivanandan sole second",
+        "date": "Wed, 30 Dec 2026 11:10:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "China's Song Yuxin scored 9/10 to take the sole lead after the first day of the Women's World Blitz Championship in Istanbul. Half a point behind stands 11-year-old Bodhana Sivanandan, who defeated three world champions on Tuesday. Another youngster, 16-year-old Lu Miaoyi, occupies sole third place. Five more rounds of Swiss will be played on Wednesday before the top four advance to the knockout stage. | Photo: FIDE / Rafal Oleksiewicz"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/song-leads-the-womens-world-blitz-with-11-year-old-bodhana-half-a-point-behind",
+        "title": "Song Leads the Women's World Blitz, With 11-Year-Old Bodhana Half a Point Behind",
+        "date": "Wed, 30 Dec 2026 08:15:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Song Yuxin leads the Women's World Blitz on 9/10. Bodhana Sivanandan, 11, is half a point back after beating three former champions."
+      }
+    ],
+    "kalla_display": "Chess News Network + ChessBase",
+    "datum": "Wed, 30 Dec 2026 11:10:00 GMT",
+    "hittad": "2026-12-31T13:19:18.768025"
+  },
+  {
+    "id": "82baf82b1304",
     "status": "pending",
     "rubriker": [
       {
@@ -18,11 +142,19 @@
         "date": "Wed, 30 Dec 2026 06:33:06 +0000",
         "tag": "Bergensjakk",
         "_rss_content": "GM Hans Moke Niemann (USA 2712) har tatt ledelsen i Åpen klasse etter første dag av VM i lynsjakk i Istanbul. Den 23-årige amerikaneren er alene i tet med 10&#189; poeng på de 13 første rundene. På plassene to og tre finner vi hhv. GM Ediz Gurel (TUR 2599) og GM Jeffery Xiong (USA 2703) Les mer"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/niemann-draws-carlsen-and-leads-the-world-blitz",
+        "title": "Niemann Draws Carlsen and Leads the World Blitz",
+        "date": "Wed, 30 Dec 2026 07:52:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Niemann leads the World Blitz on 10.5/13 after drawing Carlsen. Gurel and Xiong are half a point back, with Carlsen on 9.5."
       }
     ],
-    "kalla_display": "Bergensjakk + ChessBase",
+    "kalla_display": "Bergensjakk + Chess News Network + ChessBase",
     "datum": "Wed, 30 Dec 2026 06:25:00 GMT",
-    "hittad": "2026-12-30T12:59:46.402772"
+    "hittad": "2026-12-31T13:19:18.768031"
   },
   {
     "id": "9571edb90f4b",
@@ -55,12 +187,29 @@
     ],
     "kalla_display": "ChessBase + ChessBase España",
     "datum": "Tue, 29 Dec 2026 23:00:00 GMT",
-    "hittad": "2026-12-30T12:59:46.402787",
+    "hittad": "2026-12-31T13:19:18.768037",
     "liknar": {
       "titel": "Pranav och Lei Tingjie nya världsmästare i hurtigschack",
       "url": "https://gambit.se/?p=4379",
       "datum": "2026-12-29"
     }
+  },
+  {
+    "id": "11404f51477a",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/chessbase-christmas-puzzles-5",
+        "title": "ChessBase Christmas Puzzles 4",
+        "date": "Thu, 31 Dec 2026 12:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Alois Wotawa was a chess composer with a passion for artistic and intellectual beauty, revelling in unexpected tactical ideas and ingenious combinations. In our little selection you can try to figure some out – and see how a world champion solves one of the examples we have chosen."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Thu, 31 Dec 2026 12:00:00 GMT",
+    "hittad": "2026-12-31T13:19:18.768041"
   },
   {
     "id": "afeadba1da40",
@@ -70,31 +219,14 @@
         "source": "ChessBase",
         "url": "https://en.chessbase.com/post/kasparov-and-topalov-headline-kcf",
         "title": "Kasparov and Topalov headline KCF",
-        "date": "Wed, 30 Dec 2026 11:45:00 GMT",
+        "date": "Wed, 30 Dec 2026 11:55:00 GMT",
         "tag": "ChessBase",
         "_rss_content": "Two of the most dynamic players in chess history are on the January programme at KCF Academy. Garry Kasparov opens the series on 10 January, Veselin Topalov follows a week later, and International Master Roman Vidonyak, head coach of reigning World Champion Javokhir Sindarov, joins them in a line-up that runs through the end of the month. The new season begins on 9 January, with four live Sunday masterclasses in the opening month."
       }
     ],
     "kalla_display": "ChessBase",
-    "datum": "Wed, 30 Dec 2026 11:45:00 GMT",
-    "hittad": "2026-12-30T12:59:46.402792"
-  },
-  {
-    "id": "3a04915ecfa9",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-4",
-        "title": "Women's World Blitz: Song scores 9/10, Sivanandan sole second",
-        "date": "Wed, 30 Dec 2026 11:10:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "China's Song Yuxin scored 9/10 to take the sole lead after the first day of the Women's World Blitz Championship in Istanbul. Half a point behind stands 11-year-old Bodhana Sivanandan, who defeated three world champions on Tuesday. Another youngster, 16-year-old Lu Miaoyi, occupies sole third place. Five more rounds of Swiss will be played on Wednesday before the top four advance to the knockout stage. | Photo: FIDE / Rafal Oleksiewicz"
-      }
-    ],
-    "kalla_display": "ChessBase",
-    "datum": "Wed, 30 Dec 2026 11:10:00 GMT",
-    "hittad": "2026-12-30T12:59:46.402796"
+    "datum": "Wed, 30 Dec 2026 11:55:00 GMT",
+    "hittad": "2026-12-31T13:19:18.768048"
   },
   {
     "id": "cc6570dd1c2f",
@@ -111,15 +243,32 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Tue, 29 Dec 2026 19:30:00 GMT",
-    "hittad": "2026-12-30T12:59:46.402799"
+    "hittad": "2026-12-31T13:19:18.768053"
   },
   {
-    "id": "58c1138ca8c4",
+    "id": "065a893de9ab",
     "status": "pending",
     "rubriker": [
       {
         "source": "Schack.se",
-        "url": "https://schack.se/nyhet/ettantopp/2026/12/rilton-cup-fem-man-i-taten/?utm_source=rss&utm_medium=rss&utm_campaign=rilton-cup-fem-man-i-taten",
+        "url": "https://schack.se/nyhet/ettantopp/2026/12/ensam-ledare-i-rilton-cup/?utm_source=rss&utm_medium=rss&utm_campaign=ensam-ledare-i-rilton-cup",
+        "title": "Ensam ledare i Rilton Cup",
+        "date": "Wed, 30 Dec 2026 22:57:23 +0000",
+        "tag": "Svenska Schackförbundet",
+        "_rss_content": "Rilton Cup har nu en ensam ledare. IM Maximilian Lu besegrade andrarankade GM Loek van Wely i Rilton Cups fjärde rond &#8211; och är nu unik i avseendet att han [&#8230;] Inlägget Ensam ledare i Rilton Cup dök först upp på Sveriges Schackförbund ."
+      }
+    ],
+    "kalla_display": "Schack.se",
+    "datum": "Wed, 30 Dec 2026 22:57:23 +0000",
+    "hittad": "2026-12-31T13:19:18.768058"
+  },
+  {
+    "id": "e692487a32df",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Schack.se",
+        "url": "https://schack.se/nyhet/ettan/2026/12/rilton-cup-fem-man-i-taten/?utm_source=rss&utm_medium=rss&utm_campaign=rilton-cup-fem-man-i-taten",
         "title": "Rilton Cup: Fem man i täten",
         "date": "Tue, 29 Dec 2026 22:58:06 +0000",
         "tag": "Svenska Schackförbundet",
@@ -128,7 +277,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Tue, 29 Dec 2026 22:58:06 +0000",
-    "hittad": "2026-12-30T12:59:46.402803"
+    "hittad": "2026-12-31T13:19:18.768062"
   },
   {
     "id": "12e88c67c4b7",
@@ -145,23 +294,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Mon, 28 Dec 2026 22:58:43 +0000",
-    "hittad": "2026-12-30T12:59:46.402807"
-  },
-  {
-    "id": "9df5b59e648d",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/fide-world-rapid-and-blitz-2026-day-4-in-pictures",
-        "title": "SpotlightTop storySagar Shah·48 minutes agoFIDE World Rapid and Blitz 2026: Day 4 in pictures",
-        "date": "2026-12-29T12:58:45.565969",
-        "tag": "ChessBase India"
-      }
-    ],
-    "kalla_display": "ChessBase India",
-    "datum": "2026-12-29T12:58:45.565969",
-    "hittad": "2026-12-30T12:59:46.402813"
+    "hittad": "2026-12-31T13:19:18.768065"
   },
   {
     "id": "a7022b480606",
@@ -178,7 +311,58 @@
     ],
     "kalla_display": "Dansk Skak Union",
     "datum": "Tue, 29 Dec 2026 16:17:45 +0000",
-    "hittad": "2026-12-30T12:59:46.402818"
+    "hittad": "2026-12-31T13:19:18.768069"
+  },
+  {
+    "id": "9fc8747d86b2",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/31/karlstad-open-2026/",
+        "title": "Karlstad Open 2026",
+        "date": "Thu, 31 Dec 2026 06:00:49 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Svenske Karlstad Open ble spilt 27-30. desember 2026 med to runder hurtigsjakk og seks runder langsjakk. Poengberegningen var som vanlig i Karlstad 3 poeng for seier og 1 for remis. Det var denne gang hele 45 norske spillere blant de 109 deltakerne. Kampen om førsteplass sto mellom de tre høyest ratede, svenske IM Ludvig Carlsson Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Thu, 31 Dec 2026 06:00:49 +0000",
+    "hittad": "2026-12-31T13:19:18.768073"
+  },
+  {
+    "id": "2adbf590dd70",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/31/bergen-romjulssjakk-2026/",
+        "title": "Bergen Romjulssjakk 2026",
+        "date": "Thu, 31 Dec 2026 06:00:35 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Bergens Schakklub inviterte til Romjulssjakk onsdag 30. desember 2026. Turneringen var gratis, uratet og åpen for alle. Det ble spilt 14 runder lynsjakk. Underveis kunne deltakerne følge VM i lynsjakk, som ble vist på storskjerm. Favoritten FM Teodor Tenfjord Engelsen gikk til topps med 13 poeng av 14. Siver Flaten ble nummer to med 12 Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Thu, 31 Dec 2026 06:00:35 +0000",
+    "hittad": "2026-12-31T13:19:18.768077"
+  },
+  {
+    "id": "eef121ba096d",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2026/12/30/einar-hatlebakk-er-dod/",
+        "title": "Einar Hatlebakk er død",
+        "date": "Wed, 30 Dec 2026 15:36:46 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Einar Hatlebakk 1947 – 2026 av Øystein Brekke Einar Hatlebakk døde natt til første juledag på Lovisenberg sykehus i Oslo snaut 80 år gammel, etter kort tids sykdom. Gjennom året hadde han vært tilbake i miljøet i Oslo Schakselskap som aktiv spiller i seniorgruppen på onsdagene. Unggutten Einar fra Molde Sjakklubb vakte tidlig oppsikt med Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Wed, 30 Dec 2026 15:36:46 +0000",
+    "hittad": "2026-12-31T13:19:18.768081"
   },
   {
     "id": "6a69119c108f",
@@ -195,6 +379,40 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Wed, 30 Dec 2026 06:00:55 +0000",
-    "hittad": "2026-12-30T12:59:46.402821"
+    "hittad": "2026-12-31T13:19:18.768083"
+  },
+  {
+    "id": "6f3f4a50afe1",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "English Chess Federation",
+        "url": "https://www.englishchess.org.uk/bodhana-sivanandan-world-blitz-silver/",
+        "title": "Bodhana Sivanandan wins silver at Women’s World Blitz Championship",
+        "date": "Wed, 30 Dec 2026 18:33:57 +0000",
+        "tag": "English Chess Federation",
+        "_rss_content": "England’s 11-year-old chess prodigy reached the final on her debut at the Women’s World Blitz Championship. England’s Bodhana Sivanandan has won a silver medal at the 2026 FIDE Women’s World..."
+      }
+    ],
+    "kalla_display": "English Chess Federation",
+    "datum": "Wed, 30 Dec 2026 18:33:57 +0000",
+    "hittad": "2026-12-31T13:19:18.768086"
+  },
+  {
+    "id": "e6277c76cde0",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/carlsen-furious-about-the-armageddon-rules",
+        "title": "Carlsen Furious About the Armageddon Rules",
+        "date": "Wed, 30 Dec 2026 17:06:37 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Carlsen clashed with the arbiter over the Armageddon time rules at the World Blitz, admitted he skipped the technical meeting, then beat Yu Yangyi to reach the final."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Wed, 30 Dec 2026 17:06:37 GMT",
+    "hittad": "2026-12-31T13:19:18.768089"
   }
 ]
