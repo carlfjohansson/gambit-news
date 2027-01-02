@@ -1,6 +1,6 @@
 [
   {
-    "id": "f8e74defe70f",
+    "id": "181b50dc0b8a",
     "status": "pending",
     "rubriker": [
       {
@@ -18,6 +18,13 @@
         "date": "Thu, 31 Dec 2026 11:18:15 +0000",
         "tag": "Svenska Schackförbundet",
         "_rss_content": "Världsettan Magnus Carlsen segrade i blixt-VM på onsdagen. Det är hans 22:a VM-titel totalt och hans delade guld från 2024 inräknat så är det hans tionde blixt-VM titel. Och hans [&#8230;] Inlägget Carlsen segrade i blixt-VM i Turkiet dök först upp på Sveriges Schackförbund ."
+      },
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/championnat-du-monde-de-blitz-2026-deuxieme-journee-10199.html",
+        "title": "Lire l'articleChampionnat du Monde de Blitz 2026Magnus Carlsen glane un 22ème titre, Zhu Jiner sacrée Championne du Monde4",
+        "date": "2027-01-01T12:27:30.662097",
+        "tag": "Europe Echecs"
       },
       {
         "source": "Dansk Skak Union",
@@ -42,16 +49,102 @@
         "date": "Fri, 01 Jan 2027 13:34:05 GMT",
         "tag": "Chess News Network",
         "_rss_content": "Carlsen won a tenth World Blitz title, beating Gurel 2.5-0.5 after an Armageddon row over the increment. Gurel had knocked out Swiss winner Niemann."
+      },
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/world-rapid-blitz-2026-abierto",
+        "title": "Magnus Carlsen consigue su décimo título mundial de blitz en Estambul",
+        "date": "Fri, 01 Jan 2027 10:40:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "Magnus Carlsen conquistó su décimo título mundial de blitz, el quinto consecutivo, tras derrotar al representante local Ediz Gurel por 2½–½ en la final disputada en Estambul. El gran maestro turco de 18 años había eliminado en semifinales a Hans Niemann, claro vencedor de la fase inicial, mientras que Carlsen necesitó una partida de Armagedón para superar a Yu Yangyi. | Foto: FIDE / Michal Walusza"
       }
     ],
-    "kalla_display": "Bergensjakk + Chess News Network + ChessBase + Dansk Skak Union + Schack.se",
+    "kalla_display": "Bergensjakk + Chess News Network + ChessBase + ChessBase España + Dansk Skak Union + Europe Echecs + Schack.se",
     "datum": "Thu, 31 Dec 2026 12:10:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841526",
-    "liknar": {
-      "titel": "Pranav och Lei Tingjie nya världsmästare i hurtigschack",
-      "url": "https://gambit.se/?p=4379",
-      "datum": "2026-12-29"
-    }
+    "hittad": "2027-01-02T12:28:28.032906"
+  },
+  {
+    "id": "c5a6e1bfa6b1",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-5",
+        "title": "Women's World Blitz: Zhu Jiner wins after beating 11-year-old Bodhana Sivanandan in the final",
+        "date": "Thu, 31 Dec 2026 16:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "At the age of 11, Bodhana Sivanandan participate in Women's World Blitz Championship for the first time in her career and immediately found herself among the frontrunners! In the first phase of the tournament, the English youngster finished second behind Zhu Jiner, thus qualifying for the knockout stage. In the semifinals, she defeated Lu Miaoyi by a score of 2½–½. Sivanandan's run only came to an end in the final against Zhu Jiner, who won the match 3–1 to become the 2026 women's world blitz champion! | Photo: FIDE / Rafal Oleksiewicz"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/zhu-jiner-wins-the-womens-world-blitz",
+        "title": "Zhu Jiner Wins the Women's World Blitz",
+        "date": "Fri, 01 Jan 2027 13:30:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Zhu Jiner beat 11-year-old Bodhana Sivanandan 3-1 to win the Women's World Blitz. The chief arbiter admitted a mistake in game three."
+      },
+      {
+        "source": "ChessBase España",
+        "url": "https://es.chessbase.com/post/world-rapid-blitz-2026-femenino",
+        "title": "Mundial Femenino de Blitz: Zhu Jiner triunfa, Bodhana Sivanandan llega a la final a los 11 años",
+        "date": "Thu, 31 Dec 2026 17:00:00 GMT",
+        "tag": "ChessBase España",
+        "_rss_content": "¡A sus 11 años, Bodhana Sivanandan participó por primera vez en el Campeonato Mundial Femenino de Blitz y enseguida se situó entre las principales aspirantes al título! En la primera fase del torneo, la joven inglesa terminó segunda, por detrás de Zhu Jiner, y se clasificó para la fase eliminatoria. En semifinales, derrotó a Lu Miaoyi por 2½–½. La gran actuación de Sivanandan solo encontró su límite en la final ante Zhu Jiner, quien se impuso por 3–1 y se proclamó campeona mundial. | Foto: FIDE / Rafal Oleksiewicz"
+      }
+    ],
+    "kalla_display": "Chess News Network + ChessBase + ChessBase España",
+    "datum": "Thu, 31 Dec 2026 16:00:00 GMT",
+    "hittad": "2027-01-02T12:28:28.032921"
+  },
+  {
+    "id": "26c4f5aa6a7e",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/british-schoolgirl-11-wins-silver-at-world-blitz-championship",
+        "title": "British schoolgirl, 11, wins Silver at World Blitz Championship",
+        "date": "Thu, 31 Dec 2026 17:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "The chess world has been left stunned after a schoolgirl from Harrow became the youngest player ever to win a medal at a senior individual world chess championship. England’s Bodhana Sivanandan took silver at the FIDE Women’s World Blitz Championship 2026 in Istanbul. This girl is just 11 years old! She dominated a 150-player field of the world's best players. | Press release by the English Chess Federation – Photo: Rafal Oleksiewicz/FIDE."
+      },
+      {
+        "source": "English Chess Federation",
+        "url": "https://www.englishchess.org.uk/bodhana-sivanandan-world-blitz-silver/",
+        "title": "Bodhana Sivanandan wins silver at Women’s World Blitz Championship",
+        "date": "Wed, 30 Dec 2026 18:33:57 +0000",
+        "tag": "English Chess Federation",
+        "_rss_content": "England’s 11-year-old chess prodigy reached the final on her debut at the Women’s World Blitz Championship. England’s Bodhana Sivanandan has won a silver medal at the 2026 FIDE Women’s World..."
+      }
+    ],
+    "kalla_display": "ChessBase + English Chess Federation",
+    "datum": "Thu, 31 Dec 2026 17:00:00 GMT",
+    "hittad": "2027-01-02T12:28:28.032928"
+  },
+  {
+    "id": "3fda23d84cb7",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-4",
+        "title": "Women's World Blitz: Song scores 9/10, Sivanandan sole second",
+        "date": "Wed, 30 Dec 2026 11:10:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "China's Song Yuxin scored 9/10 to take the sole lead after the first day of the Women's World Blitz Championship in Istanbul. Half a point behind stands 11-year-old Bodhana Sivanandan, who defeated three world champions on Tuesday. Another youngster, 16-year-old Lu Miaoyi, occupies sole third place. Five more rounds of Swiss will be played on Wednesday before the top four advance to the knockout stage. | Photo: FIDE / Rafal Oleksiewicz"
+      },
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/song-leads-the-womens-world-blitz-with-11-year-old-bodhana-half-a-point-behind",
+        "title": "Song Leads the Women's World Blitz, With 11-Year-Old Bodhana Half a Point Behind",
+        "date": "Wed, 30 Dec 2026 08:15:00 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Song Yuxin leads the Women's World Blitz on 9/10. Bodhana Sivanandan, 11, is half a point back after beating three former champions."
+      }
+    ],
+    "kalla_display": "Chess News Network + ChessBase",
+    "datum": "Wed, 30 Dec 2026 11:10:00 GMT",
+    "hittad": "2027-01-02T12:28:28.032934"
   },
   {
     "id": "82baf82b1304",
@@ -84,82 +177,7 @@
     ],
     "kalla_display": "Bergensjakk + Chess News Network + ChessBase",
     "datum": "Wed, 30 Dec 2026 06:25:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841546"
-  },
-  {
-    "id": "1349fa6f7734",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-5",
-        "title": "Women's World Blitz: Zhu Jiner wins after beating 11-year-old Bodhana Sivanandan in the final",
-        "date": "Thu, 31 Dec 2026 16:00:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "At the age of 11, Bodhana Sivanandan participate in Women's World Blitz Championship for the first time in her career and immediately found herself among the frontrunners! In the first phase of the tournament, the English youngster finished second behind Zhu Jiner, thus qualifying for the knockout stage. In the semifinals, she defeated Lu Miaoyi by a score of 2½–½. Sivanandan's run only came to an end in the final against Zhu Jiner, who won the match 3–1 to become the 2026 women's world blitz champion! | Photo: FIDE / Rafal Oleksiewicz"
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/zhu-jiner-wins-the-womens-world-blitz",
-        "title": "Zhu Jiner Wins the Women's World Blitz",
-        "date": "Fri, 01 Jan 2027 13:30:00 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Zhu Jiner beat 11-year-old Bodhana Sivanandan 3-1 to win the Women's World Blitz. The chief arbiter admitted a mistake in game three."
-      }
-    ],
-    "kalla_display": "Chess News Network + ChessBase",
-    "datum": "Thu, 31 Dec 2026 16:00:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841555"
-  },
-  {
-    "id": "26c4f5aa6a7e",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/british-schoolgirl-11-wins-silver-at-world-blitz-championship",
-        "title": "British schoolgirl, 11, wins Silver at World Blitz Championship",
-        "date": "Thu, 31 Dec 2026 17:00:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "The chess world has been left stunned after a schoolgirl from Harrow became the youngest player ever to win a medal at a senior individual world chess championship. England’s Bodhana Sivanandan took silver at the FIDE Women’s World Blitz Championship 2026 in Istanbul. This girl is just 11 years old! She dominated a 150-player field of the world's best players. | Press release by the English Chess Federation – Photo: Rafal Oleksiewicz/FIDE."
-      },
-      {
-        "source": "English Chess Federation",
-        "url": "https://www.englishchess.org.uk/bodhana-sivanandan-world-blitz-silver/",
-        "title": "Bodhana Sivanandan wins silver at Women’s World Blitz Championship",
-        "date": "Wed, 30 Dec 2026 18:33:57 +0000",
-        "tag": "English Chess Federation",
-        "_rss_content": "England’s 11-year-old chess prodigy reached the final on her debut at the Women’s World Blitz Championship. England’s Bodhana Sivanandan has won a silver medal at the 2026 FIDE Women’s World..."
-      }
-    ],
-    "kalla_display": "ChessBase + English Chess Federation",
-    "datum": "Thu, 31 Dec 2026 17:00:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841564"
-  },
-  {
-    "id": "3fda23d84cb7",
-    "status": "pending",
-    "rubriker": [
-      {
-        "source": "ChessBase",
-        "url": "https://en.chessbase.com/post/world-rapid-blitz-2026-women-4",
-        "title": "Women's World Blitz: Song scores 9/10, Sivanandan sole second",
-        "date": "Wed, 30 Dec 2026 11:10:00 GMT",
-        "tag": "ChessBase",
-        "_rss_content": "China's Song Yuxin scored 9/10 to take the sole lead after the first day of the Women's World Blitz Championship in Istanbul. Half a point behind stands 11-year-old Bodhana Sivanandan, who defeated three world champions on Tuesday. Another youngster, 16-year-old Lu Miaoyi, occupies sole third place. Five more rounds of Swiss will be played on Wednesday before the top four advance to the knockout stage. | Photo: FIDE / Rafal Oleksiewicz"
-      },
-      {
-        "source": "Chess News Network",
-        "url": "https://chessnewsnetwork.com/article/song-leads-the-womens-world-blitz-with-11-year-old-bodhana-half-a-point-behind",
-        "title": "Song Leads the Women's World Blitz, With 11-Year-Old Bodhana Half a Point Behind",
-        "date": "Wed, 30 Dec 2026 08:15:00 GMT",
-        "tag": "Chess News Network",
-        "_rss_content": "Song Yuxin leads the Women's World Blitz on 9/10. Bodhana Sivanandan, 11, is half a point back after beating three former champions."
-      }
-    ],
-    "kalla_display": "Chess News Network + ChessBase",
-    "datum": "Wed, 30 Dec 2026 11:10:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841571"
+    "hittad": "2027-01-02T12:28:28.032940"
   },
   {
     "id": "adf117e2d8d5",
@@ -184,7 +202,58 @@
     ],
     "kalla_display": "ChessBase + ChessBase España",
     "datum": "Wed, 30 Dec 2026 21:40:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841580"
+    "hittad": "2027-01-02T12:28:28.032946"
+  },
+  {
+    "id": "e8f6ede412b6",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/fischer-on-the-five-greatest-players",
+        "title": "Fischer on the five greatest players",
+        "date": "Sat, 02 Jan 2027 09:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "Bobby Fischer ranks the five grandmasters who tested him most. In this 21-minute, first-person video, recorded in 2005, he describes the reason for his choice of the strongest players, and how they challenged his strength. Before you watch it, pause a minute and think of which players he would choose, and in what order."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Sat, 02 Jan 2027 09:00:00 GMT",
+    "hittad": "2027-01-02T12:28:28.032951"
+  },
+  {
+    "id": "7995bdf21ad3",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/ramesh-interview-turkish-team",
+        "title": "R.B. Ramesh on coaching the Turkish team: \"It is not about what I want to achieve, it is what I can give\"",
+        "date": "Fri, 01 Jan 2027 20:00:00 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "From 1 January 2027, GM R.B. Ramesh is the head coach of the Turkish national team. The coach who has worked with Praggnanandhaa, Vaishali, Aravindh, Karthikeyan and so many others has signed a two-year contract with the Turkish Chess Federation. How did it happen? What will change for his students in India? And why look beyond India at all? We speak to Ramesh about this major development. | Photo: Turkish Chess Federation"
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Fri, 01 Jan 2027 20:00:00 GMT",
+    "hittad": "2027-01-02T12:28:28.032959"
+  },
+  {
+    "id": "64b0ee85d66c",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "ChessBase",
+        "url": "https://en.chessbase.com/post/christmas-puzzles-solutions-7",
+        "title": "Christmas Puzzles Solutions",
+        "date": "Fri, 01 Jan 2027 15:27:39 GMT",
+        "tag": "ChessBase",
+        "_rss_content": "As promised here are the solutions to all thirteen rather unusual puzzles we presented to you over the Christmas week. How many were you able to solve? Today we provide full analysis and engine support, so you can check lines which are not in the notation. And we show you a video of a World Champion solving one of the puzzles in 41 seconds."
+      }
+    ],
+    "kalla_display": "ChessBase",
+    "datum": "Fri, 01 Jan 2027 15:27:39 GMT",
+    "hittad": "2027-01-02T12:28:28.032964"
   },
   {
     "id": "2ee82791e534",
@@ -201,7 +270,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Fri, 01 Jan 2027 06:00:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841587"
+    "hittad": "2027-01-02T12:28:28.032969"
   },
   {
     "id": "d4e403e676e8",
@@ -218,7 +287,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Thu, 31 Dec 2026 23:50:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841597"
+    "hittad": "2027-01-02T12:28:28.032973"
   },
   {
     "id": "11404f51477a",
@@ -235,7 +304,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Thu, 31 Dec 2026 12:00:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841605"
+    "hittad": "2027-01-02T12:28:28.032977"
   },
   {
     "id": "afeadba1da40",
@@ -252,7 +321,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Wed, 30 Dec 2026 11:55:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841611"
+    "hittad": "2027-01-02T12:28:28.032981"
   },
   {
     "id": "335c64841255",
@@ -269,7 +338,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Tue, 29 Dec 2026 23:00:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841617"
+    "hittad": "2027-01-02T12:28:28.032985"
   },
   {
     "id": "cc6570dd1c2f",
@@ -286,7 +355,7 @@
     ],
     "kalla_display": "ChessBase",
     "datum": "Tue, 29 Dec 2026 19:30:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841623"
+    "hittad": "2027-01-02T12:28:28.032990"
   },
   {
     "id": "f2a419d45e79",
@@ -303,7 +372,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 01 Jan 2027 11:42:35 +0000",
-    "hittad": "2027-01-01T13:50:25.841630"
+    "hittad": "2027-01-02T12:28:28.032995"
   },
   {
     "id": "33ac55031cd0",
@@ -320,7 +389,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Fri, 01 Jan 2027 01:09:03 +0000",
-    "hittad": "2027-01-01T13:50:25.841637"
+    "hittad": "2027-01-02T12:28:28.032999"
   },
   {
     "id": "93490e87ec91",
@@ -337,7 +406,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Wed, 30 Dec 2026 22:57:23 +0000",
-    "hittad": "2027-01-01T13:50:25.841644"
+    "hittad": "2027-01-02T12:28:28.033002"
   },
   {
     "id": "e692487a32df",
@@ -354,7 +423,7 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Tue, 29 Dec 2026 22:58:06 +0000",
-    "hittad": "2027-01-01T13:50:25.841648"
+    "hittad": "2027-01-02T12:28:28.033005"
   },
   {
     "id": "12e88c67c4b7",
@@ -371,23 +440,56 @@
     ],
     "kalla_display": "Schack.se",
     "datum": "Mon, 28 Dec 2026 22:58:43 +0000",
-    "hittad": "2027-01-01T13:50:25.841651"
+    "hittad": "2027-01-02T12:28:28.033008"
   },
   {
-    "id": "2c26070a0d18",
+    "id": "82729a64baf6",
     "status": "pending",
     "rubriker": [
       {
         "source": "ChessBase India",
-        "url": "https://www.chessbase.in/news/a-recap-of-indian-chess-in-2026",
-        "title": "SpotlightTop storyRasika Ratnaparkhi·19 hours agoA recap of Indian chess in 2026",
-        "date": "2026-12-31T13:49:22.621268",
+        "url": "https://www.chessbase.in/news/dildarav-namaste-magnus-carlsen-london",
+        "title": "SpotlightTop storySagar Shah·6 hours agoNamaste, Magnus! Dildarav, 12, on playing Magnus Carlsen in London",
+        "date": "2027-01-01T12:27:18.229205",
         "tag": "ChessBase India"
       }
     ],
     "kalla_display": "ChessBase India",
-    "datum": "2026-12-31T13:49:22.621268",
-    "hittad": "2027-01-01T13:50:25.841655"
+    "datum": "2027-01-01T12:27:18.229205",
+    "hittad": "2027-01-02T12:28:28.033011"
+  },
+  {
+    "id": "ad3f1348b201",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chessdom",
+        "url": "https://www.chessdom.com/what-is-new-at-tcec/",
+        "title": "What is new at TCEC",
+        "date": "Sat, 02 Jan 2027 09:56:55 +0000",
+        "tag": "Chessdom",
+        "_rss_content": "What is new at TCEC by windfishballad Regular viewers of Season 30 will have noticed that several things around the games have changed. The chat bots answer more questions, the website shows more of what the kibitzers see, and the kibitzers themselves now work together. I. The new bot functions Records How long was the [&#8230;]"
+      }
+    ],
+    "kalla_display": "Chessdom",
+    "datum": "Sat, 02 Jan 2027 09:56:55 +0000",
+    "hittad": "2027-01-02T12:28:28.033014"
+  },
+  {
+    "id": "7c0f3e238047",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Europe Echecs",
+        "url": "https://www.europe-echecs.com/art/les-tournois-d-echecs-a-ne-pas-rater-en-2027-10172.html",
+        "title": "Les tournois d’échecs à ne pas rater en 2027",
+        "date": "2027-01-01T12:27:30.662049",
+        "tag": "Europe Echecs"
+      }
+    ],
+    "kalla_display": "Europe Echecs",
+    "datum": "2027-01-01T12:27:30.662049",
+    "hittad": "2027-01-02T12:28:28.033016"
   },
   {
     "id": "19aa976d1974",
@@ -396,35 +498,48 @@
       {
         "source": "Europe Echecs",
         "url": "https://www.europe-echecs.com/art/javokhir-sindarov-est-il-le-veritable-successeur-de-magnus-carlsen-10192.html",
-        "title": "Javokhir Sindarov est-il le véritable successeur de Magnus Carlsen ?",
-        "date": "2026-12-31T13:49:33.302823",
+        "title": "Lire l'articleJavokhir Sindarov est-il le véritable successeur de Magnus Carlsen ?6",
+        "date": "2027-01-01T12:27:30.662080",
         "tag": "Europe Echecs"
       }
     ],
     "kalla_display": "Europe Echecs",
-    "datum": "2026-12-31T13:49:33.302823",
-    "hittad": "2027-01-01T13:50:25.841659"
+    "datum": "2027-01-01T12:27:30.662080",
+    "hittad": "2027-01-02T12:28:28.033019"
   },
   {
-    "id": "bf5204935502",
+    "id": "002290b77e66",
     "status": "pending",
     "rubriker": [
       {
-        "source": "Europe Echecs",
-        "url": "https://www.europe-echecs.com/art/championnat-du-monde-de-blitz-2026-deuxieme-journee-10199.html",
-        "title": "Lire l'articleChampionnat du Monde de Blitz 2026Magnus Carlsen glane un 22ème titre, Zhu Jiner sacrée Championne du Monde4",
-        "date": "2026-12-31T13:49:33.302862",
-        "tag": "Europe Echecs"
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2027/01/01/elitetruppen-2027/?utm_source=rss&utm_medium=rss&utm_campaign=elitetruppen-2027",
+        "title": "Elitetruppen 2027",
+        "date": "Fri, 01 Jan 2027 16:08:39 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "Landstræner Søren Bech Hansen skriver til skak.dk: Elitetruppen 2027: I 2026 bestod elitetruppen af 13 personer, hvilket var godt, når det gælder om at skabe den nødvendige dynamik og sunde konkurrence om at komme på landsholdet. Til gengæld kunne det generelt være lidt af en udfordring at få så mange kalendere til at mødes, når [&#8230;]"
       }
     ],
-    "kalla_display": "Europe Echecs",
-    "datum": "2026-12-31T13:49:33.302862",
-    "hittad": "2027-01-01T13:50:25.841662",
-    "liknar": {
-      "titel": "Pranav och Lei Tingjie nya världsmästare i hurtigschack",
-      "url": "https://gambit.se/?p=4379",
-      "datum": "2026-12-29"
-    }
+    "kalla_display": "Dansk Skak Union",
+    "datum": "Fri, 01 Jan 2027 16:08:39 +0000",
+    "hittad": "2027-01-02T12:28:28.033022"
+  },
+  {
+    "id": "140091795f26",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Dansk Skak Union",
+        "url": "https://nyheder.skak.dk/2027/01/01/nytaarshilsen/?utm_source=rss&utm_medium=rss&utm_campaign=nytaarshilsen",
+        "title": "Nytårshilsen",
+        "date": "Fri, 01 Jan 2027 15:50:52 +0000",
+        "tag": "Dansk Skak Union",
+        "_rss_content": "Kære alle i dansk skak. Her er min nytårshilsen for 2026 i kort form: Skak er nu fritaget for moms, international skakpolitik er i uro, og vi har fået en rapport fra BDO Advisory om, hvordan vi får flere medlemmer. Jeg har brug for jeres hjælp til tre ting: at evaluere den nye EMT-turneringsform, at [&#8230;]"
+      }
+    ],
+    "kalla_display": "Dansk Skak Union",
+    "datum": "Fri, 01 Jan 2027 15:50:52 +0000",
+    "hittad": "2027-01-02T12:28:28.033024"
   },
   {
     "id": "8b5f58c269fb",
@@ -441,7 +556,7 @@
     ],
     "kalla_display": "Dansk Skak Union",
     "datum": "Thu, 31 Dec 2026 16:08:04 +0000",
-    "hittad": "2027-01-01T13:50:25.841666"
+    "hittad": "2027-01-02T12:28:28.033027"
   },
   {
     "id": "a7022b480606",
@@ -458,7 +573,24 @@
     ],
     "kalla_display": "Dansk Skak Union",
     "datum": "Tue, 29 Dec 2026 16:17:45 +0000",
-    "hittad": "2027-01-01T13:50:25.841669"
+    "hittad": "2027-01-02T12:28:28.033029"
+  },
+  {
+    "id": "98aeea49f4e6",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Bergensjakk",
+        "url": "https://bergensjakk.no/2027/01/02/seks-maneder-til-landsturneringen-2027-pa-hamar/",
+        "title": "Seks måneder til Landsturneringen 2027 på Hamar",
+        "date": "Sat, 02 Jan 2027 05:47:10 +0000",
+        "tag": "Bergensjakk",
+        "_rss_content": "Seks måneder til Landsturneringen 2027 på HamarHamarhallen, 2. &#8211; 10. juli 2027 I dag er det akkurat seks måneder til Landsturneringen i sjakk 2027 på Hamar , hvor det allerede er 127 påmeldte. Det blir nok en sterk eliteklasse som vanlig, men foreløpig er GM Kristian Stuvik Holm (2490) den eneste stormesteren på deltakerlisten. Påmelding Les mer"
+      }
+    ],
+    "kalla_display": "Bergensjakk",
+    "datum": "Sat, 02 Jan 2027 05:47:10 +0000",
+    "hittad": "2027-01-02T12:28:28.033032"
   },
   {
     "id": "c9d39d5074d6",
@@ -475,7 +607,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Thu, 31 Dec 2026 15:12:31 +0000",
-    "hittad": "2027-01-01T13:50:25.841672"
+    "hittad": "2027-01-02T12:28:28.033035"
   },
   {
     "id": "9fc8747d86b2",
@@ -492,7 +624,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Thu, 31 Dec 2026 06:00:49 +0000",
-    "hittad": "2027-01-01T13:50:25.841675"
+    "hittad": "2027-01-02T12:28:28.033037"
   },
   {
     "id": "2adbf590dd70",
@@ -509,7 +641,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Thu, 31 Dec 2026 06:00:35 +0000",
-    "hittad": "2027-01-01T13:50:25.841678"
+    "hittad": "2027-01-02T12:28:28.033040"
   },
   {
     "id": "eef121ba096d",
@@ -526,7 +658,7 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Wed, 30 Dec 2026 15:36:46 +0000",
-    "hittad": "2027-01-01T13:50:25.841681"
+    "hittad": "2027-01-02T12:28:28.033042"
   },
   {
     "id": "6a69119c108f",
@@ -543,7 +675,41 @@
     ],
     "kalla_display": "Bergensjakk",
     "datum": "Wed, 30 Dec 2026 06:00:55 +0000",
-    "hittad": "2027-01-01T13:50:25.841684"
+    "hittad": "2027-01-02T12:28:28.033045"
+  },
+  {
+    "id": "05d3252a791d",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/carlsen-starts-2027-twelve-points-clear-as-caruana",
+        "title": "Carlsen Starts 2027 Twelve Points Clear as Caruana",
+        "date": "Sat, 02 Jan 2027 12:12:36 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Carlsen starts 2027 on 2804, twelve clear of Caruana and Nakamura. Sindarov is fourth, Hou Yifan leads the women, and Istanbul reshapes rapid and blitz."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Sat, 02 Jan 2027 12:12:36 GMT",
+    "hittad": "2027-01-02T12:28:28.033047"
+  },
+  {
+    "id": "2657cd31c4ce",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Chess News Network",
+        "url": "https://chessnewsnetwork.com/article/r-tis-quiet-first-move-and-the-day-it-stopped-capablanca",
+        "title": "Réti's Quiet First Move, and the Day It Stopped Capablanca",
+        "date": "Sat, 02 Jan 2027 12:04:46 GMT",
+        "tag": "Chess News Network",
+        "_rss_content": "Hastings turns 100 this week. Réti's quiet 1.Nf3 helped end Capablanca's eight-year unbeaten run in New York in 1924."
+      }
+    ],
+    "kalla_display": "Chess News Network",
+    "datum": "Sat, 02 Jan 2027 12:04:46 GMT",
+    "hittad": "2027-01-02T12:28:28.033050"
   },
   {
     "id": "e6277c76cde0",
@@ -560,7 +726,7 @@
     ],
     "kalla_display": "Chess News Network",
     "datum": "Wed, 30 Dec 2026 17:06:37 GMT",
-    "hittad": "2027-01-01T13:50:25.841688"
+    "hittad": "2027-01-02T12:28:28.033052"
   },
   {
     "id": "7e27348d1e1f",
@@ -577,7 +743,7 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Wed, 30 Dec 2026 16:00:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841691"
+    "hittad": "2027-01-02T12:28:28.033055"
   },
   {
     "id": "4ab20c1d1c7c",
@@ -594,7 +760,7 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Mon, 28 Dec 2026 23:00:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841694",
+    "hittad": "2027-01-02T12:28:28.033058",
     "liknar": {
       "titel": "Pranav och Lei Tingjie nya världsmästare i hurtigschack",
       "url": "https://gambit.se/?p=4379",
@@ -616,11 +782,28 @@
     ],
     "kalla_display": "ChessBase España",
     "datum": "Mon, 28 Dec 2026 21:00:00 GMT",
-    "hittad": "2027-01-01T13:50:25.841697",
+    "hittad": "2027-01-02T12:28:28.033061",
     "liknar": {
       "titel": "Pranav och Lei Tingjie nya världsmästare i hurtigschack",
       "url": "https://gambit.se/?p=4379",
       "datum": "2026-12-29"
     }
+  },
+  {
+    "id": "bbc20b52cc09",
+    "status": "pending",
+    "rubriker": [
+      {
+        "source": "Kenya Chess Masala",
+        "url": "https://kenyachessmasala.com/2027/01/2026-kireka-open-fm-kawuma-wcm-ampaire-are-the-winners.html",
+        "title": "2026 Kireka Open – FM Kawuma & WCM Ampaire are the winners",
+        "date": "Sat, 02 Jan 2027 08:45:58 +0000",
+        "tag": "Kenya Chess Masala",
+        "_rss_content": "2026 Kireka Open &#8211; FM Kawuma &#38; WCM Ampaire are the winners The 2026 Kireka Open ended on 31st December 2026, with FM Patrick Kawuma winning the Open Section with seven points out of eight rounds and taking UGX 1,000,000 (USD 500) as the top prize. His only loss came in round eight when CM [...] The post 2026 Kireka Open &#8211; FM Kawuma &#038; WCM Ampaire are the winners appeared first on Kenya Chess Masala ."
+      }
+    ],
+    "kalla_display": "Kenya Chess Masala",
+    "datum": "Sat, 02 Jan 2027 08:45:58 +0000",
+    "hittad": "2027-01-02T12:28:28.033063"
   }
 ]
